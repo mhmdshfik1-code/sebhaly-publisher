@@ -5,8 +5,8 @@
 | المنصة | الطريقة | المفاتيح (GitHub Secrets) |
 |---|---|---|
 | يوتيوب @sebhalyeg | YouTube Data API (videos.insert، resumable) | `YT_CLIENT_ID`، `YT_CLIENT_SECRET`، `YT_REFRESH_TOKEN` |
-| فيسبوك sebhalyeg | Graph API `/{page}/videos` | `FB_PAGE_ID`، `FB_PAGE_TOKEN` |
-| إنستجرام @sebhalyeg | Graph API REELS (`/media` ثم `/media_publish`) | `IG_USER_ID` + نفس `FB_PAGE_TOKEN` |
+| فيسبوك sebhalyeg | Graph API `/{page}/videos` | `FB_PAGE_TOKEN` (توكن الصفحة، مابيخلصش)؛ `FB_PAGE_ID` اختياري |
+| إنستجرام @sebhalyeg | Graph API REELS (`/media` ثم `/media_publish`) | نفس `FB_PAGE_TOKEN`؛ `IG_USER_ID` اختياري (بيتجاب من الصفحة) |
 | تيك توك @sebhalyeg | Buffer API (GraphQL، `createPost`) | `BUFFER_API_KEY`، `BUFFER_TIKTOK_CHANNEL_ID` (اختياري) |
 
 Variables (مش سرية): `PUBLISHING_ENABLED` (تفضل `false` لحد ما الأثر يخلص إطلاقه وموافقة محمد)، `MEDIA_BASE_URL` (لينك عام للفيديوهات، لأن Buffer وإنستجرام بياخدوا الفيديو من لينك).

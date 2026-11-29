@@ -69,10 +69,13 @@ def check():
     print(json.dumps(s, ensure_ascii=False))
 
 def main():
-    a = argparse.ArgumentParser(); a.add_argument("mode", choices=["prepare", "slot", "test", "check", "channels"])
+    a = argparse.ArgumentParser(); a.add_argument("mode", choices=["prepare", "slot", "test", "check", "channels", "meta_check"])
     a.add_argument("--platform"); a.add_argument("--reel", default="1"); a.add_argument("--video", default=""); a.add_argument("--public", action="store_true")
     x = a.parse_args()
     if x.mode == "check": return check()
+    if x.mode == "meta_check":  # no secrets printed: names, follower counts, token type/expiry only
+        from . import meta
+        return print(json.dumps(meta.check(), ensure_ascii=False))
     if x.mode == "channels":
         from . import buffer
         return print([(c["service"], c["name"], c["displayName"]) for c in buffer.channels()])
