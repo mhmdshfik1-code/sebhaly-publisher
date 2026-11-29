@@ -70,7 +70,7 @@ def check():
 
 def main():
     a = argparse.ArgumentParser(); a.add_argument("mode", choices=["prepare", "slot", "test", "check", "channels"])
-    a.add_argument("--platform"); a.add_argument("--reel", default="1"); a.add_argument("--video", default="")
+    a.add_argument("--platform"); a.add_argument("--reel", default="1"); a.add_argument("--video", default=""); a.add_argument("--public", action="store_true")
     x = a.parse_args()
     if x.mode == "check": return check()
     if x.mode == "channels":
@@ -80,7 +80,7 @@ def main():
     if x.mode == "test":
         r = next(r for r in rows if r["platform"] == x.platform and r["reel"] == str(x.reel))
         url = (os.environ["MEDIA_BASE_URL"].rstrip("/") + "/" + x.video.lstrip("/")) if x.video else None
-        res = publish(r, None, test=True, url=url)
+        res = publish(r, None, test=not x.public, url=url)  # --public: one approved real post
         st = load_state(); st.setdefault("_tests", []).append({"key": r["key"], "at": now().isoformat(), "result": res})
         save_state(st); return print("TEST OK", res)
     if os.environ.get("PUBLISHING_ENABLED") != "true":
