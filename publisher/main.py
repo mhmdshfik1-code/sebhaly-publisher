@@ -85,6 +85,8 @@ def main():
         url = (os.environ["MEDIA_BASE_URL"].rstrip("/") + "/" + x.video.lstrip("/")) if x.video else None
         res = publish(r, None, test=not x.public, url=url)  # --public: one approved real post
         st = load_state(); st.setdefault("_tests", []).append({"key": r["key"], "at": now().isoformat(), "result": res})
+        if x.public:  # a real post counts as done, so the schedule never posts this row again
+            st[r["key"]] = {"at": now().isoformat(), "scheduled_for": None, "result": res, "manual": True}
         save_state(st); return print("TEST OK", res)
     if os.environ.get("PUBLISHING_ENABLED") != "true":
         return print("PUBLISHING_ENABLED is not 'true': regular posting is off (waits for الأثر launch + Mohamed).")
