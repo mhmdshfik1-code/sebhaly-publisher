@@ -21,8 +21,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   run:
-    # while posting is off, scheduled runs are skipped (a skipped job uses no Actions minutes)
-    if: vars.PUBLISHING_ENABLED == 'true' || github.event_name == 'workflow_dispatch' || github.event.schedule == '33 17 * * *'
+    # posting ON since 2026-11-29 (Mohamed: الأثر launched). To pause: set PUBLISHING_ENABLED below to 'false'.
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
@@ -40,7 +39,7 @@ jobs:
           else echo "mode=slot" >> $GITHUB_OUTPUT; fi
       - name: publish
         env:
-          PUBLISHING_ENABLED: ${{ vars.PUBLISHING_ENABLED }}
+          PUBLISHING_ENABLED: 'true'
           MEDIA_BASE_URL: ${{ vars.MEDIA_BASE_URL || 'https://raw.githubusercontent.com/mhmdshfik1-code/sebhaly-media/main' }}
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
