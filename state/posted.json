@@ -1,4 +1,12 @@
 {
+ "1|13:00|facebook|1": {
+  "at": "2026-11-29T22:42:36.964889+02:00",
+  "manual": true,
+  "result": {
+   "id": "1659208139229400"
+  },
+  "scheduled_for": null
+ },
  "1|13:00|youtube|1": {
   "at": "2026-11-29T22:42:09.216153+02:00",
   "manual": true,
@@ -42,6 +50,13 @@
     "id": "MVHe889lOns",
     "privacy": "public",
     "upload_status": "uploaded"
+   }
+  },
+  {
+   "at": "2026-11-29T22:42:36.964866+02:00",
+   "key": "1|13:00|facebook|1",
+   "result": {
+    "id": "1659208139229400"
    }
   }
  ]
