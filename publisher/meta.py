@@ -22,7 +22,7 @@ def check():
     ig = _ok(requests.get(f"{G}/{i['ig']}", params=dict(fields="username,followers_count", access_token=tok), timeout=30)) if i["ig"] else {}
     dbg = _ok(requests.get(f"{G}/debug_token", params=dict(input_token=tok, access_token=tok), timeout=30)).get("data", {})
     return {"page": page.get("name"), "page_followers": page.get("followers_count"), "ig": ig.get("username"),
-            "ig_followers": ig.get("followers_count"), "token_type": dbg.get("type"), "expires_at": dbg.get("expires_at")}
+            "ig_followers": ig.get("followers_count"), "token_type": dbg.get("type"), "expires_at": dbg.get("expires_at"), "app_id": dbg.get("app_id")}
 
 def facebook_reel(url, caption, scheduled_unix=None, published=True):
     # Page video via file_url; scheduled_publish_time makes Facebook post it at the slot
