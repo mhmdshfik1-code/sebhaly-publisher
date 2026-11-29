@@ -1,0 +1,46 @@
+import csv, json, os, datetime as dt
+from zoneinfo import ZoneInfo
+CAIRO = ZoneInfo("Africa/Cairo")
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+STATE = os.path.join(ROOT, "state", "posted.json")
+DISCLOSURE = "فيديو بالذكاء الاصطناعي، وكل الشخصيات والأسامي والبيانات مصطنعة."
+AI_TAG = "#صنع_بالذكاء_الاصطناعي"
+PLAT = {"تيك توك": "tiktok", "يوتيوب Shorts": "youtube", "إنستجرام": "instagram",
+        "فيسبوك": "facebook", "يوتيوب (فيديو طويل)": "youtube_long"}
+
+def load_rows():
+    with open(os.path.join(ROOT, "content", "schedule.csv"), encoding="utf-8-sig") as f:
+        rows = list(csv.DictReader(f))
+    out = []
+    for r in rows:
+        cap = r["الكابشن"]
+        if not r["رقم_الريل"] or not cap.strip():
+            continue  # placeholder («ريل جديد») not written yet: never posted
+        # caption is taken verbatim from the schedule file; refuse to post without disclosure
+        if DISCLOSURE not in cap or AI_TAG not in cap:
+            raise SystemExit(f"caption missing AI disclosure: day {r['اليوم']} {r['المنصة']} reel {r['رقم_الريل']}")
+        when = None
+        if r["التاريخ"]:
+            h, m = map(int, r["الساعة_القاهرة"].split(":"))
+            d = dt.date.fromisoformat(r["التاريخ"])
+            when = dt.datetime(d.year, d.month, d.day, h, m, tzinfo=CAIRO)
+        out.append(dict(key=f"{r['اليوم']}|{r['الساعة_القاهرة']}|{PLAT[r['المنصة']]}|{r['رقم_الريل']}",
+                        platform=PLAT[r["المنصة"]], reel=r["رقم_الريل"], when=when,
+                        caption=cap, yt_title=r["عنوان_يوتيوب"], name=r["الريل"]))
+    return out
+
+def video_file(reel, platform):
+    sub = "long" if platform == "youtube_long" else "reels"
+    return os.path.join(ROOT, "videos", sub, f"{int(reel):02d}.mp4")
+
+def video_url(reel, platform):
+    # Buffer and Instagram fetch the file from a public URL (no upload endpoint)
+    base = os.environ["MEDIA_BASE_URL"].rstrip("/")
+    sub = "long" if platform == "youtube_long" else "reels"
+    return f"{base}/{sub}/{int(reel):02d}.mp4"
+
+def load_state():
+    return json.load(open(STATE, encoding="utf-8"))
+
+def save_state(s):
+    json.dump(s, open(STATE, "w", encoding="utf-8"), ensure_ascii=False, indent=1, sort_keys=True)

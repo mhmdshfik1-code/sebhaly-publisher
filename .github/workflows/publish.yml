@@ -1,0 +1,57 @@
+name: publish
+# Times are UTC. Egypt is UTC+2 in winter, UTC+3 in summer; the script reads every slot in Cairo time,
+# so extra runs are harmless (each post has a key in state/posted.json and is never posted twice).
+on:
+  schedule:
+    - cron: "17 5 * * *"            # prepare: ~07:17/08:17 Cairo, schedules today's YouTube/Facebook/TikTok at their slot
+    - cron: "3 10,11,18,19 * * *"    # slot: Instagram at 13:00 and 21:00 Cairo + catch-up
+    - cron: "41 10,11,18,19 * * *"   # fallback: if GitHub delayed or skipped the run above
+    - cron: "33 17 * * *"            # check: daily summary before the 21:00 Kuwait status page
+  workflow_dispatch:
+    inputs:
+      mode: {description: "prepare | slot | check | test | channels", default: "check", required: true}
+      platform: {description: "test only: youtube | facebook | tiktok", default: "youtube"}
+      reel: {description: "test only: reel number", default: "1"}
+permissions:
+  contents: write
+concurrency:
+  group: publish
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: {lfs: true}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -r requirements.txt
+      - name: pick mode
+        id: m
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then echo "mode=${{ inputs.mode }}" >> $GITHUB_OUTPUT
+          elif [ "${{ github.event.schedule }}" = "17 5 * * *" ]; then echo "mode=prepare" >> $GITHUB_OUTPUT
+          elif [ "${{ github.event.schedule }}" = "33 17 * * *" ]; then echo "mode=check" >> $GITHUB_OUTPUT
+          else echo "mode=slot" >> $GITHUB_OUTPUT; fi
+      - name: publish
+        env:
+          PUBLISHING_ENABLED: ${{ vars.PUBLISHING_ENABLED }}
+          MEDIA_BASE_URL: ${{ vars.MEDIA_BASE_URL }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          BUFFER_TIKTOK_CHANNEL_ID: ${{ secrets.BUFFER_TIKTOK_CHANNEL_ID }}
+        run: |
+          if [ "${{ steps.m.outputs.mode }}" = "test" ]; then
+            python -m publisher.main test --platform "${{ inputs.platform }}" --reel "${{ inputs.reel }}"
+          else python -m publisher.main "${{ steps.m.outputs.mode }}"; fi
+      - name: save state
+        if: always()
+        run: |
+          git config user.name "sebhaly-bot"; git config user.email "actions@users.noreply.github.com"
+          git add state/ && git commit -m "state: ${{ steps.m.outputs.mode }} $(date -u +%F_%H%M)" && git push || echo "no state change"

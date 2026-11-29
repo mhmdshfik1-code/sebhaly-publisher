@@ -1,0 +1,85 @@
+"""سيبهالي publisher.
+  python -m publisher.main prepare   # daily 07:xx Cairo: schedules today's YouTube/Facebook/TikTok at their slot
+  python -m publisher.main slot      # around each slot: Instagram at time + catch-up for anything missed (fallback)
+  python -m publisher.main test --platform youtube --reel 1   # one test (YouTube unlisted, Facebook unpublished)
+  python -m publisher.main check     # daily summary (posts/failures last 24h) -> state/summary.json
+Regular posting runs only when repo variable PUBLISHING_ENABLED == 'true' (off until الأثر finishes launch)."""
+import argparse, datetime as dt, json, os, sys, traceback
+from .common import load_rows, load_state, save_state, video_file, video_url, CAIRO, ROOT
+
+CATCHUP = dt.timedelta(hours=6)   # a slot missed by up to 6h is still posted by the next run
+LEAD = dt.timedelta(minutes=20)   # scheduled-ahead posts must be at least 20 min in the future
+
+def now(): return dt.datetime.now(CAIRO)
+def iso_utc(t): return t.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+def publish(row, when=None, test=False):
+    p, cap = row["platform"], row["caption"]
+    if p in ("youtube", "youtube_long"):
+        from . import youtube
+        return youtube.upload(video_file(row["reel"], p), row["yt_title"] or row["name"], cap,
+                              privacy="unlisted" if test else "public",
+                              publish_at=None if test or not when else iso_utc(when))
+    if p == "facebook":
+        from . import meta
+        return meta.facebook_reel(video_url(row["reel"], p), cap, published=not test,
+                                  scheduled_unix=None if test or not when else int(when.timestamp()))
+    if p == "instagram":
+        from . import meta
+        if test: raise SystemExit("Instagram has no unlisted mode: a test would be public. Needs Mohamed's OK.")
+        return meta.instagram_reel(video_url(row["reel"], p), cap)
+    if p == "tiktok":
+        from . import buffer
+        return buffer.tiktok_post(video_url(row["reel"], p), cap, None if not when else iso_utc(when))
+    raise ValueError(p)
+
+def run(rows, mode):
+    st, t, fails = load_state(), now(), 0
+    for r in rows:
+        if r["key"] in st or not r["when"]: continue
+        ahead = r["platform"] in ("youtube", "youtube_long", "facebook", "tiktok")
+        due = r["when"]
+        if mode == "prepare" and ahead and t + LEAD <= due and due.date() == t.date():
+            when = due                                   # platform publishes it itself at the slot
+        elif due <= t + dt.timedelta(minutes=5) and t - due <= CATCHUP:
+            when = None                                  # due now / missed -> post now (fallback)
+        else: continue
+        try:
+            res = publish(r, when)
+            st[r["key"]] = {"at": t.isoformat(), "scheduled_for": due.isoformat(), "result": res}
+            print("OK", r["key"], res)
+        except Exception as e:
+            fails += 1
+            st.setdefault("_failures", []).append({"key": r["key"], "at": t.isoformat(), "error": str(e)[:300]})
+            traceback.print_exc()
+        save_state(st)
+    return fails
+
+def check():
+    st, t = load_state(), now()
+    day = t - dt.timedelta(hours=24)
+    posts = [k for k, v in st.items() if not k.startswith("_") and dt.datetime.fromisoformat(v["at"]) >= day]
+    fails = [f for f in st.get("_failures", []) if dt.datetime.fromisoformat(f["at"]) >= day]
+    s = {"date": t.date().isoformat(), "posts_last_24h": len(posts), "publish_failures_last_24h": len(fails),
+         "failures": fails}
+    json.dump(s, open(os.path.join(ROOT, "state", "summary.json"), "w"), ensure_ascii=False, indent=1)
+    print(json.dumps(s, ensure_ascii=False))
+
+def main():
+    a = argparse.ArgumentParser(); a.add_argument("mode", choices=["prepare", "slot", "test", "check", "channels"])
+    a.add_argument("--platform"); a.add_argument("--reel", default="1"); x = a.parse_args()
+    if x.mode == "check": return check()
+    if x.mode == "channels":
+        from . import buffer
+        return print([(c["service"], c["name"], c["displayName"]) for c in buffer.channels()])
+    rows = load_rows()
+    if x.mode == "test":
+        r = next(r for r in rows if r["platform"] == x.platform and r["reel"] == str(x.reel))
+        res = publish(r, None, test=True)
+        st = load_state(); st.setdefault("_tests", []).append({"key": r["key"], "at": now().isoformat(), "result": res})
+        save_state(st); return print("TEST OK", res)
+    if os.environ.get("PUBLISHING_ENABLED") != "true":
+        return print("PUBLISHING_ENABLED is not 'true': regular posting is off (waits for الأثر launch + Mohamed).")
+    sys.exit(1 if run(rows, x.mode) else 0)
+
+if __name__ == "__main__": main()
