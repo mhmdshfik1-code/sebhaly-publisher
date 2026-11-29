@@ -24,6 +24,11 @@ def check():
     return {"page": page.get("name"), "page_followers": page.get("followers_count"), "ig": ig.get("username"),
             "ig_followers": ig.get("followers_count"), "token_type": dbg.get("type"), "expires_at": dbg.get("expires_at"), "app_id": dbg.get("app_id")}
 
+def delete_video(video_id):
+    # removes one page video (only after Mohamed's explicit OK)
+    tok = os.environ["FB_PAGE_TOKEN"]
+    return _ok(requests.delete(f"{G}/{video_id}", params=dict(access_token=tok), timeout=60))
+
 def facebook_reel(url, caption, scheduled_unix=None, published=True):
     # Page video via file_url; scheduled_publish_time makes Facebook post it at the slot
     page, tok = ids()["page"], os.environ["FB_PAGE_TOKEN"]

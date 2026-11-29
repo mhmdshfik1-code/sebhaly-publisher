@@ -9,7 +9,7 @@ on:
     - cron: "33 17 * * *"            # check: daily summary before the 21:00 Kuwait status page
   workflow_dispatch:
     inputs:
-      mode: {description: "prepare | slot | check | test | channels | meta_check", default: "check", required: true}
+      mode: {description: "prepare | slot | check | test | channels | meta_check | fb_delete", default: "check", required: true}
       platform: {description: "test only: youtube | facebook | tiktok", default: "youtube"}
       reel: {description: "test only: reel number (caption from the schedule)", default: "1"}
       video: {description: "test only: file path inside sebhaly-media (optional)", default: ""}
@@ -53,6 +53,7 @@ jobs:
         run: |
           if [ "${{ steps.m.outputs.mode }}" = "test" ]; then
             python -m publisher.main test --platform "${{ inputs.platform }}" --reel "${{ inputs.reel }}" --video "${{ inputs.video }}" $( [ "${{ inputs.public }}" = "yes" ] && echo --public )
+          elif [ "${{ steps.m.outputs.mode }}" = "fb_delete" ]; then python -m publisher.main fb_delete --video "${{ inputs.video }}"
           else python -m publisher.main "${{ steps.m.outputs.mode }}"; fi
       - name: save state
         if: always()
