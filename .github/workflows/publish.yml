@@ -19,6 +19,8 @@ concurrency:
   cancel-in-progress: false
 jobs:
   run:
+    # while posting is off, scheduled runs are skipped (a skipped job uses no Actions minutes)
+    if: vars.PUBLISHING_ENABLED == 'true' || github.event_name == 'workflow_dispatch' || github.event.schedule == '33 17 * * *'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
@@ -37,7 +39,7 @@ jobs:
       - name: publish
         env:
           PUBLISHING_ENABLED: ${{ vars.PUBLISHING_ENABLED }}
-          MEDIA_BASE_URL: ${{ vars.MEDIA_BASE_URL }}
+          MEDIA_BASE_URL: ${{ vars.MEDIA_BASE_URL || 'https://raw.githubusercontent.com/mhmdshfik1-code/sebhaly-media/main' }}
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
