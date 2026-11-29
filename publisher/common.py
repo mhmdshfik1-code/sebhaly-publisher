@@ -29,9 +29,12 @@ def load_rows():
                         caption=cap, yt_title=r["عنوان_يوتيوب"], name=r["الريل"]))
     return out
 
-def video_file(reel, platform):
-    sub = "long" if platform == "youtube_long" else "reels"
-    return os.path.join(ROOT, "videos", sub, f"{int(reel):02d}.mp4")
+def download(url):
+    # every video lives once, in the public media repo; YouTube needs the bytes, so fetch them
+    import requests, tempfile
+    r = requests.get(url, timeout=300); r.raise_for_status()
+    f = tempfile.NamedTemporaryFile(suffix=".mp4", delete=False); f.write(r.content); f.close()
+    return f.name
 
 def video_url(reel, platform):
     # Buffer and Instagram fetch the file from a public URL (no upload endpoint)

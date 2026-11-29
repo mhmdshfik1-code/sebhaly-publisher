@@ -5,7 +5,7 @@
   python -m publisher.main check     # daily summary (posts/failures last 24h) -> state/summary.json
 Regular posting runs only when repo variable PUBLISHING_ENABLED == 'true' (off until الأثر finishes launch)."""
 import argparse, datetime as dt, json, os, sys, traceback
-from .common import load_rows, load_state, save_state, video_file, video_url, CAIRO, ROOT
+from .common import load_rows, load_state, save_state, video_url, download, CAIRO, ROOT
 
 CATCHUP = dt.timedelta(hours=6)   # a slot missed by up to 6h is still posted by the next run
 LEAD = dt.timedelta(minutes=20)   # scheduled-ahead posts must be at least 20 min in the future
@@ -13,24 +13,27 @@ LEAD = dt.timedelta(minutes=20)   # scheduled-ahead posts must be at least 20 mi
 def now(): return dt.datetime.now(CAIRO)
 def iso_utc(t): return t.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
-def publish(row, when=None, test=False):
+def publish(row, when=None, test=False, url=None):
     p, cap = row["platform"], row["caption"]
+    url = url or video_url(row["reel"], p)
     if p in ("youtube", "youtube_long"):
         from . import youtube
-        return youtube.upload(video_file(row["reel"], p), row["yt_title"] or row["name"], cap,
+        title = row["yt_title"] or row["name"]
+        if test: title = "تجربة — " + title
+        return youtube.upload(download(url), title, cap,
                               privacy="unlisted" if test else "public",
                               publish_at=None if test or not when else iso_utc(when))
     if p == "facebook":
         from . import meta
-        return meta.facebook_reel(video_url(row["reel"], p), cap, published=not test,
+        return meta.facebook_reel(url, cap, published=not test,
                                   scheduled_unix=None if test or not when else int(when.timestamp()))
     if p == "instagram":
         from . import meta
         if test: raise SystemExit("Instagram has no unlisted mode: a test would be public. Needs Mohamed's OK.")
-        return meta.instagram_reel(video_url(row["reel"], p), cap)
+        return meta.instagram_reel(url, cap)
     if p == "tiktok":
         from . import buffer
-        return buffer.tiktok_post(video_url(row["reel"], p), cap, None if not when else iso_utc(when))
+        return buffer.tiktok_post(url, cap, None if not when else iso_utc(when))
     raise ValueError(p)
 
 def run(rows, mode):
@@ -67,7 +70,8 @@ def check():
 
 def main():
     a = argparse.ArgumentParser(); a.add_argument("mode", choices=["prepare", "slot", "test", "check", "channels"])
-    a.add_argument("--platform"); a.add_argument("--reel", default="1"); x = a.parse_args()
+    a.add_argument("--platform"); a.add_argument("--reel", default="1"); a.add_argument("--video", default="")
+    x = a.parse_args()
     if x.mode == "check": return check()
     if x.mode == "channels":
         from . import buffer
@@ -75,7 +79,8 @@ def main():
     rows = load_rows()
     if x.mode == "test":
         r = next(r for r in rows if r["platform"] == x.platform and r["reel"] == str(x.reel))
-        res = publish(r, None, test=True)
+        url = (os.environ["MEDIA_BASE_URL"].rstrip("/") + "/" + x.video.lstrip("/")) if x.video else None
+        res = publish(r, None, test=True, url=url)
         st = load_state(); st.setdefault("_tests", []).append({"key": r["key"], "at": now().isoformat(), "result": res})
         save_state(st); return print("TEST OK", res)
     if os.environ.get("PUBLISHING_ENABLED") != "true":

@@ -11,7 +11,8 @@ on:
     inputs:
       mode: {description: "prepare | slot | check | test | channels", default: "check", required: true}
       platform: {description: "test only: youtube | facebook | tiktok", default: "youtube"}
-      reel: {description: "test only: reel number", default: "1"}
+      reel: {description: "test only: reel number (caption from the schedule)", default: "1"}
+      video: {description: "test only: file path inside sebhaly-media (optional)", default: ""}
 permissions:
   contents: write
 concurrency:
@@ -50,7 +51,7 @@ jobs:
           BUFFER_TIKTOK_CHANNEL_ID: ${{ secrets.BUFFER_TIKTOK_CHANNEL_ID }}
         run: |
           if [ "${{ steps.m.outputs.mode }}" = "test" ]; then
-            python -m publisher.main test --platform "${{ inputs.platform }}" --reel "${{ inputs.reel }}"
+            python -m publisher.main test --platform "${{ inputs.platform }}" --reel "${{ inputs.reel }}" --video "${{ inputs.video }}"
           else python -m publisher.main "${{ steps.m.outputs.mode }}"; fi
       - name: save state
         if: always()
