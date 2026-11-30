@@ -52,6 +52,20 @@ ck("الصوت مايقطّعش (peak ≤ −0.5 dB)", mx <= -0.5, f"{mx} dB")
 sd = sh(["ffmpeg", "-v", "info", "-i", V, "-af", "silencedetect=noise=-45dB:d=1.5", "-f", "null", "-"])
 sil = re.findall(r"silence_duration: ([\d.]+)", sd)
 ck("مافيش سكوت أطول من 1.5 ث", not sil, str(sil))
+# أول ثانية: مافيش سكوت (طلب ثريد المشاهدات 2026-11-30: الاحتفاظ بيقع في أول ثانية). نوافذ 50ms، سكوت = أقل من −45 dB.
+import array, math
+raw = subprocess.run(["ffmpeg", "-v", "error", "-t", "1.0", "-i", V, "-ac", "1", "-ar", "8000", "-f", "s16le", "-"], capture_output=True).stdout
+a = array.array("h", raw); w = 400
+lv = [20 * math.log10(max(1, math.sqrt(sum(x * x for x in a[k:k + w]) / w)) / 32768) for k in range(0, len(a) - w + 1, w)]
+first = next((k * .05 for k, v in enumerate(lv) if v > -35), 1.0)
+gap = run_ = 0
+for v in lv:
+    run_ = run_ + 1 if v < -45 else 0; gap = max(gap, run_)
+R["first_sound_s"] = round(first, 2); R["longest_gap_first_second_s"] = round(gap * .05, 2)
+ok0 = first <= 0.2 and gap * .05 <= 0.3
+msg = f"أول صوت {first:.2f} ث، وأطول سكوت في أول ثانية {gap * .05:.2f} ث"
+if N >= 7: ck("الصوت من أول فريم ومافيش سكوت > 0.3 ث في أول ثانية", ok0, msg)
+elif not ok0: R.setdefault("warnings", []).append(msg + " (إجباري من ريل 7)")
 for ht in g["hero_times"]:
     a = sh(["ffmpeg", "-v", "info", "-ss", f"{max(0, ht - .05):.2f}", "-t", "0.4", "-i", V, "-af", "volumedetect", "-f", "null", "-"])
     m = float(re.search(r"max_volume: (-?[\d.]+) dB", a).group(1))
@@ -105,4 +119,4 @@ R["auto_pass"] = not R["fails"]
 R["visual"] = {k: None for k in ["مافيش نص مقصوص أو تحت أزرار المنصة", "الشخصيات واضحة ومميزة", "الإملاء والتشكيل سليم", "الهوك واضح في أول ثانيتين", "الإفيه مصري وطبيعي مش مصنوع", "كارت النهاية: دعوة الحفظ والمتابعة والطلب من البايو", "مافيش كارت مؤثر ولا شعار قديم", "الحركة سلسة ومافيش تقطيع"]}
 R["visual_reviewed_by"] = None
 json.dump(R, open(f"{OUTD}/{N:02d}.json", "w"), ensure_ascii=False, indent=1)
-print("AUTO", "PASS" if R["auto_pass"] else "FAIL", len(R["checks"]), "checks"); [print(" ✗", f) for f in R["fails"]]
+print("AUTO", "PASS" if R["auto_pass"] else "FAIL", len(R["checks"]), "checks"); [print(" ✗", f) for f in R["fails"]]; [print(" ⚠", w) for w in R.get("warnings", [])]
