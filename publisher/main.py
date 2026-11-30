@@ -5,7 +5,7 @@
   python -m publisher.main check     # daily summary (posts/failures last 24h) -> state/summary.json
 Regular posting runs only when repo variable PUBLISHING_ENABLED == 'true' (off until الأثر finishes launch)."""
 import argparse, datetime as dt, json, os, sys, traceback
-from .common import load_rows, load_state, save_state, video_url, download, CAIRO, ROOT
+from .common import qa_gate, load_rows, load_state, save_state, video_url, download, CAIRO, ROOT
 
 CATCHUP = dt.timedelta(hours=6)   # a slot missed by up to 6h is still posted by the next run
 LEAD = dt.timedelta(minutes=20)   # scheduled-ahead posts must be at least 20 min in the future
@@ -15,7 +15,8 @@ def iso_utc(t): return t.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%S
 
 def publish(row, when=None, test=False, url=None):
     p, cap = row["platform"], row["caption"]
-    url = url or video_url(row["reel"], p)
+    if not url:  # standard reel: must pass QA (a custom --video test file is checked by hand)
+        url = video_url(row["reel"], p); qa_gate(row["reel"], p, url)
     if p in ("youtube", "youtube_long"):
         from . import youtube
         title = row["yt_title"] or row["name"]

@@ -42,6 +42,21 @@ def video_url(reel, platform):
     sub = "long" if platform == "youtube_long" else "reels"
     return f"{base}/{sub}/{int(reel):02d}.mp4"
 
+def qa_gate(reel, platform, url):
+    """قرار محمد 2026-11-30: مافيش ريل ينزل من غير فحص جودة ناجح (أوتوماتيك + بالعين) لنفس الملف بالظبط."""
+    import requests, hashlib
+    base = os.environ["MEDIA_BASE_URL"].rstrip("/")
+    sub = "long" if platform == "youtube_long" else "reels"
+    r = requests.get(f"{base}/qa/{sub}_{int(reel):02d}.json", timeout=60)
+    if r.status_code != 200: raise RuntimeError(f"QA BLOCK: no QA report for {sub} {reel}")
+    q = r.json()
+    if not q.get("auto_pass"): raise RuntimeError(f"QA BLOCK: auto checks failed: {q.get('fails')}")
+    bad = [k for k, v in (q.get("visual") or {}).items() if v is not True]
+    if bad or not q.get("visual_reviewed_by"): raise RuntimeError(f"QA BLOCK: visual review missing: {bad}")
+    v = requests.get(url, timeout=300); v.raise_for_status()
+    if hashlib.sha256(v.content).hexdigest() != q.get("sha256"): raise RuntimeError("QA BLOCK: video changed after QA (sha256 mismatch)")
+    return True
+
 def load_state():
     return json.load(open(STATE, encoding="utf-8"))
 
