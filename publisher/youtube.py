@@ -29,6 +29,13 @@ def followers(handle="@sebhalyeg"):
     s = it[0]["statistics"]
     return (None, "عدد المشتركين مخفي في إعدادات القناة") if s.get("hiddenSubscriberCount") else (int(s.get("subscriberCount", 0)), None)
 
+def delete(video_id):
+    """videos.delete (only after Mohamed's explicit OK). Needs a youtube/force-ssl scope on the token."""
+    r = requests.delete("https://www.googleapis.com/youtube/v3/videos", params=dict(id=video_id),
+                        headers={"Authorization": f"Bearer {access_token()}"}, timeout=30)
+    if r.status_code >= 400: raise RuntimeError(f"YouTube {r.status_code} {r.text[:300]}")
+    return {"deleted": video_id}
+
 def upload(path, title, description, privacy="public", publish_at=None, shorts=True):
     status = {"privacyStatus": privacy, "selfDeclaredMadeForKids": False,
               "containsSyntheticMedia": True}  # Altered or synthetic content = yes (our rule)
