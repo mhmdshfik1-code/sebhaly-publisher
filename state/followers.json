@@ -1,0 +1,19 @@
+{
+ "at": "2026-12-01T01:20:42.495550+02:00",
+ "youtube": {
+  "value": 0,
+  "why": null
+ },
+ "facebook": {
+  "value": 0,
+  "why": null
+ },
+ "instagram": {
+  "value": 1,
+  "why": null
+ },
+ "tiktok": {
+  "value": null,
+  "why": "Buffer المجاني مابيدّيش عدد المتابعين، ومافيش TikTok API عندنا"
+ }
+}
