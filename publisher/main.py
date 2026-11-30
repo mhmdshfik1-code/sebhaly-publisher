@@ -8,6 +8,7 @@ import argparse, datetime as dt, json, os, sys, traceback
 from .common import qa_gate, load_rows, load_state, save_state, video_url, download, CAIRO, ROOT
 
 CATCHUP = dt.timedelta(hours=6)   # a slot missed by up to 6h is still posted by the next run
+AHEAD = dt.timedelta(hours=36)   # GitHub cron can skip a whole day: schedule up to 36 h ahead natively
 LEAD = dt.timedelta(minutes=20)   # scheduled-ahead posts must be at least 20 min in the future
 
 def now(): return dt.datetime.now(CAIRO)
@@ -55,11 +56,15 @@ def run(rows, mode):
         if r["key"] in st or not r["when"]: continue
         ahead = r["platform"] in ("youtube", "youtube_long", "facebook", "tiktok") or (r["platform"] == "instagram" and ig_via_buffer())
         due = r["when"]
-        if mode == "prepare" and ahead and t + LEAD <= due and due.date() == t.date():
+        if mode == "prepare" and ahead and t + LEAD <= due <= t + AHEAD:
             when = due                                   # platform publishes it itself at the slot
         elif due <= t + dt.timedelta(minutes=5) and t - due <= CATCHUP:
             when = None                                  # due now / missed -> post now (fallback)
-        else: continue
+        else:
+            if due < t - CATCHUP and not any(f.get("key") == r["key"] for f in st.get("_missed", [])):
+                st.setdefault("_missed", []).append({"key": r["key"], "due": due.isoformat(), "noticed": t.isoformat()})
+                print("MISSED (more than 6 h late, not posted):", r["key"])
+            continue
         try:
             res = publish(r, when)
             st[r["key"]] = {"at": t.isoformat(), "scheduled_for": due.isoformat(), "result": res}
