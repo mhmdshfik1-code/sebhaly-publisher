@@ -37,6 +37,48 @@ def facebook_reel(url, caption, scheduled_unix=None, published=True):
     elif not published: data.update(published="false")
     return _ok(requests.post(f"{G}/{page}/videos", data=data, timeout=300))
 
+def facebook_reel_native(path, caption, title="", scheduled_unix=None):
+    """Real Facebook Reel (Reels tab/feed), not a plain page video: /videos uploads get far less reach.
+    https://developers.facebook.com/documentation/video-api/guides/reels-publishing (read 2026-11-30):
+    start -> upload bytes to rupload -> finish (PUBLISHED or SCHEDULED: >10 min and <29 days ahead).
+    is_ai_generated=true = Facebook's own AI label (our disclosure rule)."""
+    page, tok = ids()["page"], os.environ["FB_PAGE_TOKEN"]
+    st = _ok(requests.post(f"{G}/{page}/video_reels", data=dict(upload_phase="start", access_token=tok), timeout=60))
+    vid, size = st["video_id"], os.path.getsize(path)
+    with open(path, "rb") as f:  # bytes, not file_url: raw.githubusercontent robots.txt is not guaranteed for facebookexternalhit
+        up = requests.post(st.get("upload_url") or f"https://rupload.facebook.com/video-upload/{G.rsplit('/',1)[1]}/{vid}",
+                           data=f, timeout=600, headers={"Authorization": f"OAuth {tok}", "offset": "0",
+                           "file_size": str(size), "Content-Type": "application/octet-stream"})
+    _ok(up)
+    fin = dict(video_id=vid, upload_phase="finish", description=caption, is_ai_generated="true", access_token=tok)
+    if title: fin["title"] = title[:100]
+    if scheduled_unix: fin.update(video_state="SCHEDULED", scheduled_publish_time=str(scheduled_unix))
+    else: fin["video_state"] = "PUBLISHED"
+    res = _ok(requests.post(f"{G}/{page}/video_reels", data=fin, timeout=120))
+    if not res.get("success"): raise RuntimeError(f"FB reel finish failed: {res}")
+    return {"id": vid, "type": "reel", "state": fin["video_state"]}
+
+def video_status(video_id):
+    return _ok(requests.get(f"{G}/{video_id}", params=dict(fields="status,permalink_url", access_token=os.environ["FB_PAGE_TOKEN"]), timeout=30))
+
+def stats_fb(video_id):
+    tok = os.environ["FB_PAGE_TOKEN"]
+    try:  # reels: blue_reels_play_count / post_impressions_unique; plain videos: total_video_views
+        d = _ok(requests.get(f"{G}/{video_id}/video_insights", params=dict(access_token=tok), timeout=30)).get("data", [])
+        return {m["name"]: (m.get("values") or [{}])[0].get("value") for m in d}
+    except Exception as e: return {"error": str(e)[:200]}
+
+def stats_ig(media_id):
+    tok = os.environ["FB_PAGE_TOKEN"]
+    out = {}
+    try: out.update(_ok(requests.get(f"{G}/{media_id}", params=dict(fields="like_count,comments_count", access_token=tok), timeout=30)))
+    except Exception as e: out["error"] = str(e)[:200]
+    try:
+        d = _ok(requests.get(f"{G}/{media_id}/insights", params=dict(metric="views,reach,saved,shares,ig_reels_avg_watch_time", access_token=tok), timeout=30)).get("data", [])
+        out.update({m["name"]: (m.get("values") or [{}])[0].get("value") for m in d})
+    except Exception as e: out["insights_error"] = str(e)[:200]
+    return out
+
 def instagram_reel(url, caption):
     # https://developers.facebook.com/docs/instagram-platform/content-publishing
     ig, tok = ids()["ig"], os.environ["FB_PAGE_TOKEN"]
