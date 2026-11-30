@@ -141,17 +141,21 @@ def check():
     print(json.dumps(s, ensure_ascii=False))
 
 def main():
-    a = argparse.ArgumentParser(); a.add_argument("mode", choices=["prepare", "slot", "test", "check", "channels", "meta_check", "fb_delete", "fb_upgrade", "stats", "followers", "delete"])
+    a = argparse.ArgumentParser(); a.add_argument("mode", choices=["prepare", "slot", "test", "check", "channels", "meta_check", "fb_delete", "fb_upgrade", "stats", "followers", "delete", "waitlist"])
     a.add_argument("--platform"); a.add_argument("--reel", default="1"); a.add_argument("--video", default=""); a.add_argument("--public", action="store_true")
     x = a.parse_args()
     if x.mode == "check":
         check()
-        for f in (followers, stats):   # never let these break the daily check
+        from . import waitlist
+        for f in (followers, stats, waitlist.run):   # never let these break the daily check
             try: f()
             except Exception: traceback.print_exc()
         return
     if x.mode == "stats": return stats()
     if x.mode == "followers": return followers()
+    if x.mode == "waitlist":
+        from . import waitlist
+        return waitlist.run()
     if x.mode == "fb_upgrade": return fb_upgrade()
     if x.mode == "meta_check":  # no secrets printed: names, follower counts, token type/expiry only
         from . import meta

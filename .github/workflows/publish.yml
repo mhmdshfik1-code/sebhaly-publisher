@@ -11,7 +11,7 @@ on:
     - cron: "33 17 * * *"            # check: daily summary before the 21:00 Kuwait status page
   workflow_dispatch:
     inputs:
-      mode: {description: "prepare | slot | check | stats | followers | fb_upgrade | test | channels | meta_check | fb_delete | delete", default: "check", required: true}
+      mode: {description: "prepare | slot | check | stats | followers | waitlist | fb_upgrade | test | channels | meta_check | fb_delete | delete", default: "check", required: true}
       platform: {description: "test only: youtube | facebook | tiktok", default: "youtube"}
       reel: {description: "test only: reel number (caption from the schedule)", default: "1"}
       video: {description: "test only: file path inside sebhaly-media (optional)", default: ""}
