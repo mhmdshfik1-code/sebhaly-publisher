@@ -28,6 +28,9 @@ def publish(row, when=None, test=False, url=None):
         from . import meta
         return meta.facebook_reel(url, cap, published=not test,
                                   scheduled_unix=None if test or not when else int(when.timestamp()))
+    if p == "instagram" and ig_via_buffer():
+        from . import buffer
+        return buffer.instagram_post(url, cap, None if not when else iso_utc(when))
     if p == "instagram":
         from . import meta
         if test: raise SystemExit("Instagram has no unlisted mode: a test would be public. Needs Mohamed's OK.")
@@ -37,11 +40,20 @@ def publish(row, when=None, test=False, url=None):
         return buffer.tiktok_post(url, cap, None if not when else iso_utc(when))
     raise ValueError(p)
 
+_igb = None
+def ig_via_buffer():
+    global _igb
+    if _igb is None:
+        try:
+            from . import buffer; _igb = bool(buffer.instagram_channel_id())
+        except Exception: _igb = False
+    return _igb
+
 def run(rows, mode):
     st, t, fails = load_state(), now(), 0
     for r in rows:
         if r["key"] in st or not r["when"]: continue
-        ahead = r["platform"] in ("youtube", "youtube_long", "facebook", "tiktok")
+        ahead = r["platform"] in ("youtube", "youtube_long", "facebook", "tiktok") or (r["platform"] == "instagram" and ig_via_buffer())
         due = r["when"]
         if mode == "prepare" and ahead and t + LEAD <= due and due.date() == t.date():
             when = due                                   # platform publishes it itself at the slot
