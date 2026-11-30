@@ -19,6 +19,16 @@ def stats(ids):
     if r.status_code >= 400: return {"error": f"{r.status_code} {r.text[:200]}"}
     return {i["id"]: i["statistics"] for i in r.json().get("items", [])}
 
+def followers(handle="@sebhalyeg"):
+    """subscriberCount of our channel (channels.list forHandle); None + reason if hidden or refused."""
+    r = requests.get("https://www.googleapis.com/youtube/v3/channels", params=dict(part="statistics", forHandle=handle),
+                     headers={"Authorization": f"Bearer {access_token()}"}, timeout=30)
+    if r.status_code >= 400: return None, f"YouTube {r.status_code}"
+    it = r.json().get("items") or []
+    if not it: return None, "القناة مش لاقيها بالاسم"
+    s = it[0]["statistics"]
+    return (None, "عدد المشتركين مخفي في إعدادات القناة") if s.get("hiddenSubscriberCount") else (int(s.get("subscriberCount", 0)), None)
+
 def upload(path, title, description, privacy="public", publish_at=None, shorts=True):
     status = {"privacyStatus": privacy, "selfDeclaredMadeForKids": False,
               "containsSyntheticMedia": True}  # Altered or synthetic content = yes (our rule)

@@ -113,6 +113,23 @@ def stats():
     json.dump(out, open(os.path.join(ROOT, "state", "stats.json"), "w"), ensure_ascii=False, indent=1)
     print(json.dumps(out, ensure_ascii=False)[:3000])
 
+def followers():
+    """Real follower counts -> state/followers.json. Unknown = value null + reason (never a bare null)."""
+    from . import meta, youtube
+    out = {"at": now().isoformat()}
+    try: v, why = youtube.followers()
+    except Exception as e: v, why = None, f"YouTube: {type(e).__name__}"
+    out["youtube"] = {"value": v, "why": why}
+    try:
+        m = meta.check()
+        out["facebook"] = {"value": m.get("page_followers"), "why": None if m.get("page_followers") is not None else "Meta مارجّعش العدد"}
+        out["instagram"] = {"value": m.get("ig_followers"), "why": None if m.get("ig_followers") is not None else "Meta مارجّعش العدد"}
+    except Exception as e:
+        out["facebook"] = out["instagram"] = {"value": None, "why": f"Meta: {str(e)[:80]}"}
+    out["tiktok"] = {"value": None, "why": "Buffer المجاني مابيدّيش عدد المتابعين، ومافيش TikTok API عندنا"}
+    json.dump(out, open(os.path.join(ROOT, "state", "followers.json"), "w"), ensure_ascii=False, indent=1)
+    print(json.dumps(out, ensure_ascii=False))
+
 def check():
     st, t = load_state(), now()
     day = t - dt.timedelta(hours=24)
@@ -124,14 +141,17 @@ def check():
     print(json.dumps(s, ensure_ascii=False))
 
 def main():
-    a = argparse.ArgumentParser(); a.add_argument("mode", choices=["prepare", "slot", "test", "check", "channels", "meta_check", "fb_delete", "fb_upgrade", "stats"])
+    a = argparse.ArgumentParser(); a.add_argument("mode", choices=["prepare", "slot", "test", "check", "channels", "meta_check", "fb_delete", "fb_upgrade", "stats", "followers"])
     a.add_argument("--platform"); a.add_argument("--reel", default="1"); a.add_argument("--video", default=""); a.add_argument("--public", action="store_true")
     x = a.parse_args()
     if x.mode == "check":
         check()
-        try: return stats()   # never let stats break the daily check
-        except Exception: return traceback.print_exc()
+        for f in (followers, stats):   # never let these break the daily check
+            try: f()
+            except Exception: traceback.print_exc()
+        return
     if x.mode == "stats": return stats()
+    if x.mode == "followers": return followers()
     if x.mode == "fb_upgrade": return fb_upgrade()
     if x.mode == "meta_check":  # no secrets printed: names, follower counts, token type/expiry only
         from . import meta
