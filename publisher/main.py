@@ -27,8 +27,9 @@ def publish(row, when=None, test=False, url=None):
                               publish_at=None if test or not when else iso_utc(when))
     if p == "facebook":
         from . import meta
-        return meta.facebook_reel(url, cap, published=not test,
-                                  scheduled_unix=None if test or not when else int(when.timestamp()))
+        if test:  # DRAFT reel = not public
+            return meta.facebook_reel_native(download(url), cap, draft=True)
+        return meta.facebook_reel_native(download(url), cap, scheduled_unix=None if not when else int(when.timestamp()))
     if p == "instagram" and ig_via_buffer():
         from . import buffer
         return buffer.instagram_post(url, cap, None if not when else iso_utc(when))
@@ -76,6 +77,42 @@ def run(rows, mode):
         save_state(st)
     return fails
 
+def fb_upgrade():
+    """Re-schedule Facebook posts that were scheduled as plain page videos (before 2026-11-30) as real Reels.
+    New reel first, old (unpublished, scheduled) video deleted only after the reel is accepted."""
+    from . import meta
+    st, t, rows = load_state(), now(), {r["key"]: r for r in load_rows()}
+    for k, v in list(st.items()):
+        if k.startswith("_") or "|facebook|" not in k or v.get("result", {}).get("type") == "reel": continue
+        due = v.get("scheduled_for") and dt.datetime.fromisoformat(v["scheduled_for"])
+        if not due or due < t + dt.timedelta(minutes=15) or k not in rows: continue
+        old = v["result"]["id"]
+        try:
+            res = publish(rows[k], due)
+            st[k] = {"at": t.isoformat(), "scheduled_for": due.isoformat(), "result": res, "replaced": old}
+            save_state(st)
+            meta.delete_video(old); print("UPGRADED", k, old, "->", res)
+        except Exception as e:
+            st.setdefault("_failures", []).append({"key": k, "at": t.isoformat(), "error": "fb_upgrade: " + str(e)[:300]})
+            save_state(st); traceback.print_exc()
+
+def stats():
+    """Views per post -> state/stats.json (input for the weekly analytics: double what works, drop weak ideas)."""
+    from . import meta, youtube
+    st, out = load_state(), {"at": now().isoformat(), "posts": {}}
+    yt = [v["result"]["id"] for k, v in st.items() if not k.startswith("_") and "|youtube" in k and v.get("result", {}).get("id")]
+    ys = youtube.stats(yt) if yt else {}
+    for k, v in st.items():
+        if k.startswith("_"): continue
+        rid, p = (v.get("result") or {}).get("id"), k.split("|")[2]
+        if not rid: continue
+        if p.startswith("youtube"): out["posts"][k] = ys.get(rid, ys if "error" in ys else {})
+        elif p == "facebook": out["posts"][k] = meta.stats_fb(rid)
+        elif p == "instagram": out["posts"][k] = meta.stats_ig(rid)
+        else: out["posts"][k] = {"note": "TikTok via Buffer: no view API on the free plan"}
+    json.dump(out, open(os.path.join(ROOT, "state", "stats.json"), "w"), ensure_ascii=False, indent=1)
+    print(json.dumps(out, ensure_ascii=False)[:3000])
+
 def check():
     st, t = load_state(), now()
     day = t - dt.timedelta(hours=24)
@@ -87,10 +124,15 @@ def check():
     print(json.dumps(s, ensure_ascii=False))
 
 def main():
-    a = argparse.ArgumentParser(); a.add_argument("mode", choices=["prepare", "slot", "test", "check", "channels", "meta_check", "fb_delete"])
+    a = argparse.ArgumentParser(); a.add_argument("mode", choices=["prepare", "slot", "test", "check", "channels", "meta_check", "fb_delete", "fb_upgrade", "stats"])
     a.add_argument("--platform"); a.add_argument("--reel", default="1"); a.add_argument("--video", default=""); a.add_argument("--public", action="store_true")
     x = a.parse_args()
-    if x.mode == "check": return check()
+    if x.mode == "check":
+        check()
+        try: return stats()   # never let stats break the daily check
+        except Exception: return traceback.print_exc()
+    if x.mode == "stats": return stats()
+    if x.mode == "fb_upgrade": return fb_upgrade()
     if x.mode == "meta_check":  # no secrets printed: names, follower counts, token type/expiry only
         from . import meta
         return print(json.dumps(meta.check(), ensure_ascii=False))

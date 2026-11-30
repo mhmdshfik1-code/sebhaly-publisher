@@ -9,13 +9,23 @@ def access_token():
         grant_type="refresh_token"), timeout=30)
     r.raise_for_status(); return r.json()["access_token"]
 
+TAGS = ["سيبهالي", "CV", "سيرة ذاتية", "وظائف مصر", "شغل", "خريجين", "انترفيو", "لينكدإن", "كوميديا مصرية", "Shorts"]
+
+def stats(ids):
+    """views/likes/comments for our own videos (videos.list; needs a read scope on the token — best effort)."""
+    tok = access_token()
+    r = requests.get("https://www.googleapis.com/youtube/v3/videos", params=dict(part="statistics", id=",".join(ids)),
+                     headers={"Authorization": f"Bearer {tok}"}, timeout=30)
+    if r.status_code >= 400: return {"error": f"{r.status_code} {r.text[:200]}"}
+    return {i["id"]: i["statistics"] for i in r.json().get("items", [])}
+
 def upload(path, title, description, privacy="public", publish_at=None, shorts=True):
     status = {"privacyStatus": privacy, "selfDeclaredMadeForKids": False,
               "containsSyntheticMedia": True}  # Altered or synthetic content = yes (our rule)
     if publish_at:  # YouTube publishes it by itself at this time; must be private until then
         status.update(privacyStatus="private", publishAt=publish_at)
     body = {"snippet": {"title": title[:100], "description": description, "categoryId": "27",
-                        "defaultLanguage": "ar"}, "status": status}
+                        "defaultLanguage": "ar", "defaultAudioLanguage": "ar", "tags": TAGS}, "status": status}
     tok = access_token()
     size = os.path.getsize(path)
     r = requests.post(UPLOAD, json=body, timeout=60, headers={"Authorization": f"Bearer {tok}",
