@@ -27,8 +27,8 @@ def publish(row, when=None, test=False, url=None):
                               publish_at=None if test or not when else iso_utc(when))
     if p == "facebook":
         from . import meta
-        if test:  # plain unpublished page video: the Reels API has no unlisted mode
-            return meta.facebook_reel(url, cap, published=False)
+        if test:  # DRAFT reel = not public
+            return meta.facebook_reel_native(download(url), cap, draft=True)
         return meta.facebook_reel_native(download(url), cap, scheduled_unix=None if not when else int(when.timestamp()))
     if p == "instagram" and ig_via_buffer():
         from . import buffer
