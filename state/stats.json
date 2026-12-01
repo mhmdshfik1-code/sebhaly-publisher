@@ -1,21 +1,21 @@
 {
- "at": "2026-11-30T21:01:59.068681+02:00",
+ "at": "2026-12-01T09:53:26.902199+02:00",
  "posts": {
   "1|13:00|facebook|1": {
-   "error": "Meta 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
+   "error": "Meta 400: {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (video_insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A7Zqd5H9H8L646hvU1Olbp7\"}}"
   },
   "1|13:00|instagram|1": {
    "id": "18014749770002301",
    "comments_count": 0,
    "like_count": 1,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AJz7UvF9-cfdi6r7DftCSsH\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AnKNNNewk0FH7vHEUgYQHzs\"}}"
   },
   "1|13:00|tiktok|1": {
    "note": "TikTok via Buffer: no view API on the free plan"
   },
   "1|13:00|youtube|1": {
-   "viewCount": "190",
-   "likeCount": "1",
+   "viewCount": "191",
+   "likeCount": "2",
    "dislikeCount": "0",
    "favoriteCount": "0",
    "commentCount": "0"
@@ -27,14 +27,14 @@
    "id": "18163576930503366",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"APU6Y6vrG4FLV_bbYghS7v0\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Aldy10nU9VPcv19nf0AX_6M\"}}"
   },
   "1|21:00|tiktok|2": {
    "note": "TikTok via Buffer: no view API on the free plan"
   },
   "1|21:00|youtube|2": {
-   "viewCount": "0",
-   "likeCount": "0",
+   "viewCount": "7",
+   "likeCount": "1",
    "dislikeCount": "0",
    "favoriteCount": "0",
    "commentCount": "0"
@@ -59,6 +59,32 @@
    "note": "TikTok via Buffer: no view API on the free plan"
   },
   "2|21:00|youtube|4": {
+   "viewCount": "0",
+   "likeCount": "0",
+   "dislikeCount": "0",
+   "favoriteCount": "0",
+   "commentCount": "0"
+  },
+  "3|13:00|facebook|5": {
+   "error": "Meta 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
+  },
+  "3|13:00|tiktok|5": {
+   "note": "TikTok via Buffer: no view API on the free plan"
+  },
+  "3|13:00|youtube|5": {
+   "viewCount": "0",
+   "likeCount": "0",
+   "dislikeCount": "0",
+   "favoriteCount": "0",
+   "commentCount": "0"
+  },
+  "3|21:00|facebook|6": {
+   "error": "Meta 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
+  },
+  "3|21:00|tiktok|6": {
+   "note": "TikTok via Buffer: no view API on the free plan"
+  },
+  "3|21:00|youtube|6": {
    "viewCount": "0",
    "likeCount": "0",
    "dislikeCount": "0",
