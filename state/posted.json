@@ -153,11 +153,36 @@
   },
   "scheduled_for": "2026-12-02T13:00:00+02:00"
  },
+ "3|21:00|tiktok|6": {
+  "at": "2026-12-01T09:09:45.274527+02:00",
+  "result": {
+   "dueAt": "2026-12-02T19:00:00.000Z",
+   "id": "6b0e72bad9c179bf356157b5",
+   "status": "scheduled"
+  },
+  "scheduled_for": "2026-12-02T21:00:00+02:00"
+ },
+ "3|21:00|youtube|6": {
+  "at": "2026-12-01T09:09:45.274527+02:00",
+  "result": {
+   "id": "rK4ZezcOVdY",
+   "privacy": "private",
+   "upload_status": "uploaded"
+  },
+  "scheduled_for": "2026-12-02T21:00:00+02:00"
+ },
  "_deleted": [
   {
    "at": "2026-12-01T01:27:21.157171+02:00",
    "id": "1659208139229400",
    "platform": "facebook"
+  }
+ ],
+ "_failures": [
+  {
+   "at": "2026-12-01T09:09:45.274527+02:00",
+   "error": "Meta 400: {\"error\":{\"message\":\"Service temporarily unavailable\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":2,\"error_subcode\":1363047,\"error_user_title\":\"\\u062e\\u0637\\u0623 \\u0623\\u062b\\u0646\\u0627\\u0621 \\u062a\\u062d\\u0645\\u064a\\u0644 \\u0645\\u0642\\u0637\\u0639 \\u0627\\u0644\\u0641\\u064a\\u062f\\u0",
+   "key": "3|21:00|facebook|6"
   }
  ],
  "_tests": [
