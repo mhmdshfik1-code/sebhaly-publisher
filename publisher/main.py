@@ -156,9 +156,11 @@ def main():
     if x.mode == "meta_check":  # no secrets printed: names, follower counts, token type/expiry only
         from . import meta
         return print(json.dumps(meta.check(), ensure_ascii=False))
-    if x.mode == "delete":  # --platform youtube|facebook|instagram --video <id>; Mohamed's OK required
+    if x.mode == "delete":  # --platform youtube|facebook|instagram|tiktok(Buffer post id) --video <id>; Mohamed's OK required
         from . import meta, youtube
-        res = youtube.delete(x.video) if x.platform == "youtube" else meta.delete_video(x.video)
+        if x.platform == "tiktok":
+            from . import buffer; res = buffer.delete_post(x.video)
+        else: res = youtube.delete(x.video) if x.platform == "youtube" else meta.delete_video(x.video)
         st = load_state(); st.setdefault("_deleted", []).append({"platform": x.platform, "id": x.video, "at": now().isoformat()}); save_state(st)
         return print("DELETED", x.platform, x.video, res)
     if x.mode == "fb_delete":  # --video = Facebook video id; Mohamed's OK required

@@ -55,3 +55,13 @@ def _post(channel, url, caption, due_utc_iso=None, metadata=None):
     res = gql(m, {"i": i})["createPost"]
     if "message" in res and "post" not in res: raise RuntimeError(f"Buffer: {res['message']}")
     return res["post"]
+
+def delete_post(post_id):
+    """Delete a scheduled (not yet sent) Buffer post. On a schema mismatch, print the mutation names so the fix is one step."""
+    m = """mutation($i:DeletePostInput!){deletePost(input:$i){
+      __typename ... on MutationError { message } }}"""
+    try:
+        return gql(m, {"i": {"id": post_id}})["deletePost"]
+    except Exception as e:
+        names = gql("query { __schema { mutationType { fields { name } } } }")["__schema"]["mutationType"]["fields"]
+        raise RuntimeError(f"{e} | mutations: {[f['name'] for f in names]}")
