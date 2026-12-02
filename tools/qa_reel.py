@@ -13,6 +13,7 @@ BANNED = ["سيڤي", "سيفي", "لماما", "سيبها لماما", "مضم
 PRICE = re.compile(r"\d+\s*(ج|جنيه|EGP|LE)\b")
 DISC = "فيديو بالذكاء الاصطناعي، وكل الشخصيات والأسامي والبيانات مصطنعة."
 TAG = "#صنع_بالذكاء_الاصطناعي"
+TREND_DISC = "فيديو بالذكاء الاصطناعي. الشخصيات كرتون مصطنعة، والخبر من مصادر منشورة مكتوبة في الفيديو."
 R = {"reel": N, "checks": [], "fails": []}
 def ck(name, ok, info=""):
     R["checks"].append({"check": name, "ok": bool(ok), "info": info})
@@ -44,6 +45,17 @@ ck("مافيش كارت باسم المؤثر (مافيش صور كروت في �
 miss = [n for n, _, _ in g["sfx"] if not os.path.exists(f"{LIB}/{n}.mp3")]
 ck("كل المؤثرات من المكتبة (مافيش موسيقى)", not miss, str(miss))
 ck("عدد المؤثرات البطل ≤ 2", sum(1 for _, _, db in g["sfx"] if db >= 0) <= 2, "")
+
+# 2-ب) ريل ترند (ف-016): الوقائع بمصدرين، وسطر المصادر على الشاشة، والإفصاح الخاص بالترند
+TR = g.get("trend")
+if TR:
+    sp = TR["spec"]
+    one = [f["text"] for f in sp["facts"] if len([x for x in f["sources"] if x.get("url")]) < 2]
+    ck("ترند: كل واقعة على الشاشة ليها مصدرين منشورين", not one, str(one))
+    ck("ترند: سطر المصادر ظاهر على الشاشة", sp["source_line"] in alltext, sp["source_line"])
+    bad = [b for b in sp.get("banned", []) if b in alltext]
+    ck("ترند: مافيش أرقام/ادعاءات ممنوعة على الشاشة", not bad, str(bad))
+    DISC = TREND_DISC
 
 # 3) الصوت
 vd = sh(["ffmpeg", "-v", "info", "-i", V, "-af", "volumedetect", "-f", "null", "-"])

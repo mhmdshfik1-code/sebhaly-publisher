@@ -4,6 +4,9 @@ CAIRO = ZoneInfo("Africa/Cairo")
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 STATE = os.path.join(ROOT, "state", "posted.json")
 DISCLOSURE = "فيديو بالذكاء الاصطناعي، وكل الشخصيات والأسامي والبيانات مصطنعة."
+# ريلز ترندات النجاح (ف-016، قرار محمد 2026-12-02) فيها اسم حقيقي كخبر، فسطر «كل الأسامي مصطنعة» مايبقاش صح:
+TREND_DISCLOSURE = "فيديو بالذكاء الاصطناعي. الشخصيات كرتون مصطنعة، والخبر من مصادر منشورة مكتوبة في الفيديو."
+DISCLOSURES = (DISCLOSURE, TREND_DISCLOSURE)
 AI_TAG = "#صنع_بالذكاء_الاصطناعي"
 PLAT = {"تيك توك": "tiktok", "يوتيوب Shorts": "youtube", "إنستجرام": "instagram",
         "فيسبوك": "facebook", "يوتيوب (فيديو طويل)": "youtube_long"}
@@ -17,7 +20,7 @@ def load_rows():
         if not r["رقم_الريل"] or not cap.strip():
             continue  # placeholder («ريل جديد») not written yet: never posted
         # caption is taken verbatim from the schedule file; refuse to post without disclosure
-        if DISCLOSURE not in cap or AI_TAG not in cap:
+        if not any(x in cap for x in DISCLOSURES) or AI_TAG not in cap:
             raise SystemExit(f"caption missing AI disclosure: day {r['اليوم']} {r['المنصة']} reel {r['رقم_الريل']}")
         when = None
         if r["التاريخ"]:
