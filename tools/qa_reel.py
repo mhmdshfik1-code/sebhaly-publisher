@@ -87,7 +87,7 @@ for r in rows:
     ck(f"{p}: إفصاح + {TAG}", DISC in c and TAG in c, "")
     bad = [b for b in BANNED if b in c]; ck(f"{p}: مافيش كلمة ممنوعة", not bad, str(bad))
     ck(f"{p}: مافيش سعر", not PRICE.search(c), "")
-    ck(f"{p}: الاسم بالتشكيل", not re.search(r"(?<![ً-ْ])عمر(?![ً-ْ_])", c), "")
+    ck(f"{p}: الاسم بالتشكيل", not re.search(r"(?<![ً-ْ_#])عمر(?![ً-ْ_])", c), "")  # الهاشتاج #مسلسل_عمر من غير تشكيل (التشكيل بيكسر البحث)
     if p == "تيك توك": ck("تيك توك: 5 هاشتاجات بالكتير", len(tags) <= 5, str(len(tags)))
     if p == "إنستجرام": ck("إنستجرام: 30 هاشتاج بالكتير", len(tags) <= 30, str(len(tags)))
     if p.startswith("يوتيوب"):
