@@ -392,6 +392,33 @@
   },
   "scheduled_for": "2026-12-03T21:00:00+02:00"
  },
+ "6|13:00|facebook|7": {
+  "at": "2026-12-04T03:58:35.543168+02:00",
+  "result": {
+   "id": "1927174385361607",
+   "state": "SCHEDULED",
+   "type": "reel"
+  },
+  "scheduled_for": "2026-12-05T13:00:00+02:00"
+ },
+ "6|13:00|tiktok|7": {
+  "at": "2026-12-04T03:58:35.543168+02:00",
+  "result": {
+   "dueAt": "2026-12-05T11:00:00.000Z",
+   "id": "6b121e4d2171fcbd6bfd946d",
+   "status": "scheduled"
+  },
+  "scheduled_for": "2026-12-05T13:00:00+02:00"
+ },
+ "6|13:00|youtube|7": {
+  "at": "2026-12-04T03:58:35.543168+02:00",
+  "result": {
+   "id": "vKnDPu0IuIA",
+   "privacy": "private",
+   "upload_status": "uploaded"
+  },
+  "scheduled_for": "2026-12-05T13:00:00+02:00"
+ },
  "_deleted": [
   {
    "at": "2026-12-01T01:27:21.157171+02:00",
