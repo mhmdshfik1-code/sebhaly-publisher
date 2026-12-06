@@ -1,14 +1,14 @@
 {
- "at": "2026-12-06T01:25:28.693790+02:00",
+ "at": "2026-12-06T15:51:46.697229+02:00",
  "posts": {
   "1|13:00|facebook|1": {
-   "error": "Meta 400: {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (video_insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"APQ3bn75HkiulVzVSvzwOYH\"}}"
+   "error": "Meta 400: {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (video_insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AkzkmLnn4G1_eqKqmlKENgu\"}}"
   },
   "1|13:00|instagram|1": {
    "id": "18014749770002301",
    "comments_count": 0,
    "like_count": 1,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AMvnD9WHsydoDUXfSw3mwkV\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AimhcGNmLmApVfUjw2Gy0Nd\"}}"
   },
   "1|13:00|tiktok|1": {
    "note": "TikTok via Buffer: no view API on the free plan"
@@ -27,7 +27,7 @@
    "id": "18163576930503366",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A_-YFcXvJ7pc5Hjyr8rWZXR\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AFFA0gVJ8SOZR2AE3rvyN73\"}}"
   },
   "1|21:00|tiktok|2": {
    "note": "TikTok via Buffer: no view API on the free plan"
@@ -46,7 +46,7 @@
    "id": "18167197135539059",
    "comments_count": 0,
    "like_count": 1,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Aj-1y03VExSqjDnSPF6DL-6\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Al95jWHcu8xp3SNhRS0lowG\"}}"
   },
   "2|13:00|tiktok|3": {
    "note": "TikTok via Buffer: no view API on the free plan"
@@ -65,7 +65,7 @@
    "id": "18103101023663981",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AGRCillAQ_OTEnC11qlxhQC\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AGEldmUGshSc7kXl5Fz6ybS\"}}"
   },
   "2|21:00|tiktok|4": {
    "note": "TikTok via Buffer: no view API on the free plan"
@@ -84,7 +84,7 @@
    "id": "18391147903237428",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AcwHpXd9cw8ORxFVvAJFzRk\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Acu4F3RytcW7CUqvzTd7kNi\"}}"
   },
   "3|13:00|tiktok|5": {
    "note": "TikTok via Buffer: no view API on the free plan"
@@ -103,7 +103,7 @@
    "id": "18095086553699300",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AhVgPHHexg6u4Yg_W4tb3Cj\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AFrEvXGB7ihnHJMWiK477i5\"}}"
   },
   "3|21:00|tiktok|6": {
    "note": "TikTok via Buffer: no view API on the free plan"
@@ -122,13 +122,13 @@
    "id": "18113139967908665",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A2I4A8qbUKinqiMDo_PvXfx\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AfrlbFwlAn8qmjg2PmbbZdX\"}}"
   },
   "3|22:30|tiktok|201": {
    "note": "TikTok via Buffer: no view API on the free plan"
   },
   "3|22:30|youtube|201": {
-   "viewCount": "213",
+   "viewCount": "212",
    "likeCount": "0",
    "dislikeCount": "0",
    "favoriteCount": "0",
@@ -141,7 +141,7 @@
    "id": "18102916406545117",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ADbykNoEx_EsjW5m6CWFqRV\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AIABeLCKiE2TGImSxORByNK\"}}"
   },
   "4|13:00|tiktok|102": {
    "note": "TikTok via Buffer: no view API on the free plan"
@@ -157,13 +157,13 @@
    "error": "Meta 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
   },
   "4|21:00|facebook|8": {
-   "error": "Meta 400: {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (video_insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A4uo1ktYWXa4uEc_pJ3sEcO\"}}"
+   "error": "Meta 400: {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (video_insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"Aru5otuGsC0qO7ATx5PNxdn\"}}"
   },
   "4|21:00|instagram|1": {
    "id": "18122098763601873",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Aq2uSyneYklqzuyifR0bqve\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AIfY9vnVEHMBdHW3XMkOBoW\"}}"
   },
   "4|21:00|tiktok|1": {
    "note": "TikTok via Buffer: no view API on the free plan"
@@ -192,7 +192,7 @@
    "id": "18120570062613719",
    "comments_count": 0,
    "like_count": 3,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AmSqgAMT1kpsvU6xOhukewP\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A0L9fd2IenDp86paWDGXdff\"}}"
   },
   "5|13:00|tiktok|104": {
    "note": "TikTok via Buffer: no view API on the free plan"
@@ -211,7 +211,7 @@
    "id": "18361974487270959",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AGpSbV25UT6l004bcoFmkJK\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ApgN0qHboBw8Np-3AMo9DTW\"}}"
   },
   "5|21:00|tiktok|8": {
    "note": "TikTok via Buffer: no view API on the free plan"
@@ -243,13 +243,13 @@
    "id": "18023609888738756",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AnV9OrzWoa9LWw5NTsCXog6\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Ah4tq3VakmCtBybxv_3381r\"}}"
   },
   "6|21:00|tiktok|12": {
    "note": "TikTok via Buffer: no view API on the free plan"
   },
   "6|21:00|youtube|12": {
-   "viewCount": "24",
+   "viewCount": "29",
    "likeCount": "0",
    "dislikeCount": "0",
    "favoriteCount": "0",
@@ -258,11 +258,17 @@
   "7|13:00|facebook|9": {
    "error": "Meta 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
   },
+  "7|13:00|instagram|9": {
+   "id": "18007091270808079",
+   "comments_count": 0,
+   "like_count": 0,
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AvtjDQcOf5hVGFe-6SkMjg3\"}}"
+  },
   "7|13:00|tiktok|9": {
    "note": "TikTok via Buffer: no view API on the free plan"
   },
   "7|13:00|youtube|9": {
-   "viewCount": "0",
+   "viewCount": "368",
    "likeCount": "0",
    "dislikeCount": "0",
    "favoriteCount": "0",
@@ -275,6 +281,19 @@
    "note": "TikTok via Buffer: no view API on the free plan"
   },
   "7|21:00|youtube|14": {
+   "viewCount": "0",
+   "likeCount": "0",
+   "dislikeCount": "0",
+   "favoriteCount": "0",
+   "commentCount": "0"
+  },
+  "8|21:00|facebook|301": {
+   "error": "Meta 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
+  },
+  "8|21:00|tiktok|301": {
+   "note": "TikTok via Buffer: no view API on the free plan"
+  },
+  "8|21:00|youtube|301": {
    "viewCount": "0",
    "likeCount": "0",
    "dislikeCount": "0",
