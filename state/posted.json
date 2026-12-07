@@ -614,6 +614,51 @@
    "at": "2026-12-06T19:50:22.238919+02:00",
    "error": "QA BLOCK: no QA report for reels 11",
    "key": "8|13:00|facebook|11"
+  },
+  {
+   "at": "2026-12-07T11:46:33.609839+02:00",
+   "error": "QA BLOCK: no QA report for reels 11",
+   "key": "8|13:00|tiktok|11"
+  },
+  {
+   "at": "2026-12-07T11:46:33.609839+02:00",
+   "error": "QA BLOCK: no QA report for reels 11",
+   "key": "8|13:00|youtube|11"
+  },
+  {
+   "at": "2026-12-07T11:46:33.609839+02:00",
+   "error": "QA BLOCK: no QA report for reels 11",
+   "key": "8|13:00|facebook|11"
+  },
+  {
+   "at": "2026-12-07T11:46:33.609839+02:00",
+   "error": "QA BLOCK: no QA report for reels 13",
+   "key": "9|13:00|tiktok|13"
+  },
+  {
+   "at": "2026-12-07T11:46:33.609839+02:00",
+   "error": "QA BLOCK: no QA report for reels 13",
+   "key": "9|13:00|youtube|13"
+  },
+  {
+   "at": "2026-12-07T11:46:33.609839+02:00",
+   "error": "QA BLOCK: no QA report for reels 13",
+   "key": "9|13:00|facebook|13"
+  },
+  {
+   "at": "2026-12-07T11:46:33.609839+02:00",
+   "error": "QA BLOCK: no QA report for reels 18",
+   "key": "9|21:00|tiktok|18"
+  },
+  {
+   "at": "2026-12-07T11:46:33.609839+02:00",
+   "error": "QA BLOCK: no QA report for reels 18",
+   "key": "9|21:00|youtube|18"
+  },
+  {
+   "at": "2026-12-07T11:46:33.609839+02:00",
+   "error": "QA BLOCK: no QA report for reels 18",
+   "key": "9|21:00|facebook|18"
   }
  ],
  "_missed": [
