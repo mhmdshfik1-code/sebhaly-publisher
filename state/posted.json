@@ -706,6 +706,71 @@
    "at": "2026-12-08T12:57:55.877607+02:00",
    "error": "QA BLOCK: no QA report for reels 13",
    "key": "9|13:00|facebook|13"
+  },
+  {
+   "at": "2026-12-08T13:50:32.188450+02:00",
+   "error": "QA BLOCK: no QA report for reels 13",
+   "key": "9|13:00|tiktok|13"
+  },
+  {
+   "at": "2026-12-08T13:50:32.188450+02:00",
+   "error": "QA BLOCK: no QA report for reels 13",
+   "key": "9|13:00|youtube|13"
+  },
+  {
+   "at": "2026-12-08T13:50:32.188450+02:00",
+   "error": "QA BLOCK: no QA report for reels 13",
+   "key": "9|13:00|instagram|13"
+  },
+  {
+   "at": "2026-12-08T13:50:32.188450+02:00",
+   "error": "QA BLOCK: no QA report for reels 13",
+   "key": "9|13:00|facebook|13"
+  },
+  {
+   "at": "2026-12-08T13:50:32.188450+02:00",
+   "error": "QA BLOCK: no QA report for reels 18",
+   "key": "9|21:00|tiktok|18"
+  },
+  {
+   "at": "2026-12-08T13:50:32.188450+02:00",
+   "error": "QA BLOCK: no QA report for reels 18",
+   "key": "9|21:00|youtube|18"
+  },
+  {
+   "at": "2026-12-08T13:50:32.188450+02:00",
+   "error": "QA BLOCK: no QA report for reels 18",
+   "key": "9|21:00|facebook|18"
+  },
+  {
+   "at": "2026-12-08T13:50:32.188450+02:00",
+   "error": "QA BLOCK: no QA report for reels 15",
+   "key": "10|13:00|tiktok|15"
+  },
+  {
+   "at": "2026-12-08T13:50:32.188450+02:00",
+   "error": "QA BLOCK: no QA report for reels 15",
+   "key": "10|13:00|youtube|15"
+  },
+  {
+   "at": "2026-12-08T13:50:32.188450+02:00",
+   "error": "QA BLOCK: no QA report for reels 15",
+   "key": "10|13:00|facebook|15"
+  },
+  {
+   "at": "2026-12-08T13:50:32.188450+02:00",
+   "error": "QA BLOCK: no QA report for reels 20",
+   "key": "10|21:00|tiktok|20"
+  },
+  {
+   "at": "2026-12-08T13:50:32.188450+02:00",
+   "error": "QA BLOCK: no QA report for reels 20",
+   "key": "10|21:00|youtube|20"
+  },
+  {
+   "at": "2026-12-08T13:50:32.188450+02:00",
+   "error": "QA BLOCK: no QA report for reels 20",
+   "key": "10|21:00|facebook|20"
   }
  ],
  "_missed": [
