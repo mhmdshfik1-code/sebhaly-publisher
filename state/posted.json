@@ -936,6 +936,26 @@
    "at": "2026-12-09T20:57:52.175455+02:00",
    "error": "QA BLOCK: no QA report for reels 20",
    "key": "10|21:00|facebook|20"
+  },
+  {
+   "at": "2026-12-10T02:31:42.042469+02:00",
+   "error": "QA BLOCK: no QA report for reels 20",
+   "key": "10|21:00|tiktok|20"
+  },
+  {
+   "at": "2026-12-10T02:31:42.042469+02:00",
+   "error": "QA BLOCK: no QA report for reels 20",
+   "key": "10|21:00|youtube|20"
+  },
+  {
+   "at": "2026-12-10T02:31:42.042469+02:00",
+   "error": "QA BLOCK: no QA report for reels 20",
+   "key": "10|21:00|instagram|20"
+  },
+  {
+   "at": "2026-12-10T02:31:42.042469+02:00",
+   "error": "QA BLOCK: no QA report for reels 20",
+   "key": "10|21:00|facebook|20"
   }
  ],
  "_missed": [
