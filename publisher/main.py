@@ -130,13 +130,29 @@ def followers():
     json.dump(out, open(os.path.join(ROOT, "state", "followers.json"), "w"), ensure_ascii=False, indent=1)
     print(json.dumps(out, ensure_ascii=False))
 
+def upcoming_gaps(st, t, hours=48):
+    """Reels due in the next 48 h whose video or QA report is not in sebhaly-media yet (early warning, 2026-12-06)."""
+    import requests
+    base, out, seen = os.environ.get("MEDIA_BASE_URL", "").rstrip("/"), [], set()
+    if not base: return ["MEDIA_BASE_URL missing"]
+    for r in load_rows():
+        if r["key"] in st or not r["when"] or not (t <= r["when"] <= t + dt.timedelta(hours=hours)): continue
+        sub = "long" if r["platform"] == "youtube_long" else "reels"
+        if (sub, r["reel"]) in seen: continue
+        seen.add((sub, r["reel"]))
+        try: ok = requests.head(f"{base}/qa/{sub}_{int(r['reel']):02d}.json", timeout=30).status_code == 200
+        except Exception: ok = False
+        if not ok: out.append(f"{sub} {r['reel']} due {r['when'].isoformat()}")
+    return out
+
 def check():
     st, t = load_state(), now()
     day = t - dt.timedelta(hours=24)
     posts = [k for k, v in st.items() if not k.startswith("_") and dt.datetime.fromisoformat(v["at"]) >= day]
     fails = [f for f in st.get("_failures", []) if dt.datetime.fromisoformat(f["at"]) >= day]
-    s = {"date": t.date().isoformat(), "posts_last_24h": len(posts), "publish_failures_last_24h": len(fails),
-         "failures": fails}
+    missed = [m for m in st.get("_missed", []) if dt.datetime.fromisoformat(m["noticed"]) >= day]
+    s = {"date": t.date().isoformat(), "posts_last_24h": len(posts), "publish_failures_last_24h": len(fails) + len(missed),
+         "failures": fails, "missed": missed, "upcoming_without_video": upcoming_gaps(st, t)}
     json.dump(s, open(os.path.join(ROOT, "state", "summary.json"), "w"), ensure_ascii=False, indent=1)
     print(json.dumps(s, ensure_ascii=False))
 
