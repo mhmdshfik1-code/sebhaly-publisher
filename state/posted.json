@@ -60,6 +60,60 @@
   },
   "scheduled_for": "2026-12-13T21:00:00+02:00"
  },
+ "15|13:00|facebook|18": {
+  "at": "2026-12-13T16:24:45.968528+02:00",
+  "result": {
+   "id": "29904607045896866",
+   "state": "SCHEDULED",
+   "type": "reel"
+  },
+  "scheduled_for": "2026-12-14T13:00:00+02:00"
+ },
+ "15|13:00|tiktok|18": {
+  "at": "2026-12-13T16:24:45.968528+02:00",
+  "result": {
+   "dueAt": "2026-12-14T11:00:00.000Z",
+   "id": "6b1eaaae2efac0defc21102f",
+   "status": "scheduled"
+  },
+  "scheduled_for": "2026-12-14T13:00:00+02:00"
+ },
+ "15|13:00|youtube|18": {
+  "at": "2026-12-13T16:24:45.968528+02:00",
+  "result": {
+   "id": "GLB2avx512M",
+   "privacy": "private",
+   "upload_status": "uploaded"
+  },
+  "scheduled_for": "2026-12-14T13:00:00+02:00"
+ },
+ "15|21:00|facebook|302": {
+  "at": "2026-12-13T16:24:45.968528+02:00",
+  "result": {
+   "id": "2063893777629770",
+   "state": "SCHEDULED",
+   "type": "reel"
+  },
+  "scheduled_for": "2026-12-14T21:00:00+02:00"
+ },
+ "15|21:00|tiktok|302": {
+  "at": "2026-12-13T16:24:45.968528+02:00",
+  "result": {
+   "dueAt": "2026-12-14T19:00:00.000Z",
+   "id": "6b1eaaba4e5641fbccc9acfb",
+   "status": "scheduled"
+  },
+  "scheduled_for": "2026-12-14T21:00:00+02:00"
+ },
+ "15|21:00|youtube|302": {
+  "at": "2026-12-13T16:24:45.968528+02:00",
+  "result": {
+   "id": "Wk0yu7K39lY",
+   "privacy": "private",
+   "upload_status": "uploaded"
+  },
+  "scheduled_for": "2026-12-14T21:00:00+02:00"
+ },
  "1|13:00|facebook|1": {
   "at": "2026-11-29T22:42:36.964889+02:00",
   "manual": true,
