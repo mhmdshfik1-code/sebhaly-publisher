@@ -109,7 +109,15 @@ def stats():
         if p.startswith("youtube"): out["posts"][k] = ys.get(rid, ys if "error" in ys else {})
         elif p == "facebook": out["posts"][k] = meta.stats_fb(rid)
         elif p == "instagram": out["posts"][k] = meta.stats_ig(rid)
-        else: out["posts"][k] = {"note": "TikTok via Buffer: no view API on the free plan"}
+        elif p == "tiktok":  # Buffer gives TikTok metrics on the free plan (found 2026-12-14): views, avg watch time, reactions...
+            try:
+                from . import buffer
+                q = 'query($i:PostId!){ post(input:{id:$i}){ status externalLink metricsUpdatedAt metrics { type value } } }'
+                pp = buffer.gql(q, {"i": rid})["post"]
+                out["posts"][k] = {"status": pp.get("status"), "link": pp.get("externalLink"), "metricsUpdatedAt": pp.get("metricsUpdatedAt"),
+                                   **{m["type"]: m["value"] for m in pp.get("metrics") or []}}
+            except Exception as e: out["posts"][k] = {"error": str(e)[:200]}
+        else: out["posts"][k] = {"note": "unknown platform"}
     json.dump(out, open(os.path.join(ROOT, "state", "stats.json"), "w"), ensure_ascii=False, indent=1)
     print(json.dumps(out, ensure_ascii=False)[:3000])
 
