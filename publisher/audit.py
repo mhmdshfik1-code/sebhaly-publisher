@@ -82,7 +82,7 @@ def meta_audit(st):
 def buffer_audit(st):
     from . import buffer
     out = {"schema": None, "posts": {}}
-    q = '{ __type(name:"Post"){ fields { name } } q: __type(name:"Query"){ fields { name args { name } } } }'
+    q = '{ m: __type(name:"PostMetric"){ fields { name type { name kind ofType { name } } } } m2: __type(name:"PostMetrics"){ fields { name } } __type(name:"Post"){ fields { name type { name kind ofType { name kind ofType { name } } } } } q: __type(name:"Query"){ fields { name args { name } } } }'
     sch = _safe(buffer.gql, q); out["schema"] = sch
     post_fields = {f["name"] for f in ((sch.get("__type") or {}).get("fields") or [])} if "error" not in sch else set()
     want = [f for f in ["id", "status", "dueAt", "sentAt", "error", "externalLink", "text"] if f in post_fields] or ["id", "status"]
@@ -94,7 +94,18 @@ def buffer_audit(st):
         r = _safe(buffer.gql, f'query($i:PostId!){{ post(input:{{id:$i}}){{ {sel} }} }}', {"i": pid})
         if "error" in r and "PostId" in r["error"]:
             r = _safe(buffer.gql, f'query($i:String!){{ post(input:{{id:$i}}){{ {sel} }} }}', {"i": pid})
+        if isinstance(r, dict) and r.get("post", {}).get("externalLink"):  # oEmbed answers only for PUBLIC TikTok videos
+            try:
+                o = requests.get("https://www.tiktok.com/oembed", params=dict(url=r["post"]["externalLink"].split("?")[0]), timeout=30)
+                r["post"]["oembed_public"] = o.status_code == 200 and bool(o.json().get("title") is not None)
+            except Exception as e: r["post"]["oembed_public"] = f"error {type(e).__name__}"
         out["posts"][k] = r
+    # metrics: try the shapes the schema allows; record raw errors so the fix is one step
+    some = [v["post"]["id"] for v in out["posts"].values() if isinstance(v, dict) and v.get("post", {}).get("status") == "sent"][:3]
+    out["metrics_try"] = {}
+    for sel2 in ("metrics { name value }", "metrics { type value }", "metrics { __typename }", "metrics"):
+        if not some: break
+        out["metrics_try"][sel2] = _safe(buffer.gql, f'query($i:PostId!){{ post(input:{{id:$i}}){{ id metricsUpdatedAt {sel2} }} }}', {"i": some[0]})
     return out
 
 def audit():
