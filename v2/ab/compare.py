@@ -11,7 +11,8 @@ for h in git("log", "--format=%H", "--", "state/stats.json").split()[:60]:
     except Exception: pass
 snaps.sort(key=lambda x: x[0])
 posted = json.load(open("state/posted.json"))
-def arm(k): return "v2" if 400 <= int(k.split("|")[3]) < 500 else "v1"
+def arm(k):  # v1 = ريلز CV بس (< 400). 5xx = فئات جديدة (ثريد التوسيع 2026-12-15) برّه المقارنة
+    n = int(k.split("|")[3]); return "v2" if 400 <= n < 500 else ("v1" if n < 400 else None)
 def views(m, p):
     if p.startswith("youtube"): return int(m.get("viewCount", 0)) if "viewCount" in m else None
     if p == "tiktok": return m.get("views")
@@ -28,6 +29,7 @@ for k, v in posted.items():
     t0 = dt.datetime.fromisoformat(v.get("scheduled_for") or v["at"])
     if t0 < START: continue
     p = k.split("|")[2]
+    if arm(k) is None: continue
     r = {"key": k, "arm": arm(k), "platform": p}
     for h in (24, 72):
         m = at_age(k, t0, h) or {}
