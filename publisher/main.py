@@ -109,7 +109,15 @@ def stats():
         if p.startswith("youtube"): out["posts"][k] = ys.get(rid, ys if "error" in ys else {})
         elif p == "facebook": out["posts"][k] = meta.stats_fb(rid)
         elif p == "instagram": out["posts"][k] = meta.stats_ig(rid)
-        else: out["posts"][k] = {"note": "TikTok via Buffer: no view API on the free plan"}
+        elif p == "tiktok":  # Buffer gives TikTok metrics on the free plan (found 2026-12-14): views, avg watch time, reactions...
+            try:
+                from . import buffer
+                q = 'query($i:PostId!){ post(input:{id:$i}){ status externalLink metricsUpdatedAt metrics { type value } } }'
+                pp = buffer.gql(q, {"i": rid})["post"]
+                out["posts"][k] = {"status": pp.get("status"), "link": pp.get("externalLink"), "metricsUpdatedAt": pp.get("metricsUpdatedAt"),
+                                   **{m["type"]: m["value"] for m in pp.get("metrics") or []}}
+            except Exception as e: out["posts"][k] = {"error": str(e)[:200]}
+        else: out["posts"][k] = {"note": "unknown platform"}
     json.dump(out, open(os.path.join(ROOT, "state", "stats.json"), "w"), ensure_ascii=False, indent=1)
     print(json.dumps(out, ensure_ascii=False)[:3000])
 
@@ -157,7 +165,7 @@ def check():
     print(json.dumps(s, ensure_ascii=False))
 
 def main():
-    a = argparse.ArgumentParser(); a.add_argument("mode", choices=["prepare", "slot", "test", "check", "channels", "meta_check", "fb_delete", "fb_upgrade", "stats", "followers", "delete", "fb_about"])
+    a = argparse.ArgumentParser(); a.add_argument("mode", choices=["prepare", "slot", "test", "check", "channels", "meta_check", "fb_delete", "fb_upgrade", "stats", "followers", "delete", "audit", "fb_about"])
     a.add_argument("--platform"); a.add_argument("--reel", default="1"); a.add_argument("--video", default=""); a.add_argument("--public", action="store_true")
     x = a.parse_args()
     if x.mode == "check":
@@ -166,6 +174,8 @@ def main():
             try: f()
             except Exception: traceback.print_exc()
         return
+    if x.mode == "audit":  # v2 step 0: read-only distribution audit -> state/audit.json
+        from .audit import audit; return audit()
     if x.mode == "stats": return stats()
     if x.mode == "followers": return followers()
     if x.mode == "fb_upgrade": return fb_upgrade()

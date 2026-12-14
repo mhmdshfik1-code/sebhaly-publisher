@@ -1,0 +1,259 @@
+{
+ "rows": [],
+ "summary": {
+  "youtube": {
+   "views_24h": {
+    "v1": {
+     "n": 0,
+     "median": null,
+     "mean": null
+    },
+    "v2": {
+     "n": 0,
+     "median": null,
+     "mean": null
+    }
+   },
+   "views_72h": {
+    "v1": {
+     "n": 0,
+     "median": null,
+     "mean": null
+    },
+    "v2": {
+     "n": 0,
+     "median": null,
+     "mean": null
+    }
+   },
+   "avg_watch_s_72h": {
+    "v1": {
+     "n": 0,
+     "median": null,
+     "mean": null
+    },
+    "v2": {
+     "n": 0,
+     "median": null,
+     "mean": null
+    }
+   },
+   "comments_72h": {
+    "v1": {
+     "n": 0,
+     "median": null,
+     "mean": null
+    },
+    "v2": {
+     "n": 0,
+     "median": null,
+     "mean": null
+    }
+   },
+   "shares_72h": {
+    "v1": {
+     "n": 0,
+     "median": null,
+     "mean": null
+    },
+    "v2": {
+     "n": 0,
+     "median": null,
+     "mean": null
+    }
+   }
+  },
+  "tiktok": {
+   "views_24h": {
+    "v1": {
+     "n": 0,
+     "median": null,
+     "mean": null
+    },
+    "v2": {
+     "n": 0,
+     "median": null,
+     "mean": null
+    }
+   },
+   "views_72h": {
+    "v1": {
+     "n": 0,
+     "median": null,
+     "mean": null
+    },
+    "v2": {
+     "n": 0,
+     "median": null,
+     "mean": null
+    }
+   },
+   "avg_watch_s_72h": {
+    "v1": {
+     "n": 0,
+     "median": null,
+     "mean": null
+    },
+    "v2": {
+     "n": 0,
+     "median": null,
+     "mean": null
+    }
+   },
+   "comments_72h": {
+    "v1": {
+     "n": 0,
+     "median": null,
+     "mean": null
+    },
+    "v2": {
+     "n": 0,
+     "median": null,
+     "mean": null
+    }
+   },
+   "shares_72h": {
+    "v1": {
+     "n": 0,
+     "median": null,
+     "mean": null
+    },
+    "v2": {
+     "n": 0,
+     "median": null,
+     "mean": null
+    }
+   }
+  },
+  "instagram": {
+   "views_24h": {
+    "v1": {
+     "n": 0,
+     "median": null,
+     "mean": null
+    },
+    "v2": {
+     "n": 0,
+     "median": null,
+     "mean": null
+    }
+   },
+   "views_72h": {
+    "v1": {
+     "n": 0,
+     "median": null,
+     "mean": null
+    },
+    "v2": {
+     "n": 0,
+     "median": null,
+     "mean": null
+    }
+   },
+   "avg_watch_s_72h": {
+    "v1": {
+     "n": 0,
+     "median": null,
+     "mean": null
+    },
+    "v2": {
+     "n": 0,
+     "median": null,
+     "mean": null
+    }
+   },
+   "comments_72h": {
+    "v1": {
+     "n": 0,
+     "median": null,
+     "mean": null
+    },
+    "v2": {
+     "n": 0,
+     "median": null,
+     "mean": null
+    }
+   },
+   "shares_72h": {
+    "v1": {
+     "n": 0,
+     "median": null,
+     "mean": null
+    },
+    "v2": {
+     "n": 0,
+     "median": null,
+     "mean": null
+    }
+   }
+  },
+  "facebook": {
+   "views_24h": {
+    "v1": {
+     "n": 0,
+     "median": null,
+     "mean": null
+    },
+    "v2": {
+     "n": 0,
+     "median": null,
+     "mean": null
+    }
+   },
+   "views_72h": {
+    "v1": {
+     "n": 0,
+     "median": null,
+     "mean": null
+    },
+    "v2": {
+     "n": 0,
+     "median": null,
+     "mean": null
+    }
+   },
+   "avg_watch_s_72h": {
+    "v1": {
+     "n": 0,
+     "median": null,
+     "mean": null
+    },
+    "v2": {
+     "n": 0,
+     "median": null,
+     "mean": null
+    }
+   },
+   "comments_72h": {
+    "v1": {
+     "n": 0,
+     "median": null,
+     "mean": null
+    },
+    "v2": {
+     "n": 0,
+     "median": null,
+     "mean": null
+    }
+   },
+   "shares_72h": {
+    "v1": {
+     "n": 0,
+     "median": null,
+     "mean": null
+    },
+    "v2": {
+     "n": 0,
+     "median": null,
+     "mean": null
+    }
+   }
+  },
+  "verdict": {
+   "yt_views_ratio": null,
+   "tt_views_ratio": null,
+   "tt_watch_ratio": null,
+   "result": "مستني بيانات (أقل من 5 بوست v2 لكل منصة)"
+  }
+ }
+}
