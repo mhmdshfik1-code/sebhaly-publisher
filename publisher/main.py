@@ -157,7 +157,7 @@ def check():
     print(json.dumps(s, ensure_ascii=False))
 
 def main():
-    a = argparse.ArgumentParser(); a.add_argument("mode", choices=["prepare", "slot", "test", "check", "channels", "meta_check", "fb_delete", "fb_upgrade", "stats", "followers", "delete"])
+    a = argparse.ArgumentParser(); a.add_argument("mode", choices=["prepare", "slot", "test", "check", "channels", "meta_check", "fb_delete", "fb_upgrade", "stats", "followers", "delete", "fb_about"])
     a.add_argument("--platform"); a.add_argument("--reel", default="1"); a.add_argument("--video", default=""); a.add_argument("--public", action="store_true")
     x = a.parse_args()
     if x.mode == "check":
@@ -169,6 +169,9 @@ def main():
     if x.mode == "stats": return stats()
     if x.mode == "followers": return followers()
     if x.mode == "fb_upgrade": return fb_upgrade()
+    if x.mode == "fb_about":  # وصف صفحة فيسبوك (قرار المظلة 2026-12-15). من غير إيموجي: بيبوظ في الوصف (ملف 12)
+        from . import meta
+        return print("FB_ABOUT", meta.set_about("CV؟ عرض؟ تحضير دروس؟ تقرير لمديرك؟ سيبهالي | مصنوع بالذكاء الاصطناعي"))
     if x.mode == "meta_check":  # no secrets printed: names, follower counts, token type/expiry only
         from . import meta
         return print(json.dumps(meta.check(), ensure_ascii=False))

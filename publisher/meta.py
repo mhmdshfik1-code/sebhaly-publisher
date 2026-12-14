@@ -92,3 +92,12 @@ def instagram_reel(url, caption):
         time.sleep(10)
     else: raise RuntimeError("IG processing timeout")
     return _ok(requests.post(f"{G}/{ig}/media_publish", data=dict(creation_id=c["id"], access_token=tok), timeout=60))
+
+def set_about(text):
+    """وصف الصفحة (Page about). اسم الصفحة مابيتغيرش بالـ API: يدوي من محمد."""
+    page, tok = os.environ["FB_PAGE_ID"], os.environ["FB_PAGE_TOKEN"]
+    r = requests.post(f"{G}/{page}", data=dict(about=text, access_token=tok), timeout=60)
+    try: body = r.json()
+    except Exception: body = r.text[:300]
+    if isinstance(body, dict) and "error" in body: body = {"error": {k: body["error"].get(k) for k in ("message", "code", "type")}}
+    return r.status_code, body
