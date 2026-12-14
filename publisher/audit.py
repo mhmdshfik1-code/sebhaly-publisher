@@ -86,7 +86,7 @@ def buffer_audit(st):
     sch = _safe(buffer.gql, q); out["schema"] = sch
     post_fields = {f["name"] for f in ((sch.get("__type") or {}).get("fields") or [])} if "error" not in sch else set()
     want = [f for f in ["id", "status", "dueAt", "sentAt", "error", "externalLink", "text"] if f in post_fields] or ["id", "status"]
-    sel = " ".join(w if w != "error" else "error { message }" for w in want if w != "text")
+    sel = " ".join(w if w != "error" else "error { message }" for w in want if w != "text") + " metricsUpdatedAt metrics { type value }"
     for k, v in st.items():
         if k.startswith("_") or "|tiktok|" not in k: continue
         pid = (v.get("result") or {}).get("id")
@@ -97,7 +97,7 @@ def buffer_audit(st):
         if isinstance(r, dict) and r.get("post", {}).get("externalLink"):  # oEmbed answers only for PUBLIC TikTok videos
             try:
                 o = requests.get("https://www.tiktok.com/oembed", params=dict(url=r["post"]["externalLink"].split("?")[0]), timeout=30)
-                r["post"]["oembed_public"] = o.status_code == 200 and bool(o.json().get("title") is not None)
+                r["post"]["oembed_status"] = o.status_code; r["post"]["oembed_body"] = o.text[:120]
             except Exception as e: r["post"]["oembed_public"] = f"error {type(e).__name__}"
         out["posts"][k] = r
     # metrics: try the shapes the schema allows; record raw errors so the fix is one step
