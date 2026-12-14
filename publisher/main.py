@@ -157,7 +157,7 @@ def check():
     print(json.dumps(s, ensure_ascii=False))
 
 def main():
-    a = argparse.ArgumentParser(); a.add_argument("mode", choices=["prepare", "slot", "test", "check", "channels", "meta_check", "fb_delete", "fb_upgrade", "stats", "followers", "delete"])
+    a = argparse.ArgumentParser(); a.add_argument("mode", choices=["prepare", "slot", "test", "check", "channels", "meta_check", "fb_delete", "fb_upgrade", "stats", "followers", "delete", "audit"])
     a.add_argument("--platform"); a.add_argument("--reel", default="1"); a.add_argument("--video", default=""); a.add_argument("--public", action="store_true")
     x = a.parse_args()
     if x.mode == "check":
@@ -166,6 +166,8 @@ def main():
             try: f()
             except Exception: traceback.print_exc()
         return
+    if x.mode == "audit":  # v2 step 0: read-only distribution audit -> state/audit.json
+        from .audit import audit; return audit()
     if x.mode == "stats": return stats()
     if x.mode == "followers": return followers()
     if x.mode == "fb_upgrade": return fb_upgrade()
