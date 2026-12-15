@@ -165,7 +165,7 @@ def check():
     print(json.dumps(s, ensure_ascii=False))
 
 def main():
-    a = argparse.ArgumentParser(); a.add_argument("mode", choices=["prepare", "slot", "test", "check", "channels", "meta_check", "fb_delete", "fb_upgrade", "stats", "followers", "delete", "audit", "fb_about"])
+    a = argparse.ArgumentParser(); a.add_argument("mode", choices=["prepare", "slot", "test", "check", "channels", "meta_check", "fb_delete", "fb_upgrade", "stats", "followers", "delete", "audit", "fb_about", "winners"])
     a.add_argument("--platform"); a.add_argument("--reel", default="1"); a.add_argument("--video", default=""); a.add_argument("--public", action="store_true")
     x = a.parse_args()
     if x.mode == "check":
@@ -176,6 +176,8 @@ def main():
         return
     if x.mode == "audit":  # v2 step 0: read-only distribution audit -> state/audit.json
         from .audit import audit; return audit()
+    if x.mode == "winners":  # «النجاح يتعاد» كل جمعة (قرار محمد 2026-12-15) -> state/winners/<date>.md
+        from .winners import run as winners_run; return winners_run()
     if x.mode == "stats": return stats()
     if x.mode == "followers": return followers()
     if x.mode == "fb_upgrade": return fb_upgrade()
