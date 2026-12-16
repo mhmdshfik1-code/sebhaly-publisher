@@ -1,5 +1,5 @@
 {
- "at": "2026-12-14T23:33:10.801009+02:00",
+ "at": "2026-12-16T16:00:57.208680+02:00",
  "youtube": {
   "channel": {
    "id": "UCvg9JqOPtNO_ZhIoCS6zpdQ",
@@ -15,10 +15,10 @@
     "isChannelMonetizationEnabled": false
    },
    "statistics": {
-    "viewCount": "4402",
+    "viewCount": "4980",
     "subscriberCount": "0",
     "hiddenSubscriberCount": false,
-    "videoCount": "21"
+    "videoCount": "23"
    }
   },
   "videos": {
@@ -67,7 +67,7 @@
     "region": null,
     "contentRating": {},
     "stats": {
-     "viewCount": "8",
+     "viewCount": "11",
      "likeCount": "0",
      "dislikeCount": "0",
      "favoriteCount": "0",
@@ -93,7 +93,7 @@
     "region": null,
     "contentRating": {},
     "stats": {
-     "viewCount": "302",
+     "viewCount": "301",
      "likeCount": "3",
      "dislikeCount": "0",
      "favoriteCount": "0",
@@ -119,7 +119,7 @@
     "region": null,
     "contentRating": {},
     "stats": {
-     "viewCount": "0",
+     "viewCount": "76",
      "likeCount": "0",
      "dislikeCount": "0",
      "favoriteCount": "0",
@@ -129,18 +129,96 @@
    "_7aIa6noQ_I": {
     "key": "16|13:00|youtube|15",
     "title": "عُمَر في العيادة النفسية | سيبهالي #Shorts",
-    "published": "2026-12-14T15:35:51Z",
-    "privacy": "private",
+    "published": "2026-12-15T11:00:26Z",
+    "privacy": "public",
     "upload": "processed",
     "rejection": null,
     "failure": null,
-    "publishAt": "2026-12-15T11:00:00Z",
+    "publishAt": null,
     "madeForKids": false,
     "selfDeclaredMadeForKids": false,
     "embeddable": true,
     "license": "youtube",
     "synthetic": null,
     "duration": "PT15S",
+    "dimension": "2d",
+    "region": null,
+    "contentRating": {},
+    "stats": {
+     "viewCount": "108",
+     "likeCount": "0",
+     "dislikeCount": "0",
+     "favoriteCount": "0",
+     "commentCount": "0"
+    }
+   },
+   "UXVs_YeMOfE": {
+    "key": "16|21:00|youtube|20",
+    "title": "الكلمات اللي الفلتر بيدوّر عليها | سيبهالي #Shorts",
+    "published": "2026-12-15T19:00:36Z",
+    "privacy": "public",
+    "upload": "processed",
+    "rejection": null,
+    "failure": null,
+    "publishAt": null,
+    "madeForKids": false,
+    "selfDeclaredMadeForKids": false,
+    "embeddable": true,
+    "license": "youtube",
+    "synthetic": null,
+    "duration": "PT16S",
+    "dimension": "2d",
+    "region": null,
+    "contentRating": {},
+    "stats": {
+     "viewCount": "92",
+     "likeCount": "0",
+     "dislikeCount": "0",
+     "favoriteCount": "0",
+     "commentCount": "0"
+    }
+   },
+   "EMTvFeUiwwY": {
+    "key": "17|13:00|youtube|401",
+    "title": "ليه محدش بيرد على الـ CV بتاعك؟ 3 أسباب | سيبهالي #Shorts",
+    "published": "2026-12-16T11:00:19Z",
+    "privacy": "public",
+    "upload": "processed",
+    "rejection": null,
+    "failure": null,
+    "publishAt": null,
+    "madeForKids": false,
+    "selfDeclaredMadeForKids": false,
+    "embeddable": true,
+    "license": "youtube",
+    "synthetic": null,
+    "duration": "PT12S",
+    "dimension": "2d",
+    "region": null,
+    "contentRating": {},
+    "stats": {
+     "viewCount": "289",
+     "likeCount": "0",
+     "dislikeCount": "0",
+     "favoriteCount": "0",
+     "commentCount": "0"
+    }
+   },
+   "J1RgLJOSxDM": {
+    "key": "17|21:00|youtube|22",
+    "title": "عُمَر بيقابل CV جديد لامع | سيبهالي #Shorts",
+    "published": "2026-12-15T20:17:47Z",
+    "privacy": "private",
+    "upload": "processed",
+    "rejection": null,
+    "failure": null,
+    "publishAt": "2026-12-16T19:00:00Z",
+    "madeForKids": false,
+    "selfDeclaredMadeForKids": false,
+    "embeddable": true,
+    "license": "youtube",
+    "synthetic": null,
+    "duration": "PT13S",
     "dimension": "2d",
     "region": null,
     "contentRating": {},
@@ -152,21 +230,47 @@
      "commentCount": "0"
     }
    },
-   "UXVs_YeMOfE": {
-    "key": "16|21:00|youtube|20",
-    "title": "الكلمات اللي الفلتر بيدوّر عليها | سيبهالي #Shorts",
-    "published": "2026-12-14T15:36:08Z",
+   "_Cu8pz29Rds": {
+    "key": "18|13:00|youtube|19",
+    "title": "محاكمة قسم الهوايات | سيبهالي #Shorts",
+    "published": "2026-12-16T12:20:21Z",
     "privacy": "private",
     "upload": "processed",
     "rejection": null,
     "failure": null,
-    "publishAt": "2026-12-15T19:00:00Z",
+    "publishAt": "2026-12-17T11:00:00Z",
     "madeForKids": false,
     "selfDeclaredMadeForKids": false,
     "embeddable": true,
     "license": "youtube",
     "synthetic": null,
-    "duration": "PT16S",
+    "duration": "PT14S",
+    "dimension": "2d",
+    "region": null,
+    "contentRating": {},
+    "stats": {
+     "viewCount": "0",
+     "likeCount": "0",
+     "dislikeCount": "0",
+     "favoriteCount": "0",
+     "commentCount": "0"
+    }
+   },
+   "v0mb0vEiYHA": {
+    "key": "18|21:00|youtube|402",
+    "title": "قرّر قبل العداد: مين اللي هيتقبل؟ | سيبهالي #Shorts",
+    "published": "2026-12-16T12:20:33Z",
+    "privacy": "private",
+    "upload": "processed",
+    "rejection": null,
+    "failure": null,
+    "publishAt": "2026-12-17T19:00:00Z",
+    "madeForKids": false,
+    "selfDeclaredMadeForKids": false,
+    "embeddable": true,
+    "license": "youtube",
+    "synthetic": null,
+    "duration": "PT11S",
     "dimension": "2d",
     "region": null,
     "contentRating": {},
@@ -648,9 +752,13 @@
    }
   },
   "uploads_on_channel": [
-   "Wk0yu7K39lY",
+   "v0mb0vEiYHA",
+   "_Cu8pz29Rds",
+   "EMTvFeUiwwY",
+   "J1RgLJOSxDM",
    "UXVs_YeMOfE",
    "_7aIa6noQ_I",
+   "Wk0yu7K39lY",
    "GLB2avx512M",
    "YPjrKyI8tkw",
    "mk0BjUcZfks",
@@ -690,7 +798,7 @@
    "id": "1484985128027706"
   },
   "permissions": {
-   "error": "RuntimeError: Meta 400: {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (permissions)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AuSe8mLQLnsl_Sb7j_NxSGW\"}}"
+   "error": "RuntimeError: Meta 400: {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (permissions)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AeRJqT58Y08gteSL555WdBD\"}}"
   },
   "debug_token": {
    "data": {
@@ -756,7 +864,7 @@
    "id": "17841423742387605",
    "biography": "سيبهالي… مش سيبها لماما\nCV عربي وإنجليزي متوافق مع ATS + لينكدإن + إنترفيو\nصُنع بالذكاء الاصطناعي",
    "followers_count": 1,
-   "media_count": 19,
+   "media_count": 22,
    "name": "سيبهالي | CV",
    "username": "sebhalyeg"
   },
@@ -881,8 +989,8 @@
      },
      "publishing_phase": {
       "status": "complete",
-      "publish_status": "scheduled",
-      "publish_time": "2026-12-15T11:00:00+0000"
+      "publish_status": "published",
+      "publish_time": "2026-12-15T11:00:10+0000"
      },
      "copyright_check_status": {
       "status": "complete",
@@ -890,7 +998,7 @@
      }
     },
     "permalink_url": "/reel/2373283506760949/",
-    "published": false,
+    "published": true,
     "created_time": "2026-12-14T15:35:55+0000",
     "length": 14.9,
     "description": "الحلقة 4: عُمَر يقابل CV جديد لامع… والغ",
@@ -908,8 +1016,8 @@
      },
      "publishing_phase": {
       "status": "complete",
-      "publish_status": "scheduled",
-      "publish_time": "2026-12-15T19:00:00+0000"
+      "publish_status": "published",
+      "publish_time": "2026-12-15T19:00:02+0000"
      },
      "copyright_check_status": {
       "status": "complete",
@@ -917,11 +1025,119 @@
      }
     },
     "permalink_url": "/reel/1916206532901682/",
-    "published": false,
+    "published": true,
     "created_time": "2026-12-14T15:36:10+0000",
     "length": 15.1,
     "description": "الفلتر بيدوّر على كلمات، مش على نوايا.\nق",
     "id": "1916206532901682"
+   },
+   "17|13:00|facebook|401": {
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 1883936
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-12-16T11:00:01+0000"
+     },
+     "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+     }
+    },
+    "permalink_url": "/reel/2402507977216343/",
+    "published": true,
+    "created_time": "2026-12-15T20:17:38+0000",
+    "length": 11,
+    "description": "ليه محدش بيرد؟ 3 أسباب في ثواني 👇 اكتب «",
+    "id": "2402507977216343"
+   },
+   "17|21:00|facebook|22": {
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 2626714
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "scheduled",
+      "publish_time": "2026-12-16T19:00:00+0000"
+     },
+     "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+     }
+    },
+    "permalink_url": "/reel/1529538595711690/",
+    "published": false,
+    "created_time": "2026-12-15T20:17:50+0000",
+    "length": 12.8,
+    "description": "الحلقة 5: عُمَر يحاول يعمل دايت 🥗\nقريب… ",
+    "id": "1529538595711690"
+   },
+   "18|13:00|facebook|19": {
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 2266723
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "scheduled",
+      "publish_time": "2026-12-17T11:00:00+0000"
+     },
+     "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+     }
+    },
+    "permalink_url": "/reel/1841477034267637/",
+    "published": false,
+    "created_time": "2026-12-16T12:20:24+0000",
+    "length": 13,
+    "description": "لو بعتلنا CV حقيقي، هنحاكمه الأسبوع الجا",
+    "id": "1841477034267637"
+   },
+   "18|21:00|facebook|402": {
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 2001868
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "scheduled",
+      "publish_time": "2026-12-17T19:00:00+0000"
+     },
+     "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+     }
+    },
+    "permalink_url": "/reel/4804034223199763/",
+    "published": false,
+    "created_time": "2026-12-16T12:20:35+0000",
+    "length": 10.2,
+    "description": "قرّر قبل العداد ⏱️ أ ولا ب؟ اكتب إجابتك ",
+    "id": "4804034223199763"
    },
    "1|13:00|facebook|1": {
     "error": "RuntimeError: Meta 400: {\"error\":{\"message\":\"Unsupported get request. Object with ID '1659208139229400' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https:\\/\\/developers.facebook.com\\/docs\\/graph-api\",\"type\":\"GraphMetho"
@@ -1376,6 +1592,36 @@
     "permalink": "https://www.instagram.com/reel/Dg8JqUgBExY/",
     "timestamp": "2026-12-14T18:58:30+0000"
    },
+   "16|13:00|instagram|15": {
+    "id": "17878288440639527",
+    "comments_count": 0,
+    "is_shared_to_feed": true,
+    "like_count": 0,
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "permalink": "https://www.instagram.com/reel/Dg93nF5og1p/",
+    "timestamp": "2026-12-15T10:59:26+0000"
+   },
+   "16|21:00|instagram|20": {
+    "id": "18105013502410633",
+    "comments_count": 0,
+    "is_shared_to_feed": true,
+    "like_count": 0,
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "permalink": "https://www.instagram.com/reel/Dg-uedfCJ51/",
+    "timestamp": "2026-12-15T18:58:47+0000"
+   },
+   "17|13:00|instagram|401": {
+    "id": "17933701287182893",
+    "comments_count": 0,
+    "is_shared_to_feed": true,
+    "like_count": 0,
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "permalink": "https://www.instagram.com/reel/DhAcRz7PQbl/",
+    "timestamp": "2026-12-16T10:58:20+0000"
+   },
    "1|13:00|instagram|1": {
     "id": "18014749770002301",
     "comments_count": 0,
@@ -1529,6 +1775,78 @@
   },
   "fb_reels_on_page": {
    "data": [
+    {
+     "id": "2402507977216343",
+     "created_time": "2026-12-15T20:17:38+0000",
+     "permalink_url": "/reel/2402507977216343/",
+     "status": {
+      "video_status": "ready",
+      "uploading_phase": {
+       "status": "complete",
+       "bytes_transferred": 1883936
+      },
+      "processing_phase": {
+       "status": "complete"
+      },
+      "publishing_phase": {
+       "status": "complete",
+       "publish_status": "published",
+       "publish_time": "2026-12-16T11:00:01+0000"
+      },
+      "copyright_check_status": {
+       "status": "complete",
+       "matches_found": false
+      }
+     }
+    },
+    {
+     "id": "1916206532901682",
+     "created_time": "2026-12-14T15:36:10+0000",
+     "permalink_url": "/reel/1916206532901682/",
+     "status": {
+      "video_status": "ready",
+      "uploading_phase": {
+       "status": "complete",
+       "bytes_transferred": 2611278
+      },
+      "processing_phase": {
+       "status": "complete"
+      },
+      "publishing_phase": {
+       "status": "complete",
+       "publish_status": "published",
+       "publish_time": "2026-12-15T19:00:02+0000"
+      },
+      "copyright_check_status": {
+       "status": "complete",
+       "matches_found": false
+      }
+     }
+    },
+    {
+     "id": "2373283506760949",
+     "created_time": "2026-12-14T15:35:55+0000",
+     "permalink_url": "/reel/2373283506760949/",
+     "status": {
+      "video_status": "ready",
+      "uploading_phase": {
+       "status": "complete",
+       "bytes_transferred": 2589027
+      },
+      "processing_phase": {
+       "status": "complete"
+      },
+      "publishing_phase": {
+       "status": "complete",
+       "publish_status": "published",
+       "publish_time": "2026-12-15T11:00:10+0000"
+      },
+      "copyright_check_status": {
+       "status": "complete",
+       "matches_found": false
+      }
+     }
+    },
     {
      "id": "2063893777629770",
      "created_time": "2026-12-13T14:25:00+0000",
@@ -1988,13 +2306,31 @@
    ],
    "paging": {
     "cursors": {
-     "before": "QVFIVEwwenpDTmUyTWJRR2V5RG5oMXdKU3liczh5b05mWFdrTm1vMWxSTmNzVkFpNDRPcDBiQ0JOY2xhdW1YWFE2N0NfdE9KSkd4M2M3dWdOYnhtT1c4ZAGxB",
+     "before": "QVFIVENSS0VjSnpwZA1lUYTJyU0NvckNDSEZAqMlpBLVVSYlNZASFdtS09KYU9iM3prc0Y1WlhvRXhTT1FhOUJiWlE5VFVCemlwVi0ybmJwdWUwcS1WNnBIS3Bn",
      "after": "QVFIVFlxanphSGdxUk9YUU9uU1hjMTcwa3c2ekNrN1ZAmN2tsUjVXTTZAUTWZAFRHptaGQtbllMb1VFemtoY1J2aUlRRW1aVmhhUlhxdDNkcnFmWFE0cVZAKZAktn"
     }
    }
   },
   "ig_media_on_account": {
    "data": [
+    {
+     "id": "17933701287182893",
+     "media_product_type": "REELS",
+     "permalink": "https://www.instagram.com/reel/DhAcRz7PQbl/",
+     "timestamp": "2026-12-16T10:58:20+0000"
+    },
+    {
+     "id": "18105013502410633",
+     "media_product_type": "REELS",
+     "permalink": "https://www.instagram.com/reel/Dg-uedfCJ51/",
+     "timestamp": "2026-12-15T18:58:47+0000"
+    },
+    {
+     "id": "17878288440639527",
+     "media_product_type": "REELS",
+     "permalink": "https://www.instagram.com/reel/Dg93nF5og1p/",
+     "timestamp": "2026-12-15T10:59:26+0000"
+    },
     {
      "id": "18666483535045583",
      "media_product_type": "REELS",
@@ -2112,7 +2448,7 @@
    ],
    "paging": {
     "cursors": {
-     "before": "QVFIVElLVmtzX1VTRG9BUE5zUUZAXdU5KaGVrbUpqaWNsVXRhZAFVRSTZAndXJWYjZASYXJvTWFvV0ZA2MFF3UXV4QnBtNHdJb0lVMURSazVLcDUwME9mTV9iLUFR",
+     "before": "QVFIVG9lVGVGdmphTDZAvclVDTnMwU3M2d2xSVjZADTTg5Xzd6R3RtdHhiWkY4bE9INUhYWFBfR19NSkhacFJPZA1pQWUxYOXBWd3k5Nmd5M3BPMUt4YWNpaUNB",
      "after": "QVFIVEdPbmItRnc4Vi11VjRTZAzFodVdBSVh0c2MtOGZADRkZAoaHUyRjhHTUgyaGVBVG1aLVZAZAdnZAsVjZAfS3JWc192ZA3l6b1R5X0hzNTlINjZATYUR3VC1qcXV3"
     }
    }
@@ -2477,12 +2813,6 @@
       "name": "assets",
       "args": [
        {
-        "name": "after"
-       },
-       {
-        "name": "first"
-       },
-       {
         "name": "input"
        }
       ]
@@ -2676,6 +3006,104 @@
       ]
      },
      {
+      "name": "engagementById",
+      "args": [
+       {
+        "name": "input"
+       }
+      ]
+     },
+     {
+      "name": "engagementConversationById",
+      "args": [
+       {
+        "name": "input"
+       }
+      ]
+     },
+     {
+      "name": "engagementConversations",
+      "args": [
+       {
+        "name": "input"
+       }
+      ]
+     },
+     {
+      "name": "engagementCountsByChannelIds",
+      "args": [
+       {
+        "name": "input"
+       }
+      ]
+     },
+     {
+      "name": "engagementCountsByPostIds",
+      "args": [
+       {
+        "name": "input"
+       }
+      ]
+     },
+     {
+      "name": "engagementInboxByChannelIds",
+      "args": [
+       {
+        "name": "after"
+       },
+       {
+        "name": "first"
+       },
+       {
+        "name": "input"
+       }
+      ]
+     },
+     {
+      "name": "engagementInboxByPostIds",
+      "args": [
+       {
+        "name": "after"
+       },
+       {
+        "name": "first"
+       },
+       {
+        "name": "input"
+       }
+      ]
+     },
+     {
+      "name": "engagementOwnCountsByPostIds",
+      "args": [
+       {
+        "name": "input"
+       }
+      ]
+     },
+     {
+      "name": "engagementScoreForChannels",
+      "args": [
+       {
+        "name": "input"
+       }
+      ]
+     },
+     {
+      "name": "postsWithEngagements",
+      "args": [
+       {
+        "name": "after"
+       },
+       {
+        "name": "first"
+       },
+       {
+        "name": "input"
+       }
+      ]
+     },
+     {
       "name": "configuration",
       "args": [
        {
@@ -2769,7 +3197,7 @@
      "sentAt": "2026-12-13T11:02:11.333Z",
      "error": null,
      "externalLink": "https://www.tiktok.com/@sebhalyeg/video/7718742091035151636?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-     "metricsUpdatedAt": "2026-12-14T19:03:21.060Z",
+     "metricsUpdatedAt": "2026-12-15T18:04:18.785Z",
      "metrics": [
       {
        "type": "reactions",
@@ -2793,7 +3221,7 @@
       },
       {
        "type": "reach",
-       "value": 0
+       "value": 341
       },
       {
        "type": "totalTimeWatched",
@@ -2816,7 +3244,7 @@
      "sentAt": "2026-12-13T19:03:57.431Z",
      "error": null,
      "externalLink": "https://www.tiktok.com/@sebhalyeg/video/7718866003794365702?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-     "metricsUpdatedAt": "2026-12-14T19:03:21.059Z",
+     "metricsUpdatedAt": "2026-12-15T18:04:18.785Z",
      "metrics": [
       {
        "type": "reactions",
@@ -2828,11 +3256,11 @@
       },
       {
        "type": "engagementRate",
-       "value": 0.84
+       "value": 0.72
       },
       {
        "type": "views",
-       "value": 237
+       "value": 278
       },
       {
        "type": "shares",
@@ -2840,15 +3268,15 @@
       },
       {
        "type": "reach",
-       "value": 0
+       "value": 54
       },
       {
        "type": "totalTimeWatched",
-       "value": 5.32
+       "value": 7.87
       },
       {
        "type": "averageTimeWatched",
-       "value": 1.66
+       "value": 2.02
       }
      ],
      "oembed_status": 200,
@@ -2863,11 +3291,11 @@
      "sentAt": "2026-12-14T11:03:25.422Z",
      "error": null,
      "externalLink": "https://tiktok.com/@sebhalyeg/video/7719113408171232518",
-     "metricsUpdatedAt": "2026-12-14T19:03:21.059Z",
+     "metricsUpdatedAt": "2026-12-15T18:04:18.785Z",
      "metrics": [
       {
        "type": "reactions",
-       "value": 0
+       "value": 1
       },
       {
        "type": "comments",
@@ -2875,11 +3303,11 @@
       },
       {
        "type": "engagementRate",
-       "value": 0
+       "value": 0.45
       },
       {
        "type": "views",
-       "value": 98
+       "value": 220
       },
       {
        "type": "shares",
@@ -2891,11 +3319,11 @@
       },
       {
        "type": "totalTimeWatched",
-       "value": 2.1
+       "value": 6.1
       },
       {
        "type": "averageTimeWatched",
-       "value": 1.09
+       "value": 1.53
       }
      ],
      "oembed_status": 400,
@@ -2910,7 +3338,101 @@
      "sentAt": "2026-12-14T19:05:34.098Z",
      "error": null,
      "externalLink": "https://tiktok.com/@sebhalyeg/video/7719237420536843540",
-     "metricsUpdatedAt": "2026-12-13T14:24:58.653Z",
+     "metricsUpdatedAt": "2026-12-15T18:04:18.785Z",
+     "metrics": [
+      {
+       "type": "reactions",
+       "value": 1
+      },
+      {
+       "type": "comments",
+       "value": 0
+      },
+      {
+       "type": "engagementRate",
+       "value": 0.46
+      },
+      {
+       "type": "views",
+       "value": 218
+      },
+      {
+       "type": "shares",
+       "value": 0
+      },
+      {
+       "type": "reach",
+       "value": 0
+      },
+      {
+       "type": "totalTimeWatched",
+       "value": 5.8
+      },
+      {
+       "type": "averageTimeWatched",
+       "value": 1.65
+      }
+     ],
+     "oembed_status": 400,
+     "oembed_body": "{\"message\":\"Something went wrong\",\"code\":400}"
+    }
+   },
+   "16|13:00|tiktok|15": {
+    "post": {
+     "id": "6b200cd503676223284586c8",
+     "status": "sent",
+     "dueAt": "2026-12-15T11:00:00.000Z",
+     "sentAt": "2026-12-15T11:03:21.377Z",
+     "error": null,
+     "externalLink": "https://tiktok.com/@sebhalyeg/video/7719484423007145234",
+     "metricsUpdatedAt": "2026-12-15T18:04:18.784Z",
+     "metrics": [
+      {
+       "type": "reactions",
+       "value": 1
+      },
+      {
+       "type": "comments",
+       "value": 0
+      },
+      {
+       "type": "engagementRate",
+       "value": 1.59
+      },
+      {
+       "type": "views",
+       "value": 63
+      },
+      {
+       "type": "shares",
+       "value": 0
+      },
+      {
+       "type": "reach",
+       "value": 0
+      },
+      {
+       "type": "totalTimeWatched",
+       "value": 2.37
+      },
+      {
+       "type": "averageTimeWatched",
+       "value": 1.64
+      }
+     ],
+     "oembed_status": 400,
+     "oembed_body": "{\"message\":\"Something went wrong\",\"code\":400}"
+    }
+   },
+   "16|21:00|tiktok|20": {
+    "post": {
+     "id": "6b200ce70367622328459613",
+     "status": "sent",
+     "dueAt": "2026-12-15T19:00:00.000Z",
+     "sentAt": "2026-12-15T19:04:56.687Z",
+     "error": null,
+     "externalLink": "https://tiktok.com/@sebhalyeg/video/7719608608828296466",
+     "metricsUpdatedAt": "2026-12-14T15:36:07.057Z",
      "metrics": [
       {
        "type": "reactions",
@@ -2949,15 +3471,62 @@
      "oembed_body": "{\"message\":\"Something went wrong\",\"code\":400}"
     }
    },
-   "16|13:00|tiktok|15": {
+   "17|13:00|tiktok|401": {
     "post": {
-     "id": "6b200cd503676223284586c8",
+     "id": "6b21a05ec91e8ca82243e7dc",
+     "status": "sent",
+     "dueAt": "2026-12-16T11:00:00.000Z",
+     "sentAt": "2026-12-16T11:04:21.877Z",
+     "error": null,
+     "externalLink": "https://tiktok.com/@sebhalyeg/video/7719855430540840193",
+     "metricsUpdatedAt": "2026-12-15T20:17:34.347Z",
+     "metrics": [
+      {
+       "type": "reactions",
+       "value": 0
+      },
+      {
+       "type": "comments",
+       "value": 0
+      },
+      {
+       "type": "engagementRate",
+       "value": 0
+      },
+      {
+       "type": "views",
+       "value": 0
+      },
+      {
+       "type": "shares",
+       "value": 0
+      },
+      {
+       "type": "reach",
+       "value": 0
+      },
+      {
+       "type": "totalTimeWatched",
+       "value": 0
+      },
+      {
+       "type": "averageTimeWatched",
+       "value": 0
+      }
+     ],
+     "oembed_status": 400,
+     "oembed_body": "{\"message\":\"Something went wrong\",\"code\":400}"
+    }
+   },
+   "17|21:00|tiktok|22": {
+    "post": {
+     "id": "6b21a06b62f2d14a9bff4da5",
      "status": "scheduled",
-     "dueAt": "2026-12-15T11:00:00.000Z",
+     "dueAt": "2026-12-16T19:00:00.000Z",
      "sentAt": null,
      "error": null,
      "externalLink": null,
-     "metricsUpdatedAt": "2026-12-14T15:35:49.789Z",
+     "metricsUpdatedAt": "2026-12-15T20:17:47.346Z",
      "metrics": [
       {
        "type": "reactions",
@@ -2994,15 +3563,60 @@
      ]
     }
    },
-   "16|21:00|tiktok|20": {
+   "18|13:00|tiktok|19": {
     "post": {
-     "id": "6b200ce70367622328459613",
+     "id": "6b22820434ba6f6edeff20eb",
      "status": "scheduled",
-     "dueAt": "2026-12-15T19:00:00.000Z",
+     "dueAt": "2026-12-17T11:00:00.000Z",
      "sentAt": null,
      "error": null,
      "externalLink": null,
-     "metricsUpdatedAt": "2026-12-14T15:36:07.057Z",
+     "metricsUpdatedAt": "2026-12-16T12:20:20.977Z",
+     "metrics": [
+      {
+       "type": "reactions",
+       "value": 0
+      },
+      {
+       "type": "comments",
+       "value": 0
+      },
+      {
+       "type": "engagementRate",
+       "value": 0
+      },
+      {
+       "type": "views",
+       "value": 0
+      },
+      {
+       "type": "shares",
+       "value": 0
+      },
+      {
+       "type": "reach",
+       "value": 0
+      },
+      {
+       "type": "totalTimeWatched",
+       "value": 0
+      },
+      {
+       "type": "averageTimeWatched",
+       "value": 0
+      }
+     ]
+    }
+   },
+   "18|21:00|tiktok|402": {
+    "post": {
+     "id": "6b22821034ba6f6edeff2672",
+     "status": "scheduled",
+     "dueAt": "2026-12-17T19:00:00.000Z",
+     "sentAt": null,
+     "error": null,
+     "externalLink": null,
+     "metricsUpdatedAt": "2026-12-16T12:20:32.818Z",
      "metrics": [
       {
        "type": "reactions",
@@ -3047,7 +3661,7 @@
      "sentAt": "2026-11-29T20:46:43.478Z",
      "error": null,
      "externalLink": "https://www.tiktok.com/@sebhalyeg/video/7713697513747926280?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-     "metricsUpdatedAt": "2026-12-14T19:03:21.060Z",
+     "metricsUpdatedAt": "2026-12-15T18:04:18.785Z",
      "metrics": [
       {
        "type": "reactions",
@@ -3094,7 +3708,7 @@
      "sentAt": "2026-11-30T19:05:01.411Z",
      "error": null,
      "externalLink": "https://www.tiktok.com/@sebhalyeg/video/7714042050907245845?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-     "metricsUpdatedAt": "2026-12-14T19:03:21.060Z",
+     "metricsUpdatedAt": "2026-12-15T18:04:18.785Z",
      "metrics": [
       {
        "type": "reactions",
@@ -3141,7 +3755,7 @@
      "sentAt": "2026-12-01T11:03:07.392Z",
      "error": null,
      "externalLink": "https://www.tiktok.com/@sebhalyeg/video/7714288783805533492?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-     "metricsUpdatedAt": "2026-12-14T19:03:21.060Z",
+     "metricsUpdatedAt": "2026-12-15T18:04:18.785Z",
      "metrics": [
       {
        "type": "reactions",
@@ -3188,7 +3802,7 @@
      "sentAt": "2026-12-01T19:05:07.642Z",
      "error": null,
      "externalLink": "https://www.tiktok.com/@sebhalyeg/video/7714413376725667124?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-     "metricsUpdatedAt": "2026-12-14T19:03:21.060Z",
+     "metricsUpdatedAt": "2026-12-15T18:04:18.785Z",
      "metrics": [
       {
        "type": "reactions",
@@ -3235,7 +3849,7 @@
      "sentAt": "2026-12-02T11:04:53.986Z",
      "error": null,
      "externalLink": "https://www.tiktok.com/@sebhalyeg/video/7714660411760512262?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-     "metricsUpdatedAt": "2026-12-14T19:03:21.060Z",
+     "metricsUpdatedAt": "2026-12-15T18:04:18.785Z",
      "metrics": [
       {
        "type": "reactions",
@@ -3282,7 +3896,7 @@
      "sentAt": "2026-12-02T19:05:23.763Z",
      "error": null,
      "externalLink": "https://www.tiktok.com/@sebhalyeg/video/7714784490362621202?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-     "metricsUpdatedAt": "2026-12-14T19:03:21.060Z",
+     "metricsUpdatedAt": "2026-12-15T18:04:18.785Z",
      "metrics": [
       {
        "type": "reactions",
@@ -3329,7 +3943,7 @@
      "sentAt": "2026-12-02T20:34:27.556Z",
      "error": null,
      "externalLink": "https://www.tiktok.com/@sebhalyeg/video/7714807555612069138?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-     "metricsUpdatedAt": "2026-12-14T19:03:21.060Z",
+     "metricsUpdatedAt": "2026-12-15T18:04:18.785Z",
      "metrics": [
       {
        "type": "reactions",
@@ -3376,7 +3990,7 @@
      "sentAt": "2026-12-03T11:04:25.402Z",
      "error": null,
      "externalLink": "https://www.tiktok.com/@sebhalyeg/video/7715031459152596276?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-     "metricsUpdatedAt": "2026-12-14T19:03:21.060Z",
+     "metricsUpdatedAt": "2026-12-15T18:04:18.785Z",
      "metrics": [
       {
        "type": "reactions",
@@ -3423,7 +4037,7 @@
      "sentAt": "2026-12-03T19:04:33.808Z",
      "error": null,
      "externalLink": "https://www.tiktok.com/@sebhalyeg/video/7715155329318800661?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-     "metricsUpdatedAt": "2026-12-14T19:03:21.060Z",
+     "metricsUpdatedAt": "2026-12-15T18:04:18.785Z",
      "metrics": [
       {
        "type": "reactions",
@@ -3473,7 +4087,7 @@
      "sentAt": "2026-12-04T11:03:54.609Z",
      "error": null,
      "externalLink": "https://www.tiktok.com/@sebhalyeg/video/7715402500295249160?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-     "metricsUpdatedAt": "2026-12-14T19:03:21.060Z",
+     "metricsUpdatedAt": "2026-12-15T18:04:18.785Z",
      "metrics": [
       {
        "type": "reactions",
@@ -3520,7 +4134,7 @@
      "sentAt": "2026-12-04T19:04:08.296Z",
      "error": null,
      "externalLink": "https://www.tiktok.com/@sebhalyeg/video/7715526522114706696?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-     "metricsUpdatedAt": "2026-12-14T19:03:21.060Z",
+     "metricsUpdatedAt": "2026-12-15T18:04:18.785Z",
      "metrics": [
       {
        "type": "reactions",
@@ -3567,7 +4181,7 @@
      "sentAt": "2026-12-05T11:03:59.474Z",
      "error": null,
      "externalLink": "https://www.tiktok.com/@sebhalyeg/video/7715773675143843080?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-     "metricsUpdatedAt": "2026-12-14T19:03:21.060Z",
+     "metricsUpdatedAt": "2026-12-15T18:04:18.785Z",
      "metrics": [
       {
        "type": "reactions",
@@ -3614,7 +4228,7 @@
      "sentAt": "2026-12-05T19:03:28.052Z",
      "error": null,
      "externalLink": "https://www.tiktok.com/@sebhalyeg/video/7715897351017188628?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-     "metricsUpdatedAt": "2026-12-14T19:03:21.060Z",
+     "metricsUpdatedAt": "2026-12-15T18:04:18.785Z",
      "metrics": [
       {
        "type": "reactions",
@@ -3661,7 +4275,7 @@
      "sentAt": "2026-12-06T11:03:37.013Z",
      "error": null,
      "externalLink": "https://www.tiktok.com/@sebhalyeg/video/7716144732325334292?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-     "metricsUpdatedAt": "2026-12-14T19:03:21.060Z",
+     "metricsUpdatedAt": "2026-12-15T18:04:18.785Z",
      "metrics": [
       {
        "type": "reactions",
@@ -3708,7 +4322,7 @@
      "sentAt": "2026-12-06T19:04:40.562Z",
      "error": null,
      "externalLink": "https://www.tiktok.com/@sebhalyeg/video/7716268466969382150?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-     "metricsUpdatedAt": "2026-12-14T19:03:21.060Z",
+     "metricsUpdatedAt": "2026-12-15T18:04:18.785Z",
      "metrics": [
       {
        "type": "reactions",
@@ -3736,11 +4350,11 @@
       },
       {
        "type": "totalTimeWatched",
-       "value": 18.37
+       "value": 21.35
       },
       {
        "type": "averageTimeWatched",
-       "value": 1.82
+       "value": 2.14
       }
      ],
      "oembed_status": 200,
@@ -3755,7 +4369,7 @@
      "sentAt": "2026-12-07T19:05:23.366Z",
      "error": null,
      "externalLink": "https://www.tiktok.com/@sebhalyeg/video/7716639446581464321?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-     "metricsUpdatedAt": "2026-12-14T19:03:21.060Z",
+     "metricsUpdatedAt": "2026-12-15T18:04:18.785Z",
      "metrics": [
       {
        "type": "reactions",
@@ -3771,7 +4385,7 @@
       },
       {
        "type": "views",
-       "value": 371
+       "value": 372
       },
       {
        "type": "shares",
@@ -3799,7 +4413,7 @@
    "metrics { name value }": {
     "post": {
      "id": "6b1da0acbc9ba00e32840780",
-     "metricsUpdatedAt": "2026-12-14T19:03:21.060Z",
+     "metricsUpdatedAt": "2026-12-15T18:04:18.785Z",
      "metrics": [
       {
        "name": "Reactions",
@@ -3823,7 +4437,7 @@
       },
       {
        "name": "Reach",
-       "value": 0
+       "value": 341
       },
       {
        "name": "Watch Time (min)",
@@ -3839,7 +4453,7 @@
    "metrics { type value }": {
     "post": {
      "id": "6b1da0acbc9ba00e32840780",
-     "metricsUpdatedAt": "2026-12-14T19:03:21.060Z",
+     "metricsUpdatedAt": "2026-12-15T18:04:18.785Z",
      "metrics": [
       {
        "type": "reactions",
@@ -3863,7 +4477,7 @@
       },
       {
        "type": "reach",
-       "value": 0
+       "value": 341
       },
       {
        "type": "totalTimeWatched",
@@ -3879,7 +4493,7 @@
    "metrics { __typename }": {
     "post": {
      "id": "6b1da0acbc9ba00e32840780",
-     "metricsUpdatedAt": "2026-12-14T19:03:21.060Z",
+     "metricsUpdatedAt": "2026-12-15T18:04:18.785Z",
      "metrics": [
       {
        "__typename": "PostMetric"
