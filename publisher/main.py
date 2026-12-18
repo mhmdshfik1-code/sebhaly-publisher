@@ -114,13 +114,18 @@ def replace_scheduled():
         try:
             res = publish(rows[k], due)
             st[k] = {"at": t.isoformat(), "scheduled_for": due.isoformat(), "result": res, "replaced": old}; save_state(st)
+        except Exception as e:
+            left.append(k)
+            st.setdefault("_failures", []).append({"key": k, "at": t.isoformat(), "error": "replace: " + str(e)[:300]})
+            save_state(st); traceback.print_exc(); continue
+        try:   # the new post exists now: a failed delete must NOT retry the upload (2026-12-18: YouTube token is upload-only -> 403)
             if old:
                 if plat == "tiktok": buffer.delete_post(old)
                 elif plat.startswith("youtube"): youtube.delete(old)
                 elif plat == "facebook": meta.delete_video(old)
             print("REPLACED", k, old, "->", res)
         except Exception as e:
-            left.append(k)
+            st.setdefault("_needs_manual_delete", []).append({"key": k, "platform": plat, "id": old, "at": t.isoformat(), "error": str(e)[:200]})
             st.setdefault("_failures", []).append({"key": k, "at": t.isoformat(), "error": "replace: " + str(e)[:300]})
             save_state(st); traceback.print_exc()
     json.dump(left, open(f, "w", encoding="utf-8"), ensure_ascii=False) if left else os.remove(f)
