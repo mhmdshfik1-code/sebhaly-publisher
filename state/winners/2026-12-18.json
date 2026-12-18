@@ -1,20 +1,20 @@
 {
- "at": "2026-12-18T10:14:11.472732+02:00",
+ "at": "2026-12-18T13:08:59.396909+02:00",
  "window_days": 14,
  "min_age_h": 72,
  "posts_in_window": 42,
- "publish_days": 6,
- "ranked": 27,
- "baseline_only": true,
- "first_real_comparison": "2026-12-25",
+ "publish_days": 7,
+ "ranked": 26,
+ "baseline_only": false,
+ "first_real_comparison": null,
  "platform_avg_views": {
-  "facebook": 204.1,
-  "youtube": 202.6,
-  "tiktok": 296.5
+  "youtube": 196.4,
+  "tiktok": 304.1,
+  "facebook": 180.6
  },
  "access_steps": {
-  "facebook": "read_insights: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"A6ZR6i0s",
-  "instagram": "instagram_manage_insights: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AwB26ZfIm9qqWbzLhLcNj7g\"}}"
+  "facebook": "read_insights: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"ARDVnZWd",
+  "instagram": "instagram_manage_insights: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AWcCxk0zilXOlSBQL8HYa_J\"}}"
  },
  "notes": [
   "YouTube Analytics API وقع (403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"YouTube Analytics API has not been used in project 480573246727 before or it is disabled. Enable it by visit) ← البديل: الأرقام العامة من Data API",
@@ -38,7 +38,7 @@
    "comments": 0.0,
    "source": "Facebook عام",
    "score": 1.33,
-   "rel": 7.0
+   "rel": 6.0
   },
   {
    "key": "15|13:00|youtube|18",
@@ -59,7 +59,7 @@
    "yt_privacy": "public",
    "yt_upload": "processed",
    "score": 4.98,
-   "rel": 3.53
+   "rel": 4.6
   },
   {
    "key": "6|13:00|youtube|7",
@@ -80,7 +80,7 @@
    "yt_privacy": "public",
    "yt_upload": "processed",
    "score": 3.07,
-   "rel": 2.18
+   "rel": 2.84
   }
  ],
  "bottom3": [
@@ -152,17 +152,22 @@
   {
    "key": "14|13:00|facebook|11",
    "views": 1.0,
-   "why": "أقل من 10٪ من متوسط facebook (204)"
+   "why": "أقل من 10٪ من متوسط facebook (181)"
   },
   {
    "key": "14|21:00|youtube|13",
    "views": 11.0,
-   "why": "أقل من 10٪ من متوسط youtube (203)"
+   "why": "أقل من 10٪ من متوسط youtube (196)"
+  },
+  {
+   "key": "16|13:00|facebook|15",
+   "views": 1.0,
+   "why": "أقل من 10٪ من متوسط facebook (181)"
   },
   {
    "key": "6|13:00|facebook|7",
    "views": 1.0,
-   "why": "أقل من 10٪ من متوسط facebook (204)"
+   "why": "أقل من 10٪ من متوسط facebook (181)"
   }
  ],
  "stopped_patterns": [],
@@ -183,7 +188,7 @@
    "comments": 0.0,
    "source": "Facebook عام",
    "score": 1.33,
-   "rel": 7.0
+   "rel": 6.0
   },
   {
    "key": "15|13:00|youtube|18",
@@ -204,7 +209,7 @@
    "yt_privacy": "public",
    "yt_upload": "processed",
    "score": 4.98,
-   "rel": 3.53
+   "rel": 4.6
   },
   {
    "key": "6|13:00|youtube|7",
@@ -225,50 +230,7 @@
    "yt_privacy": "public",
    "yt_upload": "processed",
    "score": 3.07,
-   "rel": 2.18
-  },
-  {
-   "key": "5|13:00|youtube|104",
-   "platform": "youtube",
-   "reel": "104",
-   "id": "N3YPymYfCU8",
-   "when": "2026-12-04T13:00:00+02:00",
-   "name": "قناتك جاهزة: شكل قناة موبايلات بعد 3 شهور",
-   "pattern": "قناتك جاهزة",
-   "views": 170.0,
-   "likes": 1.0,
-   "comments": 0.0,
-   "shares": null,
-   "saves": null,
-   "reach": null,
-   "completion": null,
-   "source": "YouTube Data API (عام)",
-   "yt_privacy": "public",
-   "yt_upload": "processed",
-   "score": 2.94,
-   "rel": 2.09
-  },
-  {
-   "key": "5|13:00|tiktok|104",
-   "platform": "tiktok",
-   "reel": "104",
-   "id": "6b11565f66568a95aa832e87",
-   "when": "2026-12-04T13:00:00+02:00",
-   "name": "قناتك جاهزة: شكل قناة موبايلات بعد 3 شهور",
-   "pattern": "قناتك جاهزة",
-   "views": 163.0,
-   "reach": 163.0,
-   "likes": 2.0,
-   "comments": 0.0,
-   "shares": 0.0,
-   "saves": null,
-   "avg_watch_s": 1.49,
-   "status": "sent",
-   "link": "https://www.tiktok.com/@sebhalyeg/video/7715402500295249160?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-   "source": "Buffer (TikTok)",
-   "completion": 0.081,
-   "score": 3.56,
-   "rel": 1.57
+   "rel": 2.84
   },
   {
    "key": "8|21:00|tiktok|301",
@@ -290,7 +252,7 @@
    "source": "Buffer (TikTok)",
    "completion": 0.114,
    "score": 3.27,
-   "rel": 1.45
+   "rel": 1.59
   },
   {
    "key": "5|21:00|tiktok|8",
@@ -312,7 +274,28 @@
    "source": "Buffer (TikTok)",
    "completion": 0.131,
    "score": 3.25,
-   "rel": 1.44
+   "rel": 1.58
+  },
+  {
+   "key": "7|21:00|youtube|14",
+   "platform": "youtube",
+   "reel": "14",
+   "id": "DwGJaMIHNWI",
+   "when": "2026-12-06T21:00:00+02:00",
+   "name": "لعبة «أ ولا ب» (إطلاق «اتحداني» مؤجل لحد قرار محمد)",
+   "pattern": "لعبة",
+   "views": 295.0,
+   "likes": 1.0,
+   "comments": 0.0,
+   "shares": null,
+   "saves": null,
+   "reach": null,
+   "completion": null,
+   "source": "YouTube Data API (عام)",
+   "yt_privacy": "public",
+   "yt_upload": "processed",
+   "score": 1.69,
+   "rel": 1.56
   },
   {
    "key": "7|21:00|tiktok|14",
@@ -334,28 +317,7 @@
    "source": "Buffer (TikTok)",
    "completion": 0.132,
    "score": 3.03,
-   "rel": 1.34
-  },
-  {
-   "key": "7|21:00|youtube|14",
-   "platform": "youtube",
-   "reel": "14",
-   "id": "DwGJaMIHNWI",
-   "when": "2026-12-06T21:00:00+02:00",
-   "name": "لعبة «أ ولا ب» (إطلاق «اتحداني» مؤجل لحد قرار محمد)",
-   "pattern": "لعبة",
-   "views": 295.0,
-   "likes": 1.0,
-   "comments": 0.0,
-   "shares": null,
-   "saves": null,
-   "reach": null,
-   "completion": null,
-   "source": "YouTube Data API (عام)",
-   "yt_privacy": "public",
-   "yt_upload": "processed",
-   "score": 1.69,
-   "rel": 1.2
+   "rel": 1.47
   },
   {
    "key": "6|13:00|tiktok|7",
@@ -377,7 +339,7 @@
    "source": "Buffer (TikTok)",
    "completion": 0.178,
    "score": 2.65,
-   "rel": 1.17
+   "rel": 1.29
   },
   {
    "key": "14|21:00|tiktok|13",
@@ -399,7 +361,7 @@
    "source": "Buffer (TikTok)",
    "completion": 0.154,
    "score": 2.35,
-   "rel": 1.04
+   "rel": 1.14
   },
   {
    "key": "14|13:00|tiktok|11",
@@ -421,7 +383,7 @@
    "source": "Buffer (TikTok)",
    "completion": 0.145,
    "score": 1.87,
-   "rel": 0.83
+   "rel": 0.91
   },
   {
    "key": "15|13:00|tiktok|18",
@@ -443,7 +405,29 @@
    "source": "Buffer (TikTok)",
    "completion": 0.101,
    "score": 1.37,
-   "rel": 0.61
+   "rel": 0.67
+  },
+  {
+   "key": "16|13:00|tiktok|15",
+   "platform": "tiktok",
+   "reel": "15",
+   "id": "6b200cd503676223284586c8",
+   "when": "2026-12-15T13:00:00+02:00",
+   "name": "مسلسل، حلقة 3: «عُمَر في العيادة النفسية»",
+   "pattern": "مسلسل",
+   "views": 246.0,
+   "reach": 109.0,
+   "likes": 1.0,
+   "comments": 0.0,
+   "shares": 0.0,
+   "saves": null,
+   "avg_watch_s": 2.47,
+   "status": "sent",
+   "link": "https://www.tiktok.com/@sebhalyeg/video/7719484423007145234?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+   "source": "Buffer (TikTok)",
+   "completion": 0.166,
+   "score": 1.35,
+   "rel": 0.66
   },
   {
    "key": "6|21:00|tiktok|12",
@@ -465,7 +449,7 @@
    "source": "Buffer (TikTok)",
    "completion": 0.095,
    "score": 1.2,
-   "rel": 0.53
+   "rel": 0.58
   },
   {
    "key": "15|21:00|tiktok|302",
@@ -487,7 +471,7 @@
    "source": "Buffer (TikTok)",
    "completion": 0.098,
    "score": 1.17,
-   "rel": 0.52
+   "rel": 0.57
   },
   {
    "key": "7|13:00|tiktok|9",
@@ -509,7 +493,7 @@
    "source": "Buffer (TikTok)",
    "completion": 0.139,
    "score": 1.15,
-   "rel": 0.51
+   "rel": 0.56
   },
   {
    "key": "7|13:00|youtube|9",
@@ -623,24 +607,6 @@
    "rel": 0.0
   },
   {
-   "key": "5|13:00|facebook|104",
-   "platform": "facebook",
-   "reel": "104",
-   "id": "1162133316362676",
-   "when": "2026-12-04T13:00:00+02:00",
-   "name": "قناتك جاهزة: شكل قناة موبايلات بعد 3 شهور",
-   "pattern": "قناتك جاهزة",
-   "views": 213.0,
-   "reach": null,
-   "saves": null,
-   "shares": null,
-   "likes": 0.0,
-   "comments": 0.0,
-   "source": "Facebook عام",
-   "score": 0.0,
-   "rel": 0.0
-  },
-  {
    "key": "14|13:00|youtube|11",
    "platform": "youtube",
    "reel": "11",
@@ -649,6 +615,27 @@
    "name": "قبل وبعد: خريج",
    "pattern": "قبل وبعد",
    "views": 149.0,
+   "likes": 0.0,
+   "comments": 0.0,
+   "shares": null,
+   "saves": null,
+   "reach": null,
+   "completion": null,
+   "source": "YouTube Data API (عام)",
+   "yt_privacy": "public",
+   "yt_upload": "processed",
+   "score": 0.0,
+   "rel": 0.0
+  },
+  {
+   "key": "16|13:00|youtube|15",
+   "platform": "youtube",
+   "reel": "15",
+   "id": "_7aIa6noQ_I",
+   "when": "2026-12-15T13:00:00+02:00",
+   "name": "مسلسل، حلقة 3: «عُمَر في العيادة النفسية»",
+   "pattern": "مسلسل",
+   "views": 108.0,
    "likes": 0.0,
    "comments": 0.0,
    "shares": null,
