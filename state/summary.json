@@ -1,8 +1,14 @@
 {
- "date": "2026-12-17",
- "posts_last_24h": 8,
- "publish_failures_last_24h": 0,
- "failures": [],
+ "date": "2026-12-18",
+ "posts_last_24h": 11,
+ "publish_failures_last_24h": 1,
+ "failures": [
+  {
+   "at": "2026-12-18T16:07:21.813644+02:00",
+   "error": "replace: YouTube 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Request had insufficient authentication scopes.\",\n    \"errors\": [\n      {\n        \"message\": \"Insufficient Permission\",\n        \"domain\": \"global\",\n        \"reason\": \"insufficientPermissions\"\n      }\n    ],\n    \"status\": \"PERMISSION_DENIED\"",
+   "key": "19|21:00|youtube|501"
+  }
+ ],
  "missed": [],
  "upcoming_without_video": []
 }
