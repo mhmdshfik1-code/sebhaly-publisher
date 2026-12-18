@@ -19,7 +19,7 @@ STYLE_TAG = "[sarcastic]"  # Charon مابيقراش التاج بصوت عال�
 WHISPER = os.environ.get("WHISPER_DIR", "/tmp/asr/sherpa-onnx-whisper-small/")
 
 
-def call(model, body, timeout=300):
+def call(model, body, timeout=120):
     key = os.environ["GEMINI_API_KEY"]
     req = urllib.request.Request(API.format(model), json.dumps(body).encode(),
                                  {"Content-Type": "application/json", "x-goog-api-key": key})
