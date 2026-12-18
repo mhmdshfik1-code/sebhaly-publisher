@@ -1,0 +1,50 @@
+name: voice
+# صوت الراوي (Gemini TTS) + فحص النطق بودنين. بيشتغل لوحده لما ملف يتضاف/يتعدل في voice/scripts/
+# والمخرجات بتترفع في voice/out/<الاسم>/ على نفس البرانش. المفتاح Secret اسمه GEMINI_API_KEY (مايتكتبش في أي ملف).
+on:
+  push:
+    paths: ["voice/scripts/**.txt"]
+  workflow_dispatch:
+    inputs:
+      script: {description: "مسار ملف السكريبت، مثلاً voice/scripts/umbrella_501_510.txt", required: true}
+permissions:
+  contents: write
+concurrency:
+  group: voice-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 2}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+      - run: pip install -q sherpa-onnx numpy
+      - uses: actions/cache@v4
+        with: {path: /tmp/asr, key: whisper-small-v1}
+      - name: whisper model
+        run: |
+          [ -f /tmp/asr/sherpa-onnx-whisper-small/small-encoder.int8.onnx ] && exit 0
+          mkdir -p /tmp/asr && cd /tmp/asr
+          curl -sSL -o w.tar.bz2 https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-whisper-small.tar.bz2
+          tar xjf w.tar.bz2 && rm w.tar.bz2 && rm -f sherpa-onnx-whisper-small/small-encoder.onnx sherpa-onnx-whisper-small/small-decoder.onnx
+      - name: generate + check
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          if [ -n "${{ inputs.script }}" ]; then files="${{ inputs.script }}"
+          else files=$(git diff --name-only HEAD~1 HEAD -- 'voice/scripts/*.txt'); fi
+          rc=0
+          for f in $files; do [ -f "$f" ] && { python -m voice.voice "$f" || rc=$?; }; done
+          echo "rc=$rc" >> $GITHUB_ENV
+      - name: save
+        if: always()
+        run: |
+          git config user.name "sebhaly-bot"; git config user.email "actions@users.noreply.github.com"
+          git add voice/out && git commit -m "voice: ${GITHUB_SHA::7}" || exit 0
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
+      - name: result
+        run: '[ "$rc" = "0" ] || { echo "فيه سطور واقعة في فحص النطق (شوف voice/out/*/report.md)"; exit 1; }'
