@@ -1,0 +1,21 @@
+{
+ "script": "voice/scripts/fix_509.txt",
+ "voice": "Charon",
+ "time_utc": "2026-12-18 03:28",
+ "lines": [
+  {
+   "id": "509",
+   "script": "والإجازَة خِلْصِت خَلاص.",
+   "heard": "والإجازة خلصت خلاص؟",
+   "word_errors": [],
+   "ok": true,
+   "start": 0.0,
+   "end": 2.13,
+   "whisper": "والإجازة خلصت خلاص",
+   "whisper_pct": 100
+  }
+ ],
+ "tts_model": "gemini-3.8-flash-tts",
+ "ear_model": "gemini-3.5-flash",
+ "pass": true
+}
