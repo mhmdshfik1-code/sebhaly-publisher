@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T23:17:22.623805+02:00",
+ "at": "2026-12-19T19:51:48.196702+02:00",
  "posts": {
   "14|13:00|facebook|11": {
    "error": "Meta 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
@@ -8,12 +8,12 @@
    "id": "18150376507609318",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AlBLepIubbKfTSokEowUxoL\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A-ZUrUB19vKtiwSjbFpSI93\"}}"
   },
   "14|13:00|tiktok|11": {
    "status": "sent",
    "link": "https://www.tiktok.com/@sebhalyeg/video/7718742091035151636?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-   "metricsUpdatedAt": "2026-12-18T15:07:16.307Z",
+   "metricsUpdatedAt": "2026-12-19T14:08:03.404Z",
    "reactions": 2,
    "comments": 0,
    "engagementRate": 0.58,
@@ -37,12 +37,12 @@
    "id": "18122458048972209",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AHsjW9xRfvrgjNI9pXTl7bu\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AskhRcUP2ik3wJPR1TmEADx\"}}"
   },
   "14|21:00|tiktok|13": {
    "status": "sent",
    "link": "https://www.tiktok.com/@sebhalyeg/video/7718866003794365702?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-   "metricsUpdatedAt": "2026-12-18T15:07:16.307Z",
+   "metricsUpdatedAt": "2026-12-19T14:08:03.404Z",
    "reactions": 2,
    "comments": 0,
    "engagementRate": 0.72,
@@ -66,12 +66,12 @@
    "id": "17941841751418930",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AfLkJeWOdTojXa-FjFxPIuF\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AOLGMMn_S-XdlHE1fsPFGcv\"}}"
   },
   "15|13:00|tiktok|18": {
    "status": "sent",
    "link": "https://www.tiktok.com/@sebhalyeg/video/7719113408171232518?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-   "metricsUpdatedAt": "2026-12-18T15:07:16.307Z",
+   "metricsUpdatedAt": "2026-12-19T14:08:03.404Z",
    "reactions": 1,
    "comments": 0,
    "engagementRate": 0.45,
@@ -95,12 +95,12 @@
    "id": "18666483535045583",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A_CQtUzmMxffcy7r8c-Xtbk\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ANeP1n-C5mpMfVrMa4yoALr\"}}"
   },
   "15|21:00|tiktok|302": {
    "status": "sent",
    "link": "https://www.tiktok.com/@sebhalyeg/video/7719237420536843540?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-   "metricsUpdatedAt": "2026-12-18T15:07:16.307Z",
+   "metricsUpdatedAt": "2026-12-19T14:08:03.404Z",
    "reactions": 1,
    "comments": 0,
    "engagementRate": 0.39,
@@ -124,18 +124,18 @@
    "id": "17878288440639527",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"APYv5RH8ZFYyGI6P5xoMC6o\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AJ6_bx3vubcY0OGZfzeJaNF\"}}"
   },
   "16|13:00|tiktok|15": {
    "status": "sent",
    "link": "https://www.tiktok.com/@sebhalyeg/video/7719484423007145234?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-   "metricsUpdatedAt": "2026-12-18T15:07:16.307Z",
+   "metricsUpdatedAt": "2026-12-19T14:08:03.404Z",
    "reactions": 1,
    "comments": 0,
    "engagementRate": 0.4,
-   "views": 247,
+   "views": 248,
    "shares": 0,
-   "reach": 243,
+   "reach": 246,
    "totalTimeWatched": 13.1,
    "averageTimeWatched": 2.46
   },
@@ -153,19 +153,19 @@
    "id": "18105013502410633",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A1zO6mbLrDBV6JzkJfDryhl\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Ab30l5zgeQrfCVMLmur3WS-\"}}"
   },
   "16|21:00|tiktok|20": {
    "status": "sent",
    "link": "https://www.tiktok.com/@sebhalyeg/video/7719608608828296466?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-   "metricsUpdatedAt": "2026-12-18T15:07:16.307Z",
+   "metricsUpdatedAt": "2026-12-19T14:08:03.404Z",
    "reactions": 2,
    "comments": 0,
-   "engagementRate": 0.87,
-   "views": 230,
+   "engagementRate": 0.85,
+   "views": 234,
    "shares": 0,
    "reach": 203,
-   "totalTimeWatched": 5.62,
+   "totalTimeWatched": 5.75,
    "averageTimeWatched": 1.39
   },
   "16|21:00|youtube|20": {
@@ -182,18 +182,18 @@
    "id": "17933701287182893",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A3zBihF06GJOuSL_Krhnojx\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AeIhqrQVBATTK2f3_MFE5Mt\"}}"
   },
   "17|13:00|tiktok|401": {
    "status": "sent",
    "link": "https://www.tiktok.com/@sebhalyeg/video/7719855430540840193?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-   "metricsUpdatedAt": "2026-12-18T15:07:16.306Z",
+   "metricsUpdatedAt": "2026-12-19T14:08:03.404Z",
    "reactions": 0,
    "comments": 0,
    "engagementRate": 0,
    "views": 185,
    "shares": 0,
-   "reach": 139,
+   "reach": 185,
    "totalTimeWatched": 4.23,
    "averageTimeWatched": 1.21
   },
@@ -211,20 +211,20 @@
    "id": "18076639502786513",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AZQgf5yiZQKhICWUsCtYsf2\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Afs2c9d7dlZ9UK2RkGw6pQq\"}}"
   },
   "17|21:00|tiktok|22": {
    "status": "sent",
    "link": "https://www.tiktok.com/@sebhalyeg/video/7719979635890654484?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-   "metricsUpdatedAt": "2026-12-18T15:07:16.306Z",
+   "metricsUpdatedAt": "2026-12-19T14:08:03.404Z",
    "reactions": 3,
    "comments": 0,
-   "engagementRate": 1.35,
-   "views": 223,
+   "engagementRate": 1.17,
+   "views": 257,
    "shares": 0,
-   "reach": 71,
-   "totalTimeWatched": 6.47,
-   "averageTimeWatched": 1.53
+   "reach": 223,
+   "totalTimeWatched": 8.3,
+   "averageTimeWatched": 1.69
   },
   "17|21:00|youtube|22": {
    "viewCount": "107",
@@ -240,20 +240,20 @@
    "id": "17885323110543300",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AsjuYWpdPpj8bd_8x-VOnKe\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A4YubcdCggVJTlyble3g2mH\"}}"
   },
   "18|13:00|tiktok|19": {
    "status": "sent",
    "link": "https://www.tiktok.com/@sebhalyeg/video/7720226715368164629?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-   "metricsUpdatedAt": "2026-12-18T15:07:16.306Z",
+   "metricsUpdatedAt": "2026-12-19T14:08:03.404Z",
    "reactions": 0,
    "comments": 0,
    "engagementRate": 0,
-   "views": 146,
+   "views": 153,
    "shares": 0,
-   "reach": 0,
-   "totalTimeWatched": 3.88,
-   "averageTimeWatched": 1.39
+   "reach": 115,
+   "totalTimeWatched": 4.08,
+   "averageTimeWatched": 1.4
   },
   "18|13:00|youtube|19": {
    "viewCount": "451",
@@ -269,20 +269,20 @@
    "id": "18668792143012413",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AyCeFfL_dZny2960VlHOntH\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Avz6LpAjUclOm9LSkbZ0rG7\"}}"
   },
   "18|21:00|tiktok|402": {
    "status": "sent",
    "link": "https://www.tiktok.com/@sebhalyeg/video/7720350633236188436?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-   "metricsUpdatedAt": "2026-12-18T15:07:16.306Z",
+   "metricsUpdatedAt": "2026-12-19T14:08:03.404Z",
    "reactions": 0,
    "comments": 0,
    "engagementRate": 0,
-   "views": 109,
+   "views": 133,
    "shares": 0,
-   "reach": 0,
-   "totalTimeWatched": 2.55,
-   "averageTimeWatched": 1.13
+   "reach": 60,
+   "totalTimeWatched": 2.88,
+   "averageTimeWatched": 1.07
   },
   "18|21:00|youtube|402": {
    "viewCount": "371",
@@ -298,23 +298,23 @@
    "id": "18478674562187051",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AROxTP4QkJNk_KwKQvCokpo\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Aud0dHSvzHB78laf-wmU3dl\"}}"
   },
   "19|13:00|tiktok|21": {
    "status": "sent",
    "link": "https://tiktok.com/@sebhalyeg/video/7720597870130236693",
-   "metricsUpdatedAt": "2026-12-18T15:07:16.306Z",
-   "reactions": 0,
+   "metricsUpdatedAt": "2026-12-19T14:08:03.404Z",
+   "reactions": 1,
    "comments": 0,
-   "engagementRate": 0,
-   "views": 83,
+   "engagementRate": 0.56,
+   "views": 178,
    "shares": 0,
    "reach": 0,
-   "totalTimeWatched": 2.4,
-   "averageTimeWatched": 1.54
+   "totalTimeWatched": 4.03,
+   "averageTimeWatched": 1.19
   },
   "19|13:00|youtube|21": {
-   "viewCount": "44",
+   "viewCount": "32",
    "likeCount": "0",
    "dislikeCount": "0",
    "favoriteCount": "0",
@@ -327,41 +327,41 @@
    "id": "18137946691666678",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AceBrIWjUTltTvM-hRV1MFH\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Act8vKpZVngcsnoFTmXSXd1\"}}"
   },
   "19|21:00|tiktok|501": {
    "status": "sent",
    "link": "https://tiktok.com/@sebhalyeg/video/7720721127508725013",
-   "metricsUpdatedAt": "2026-12-18T14:07:40.876Z",
-   "reactions": 0,
+   "metricsUpdatedAt": "2026-12-19T14:08:03.404Z",
+   "reactions": 2,
    "comments": 0,
-   "engagementRate": 0,
-   "views": 0,
+   "engagementRate": 0.94,
+   "views": 212,
    "shares": 0,
    "reach": 0,
-   "totalTimeWatched": 0,
-   "averageTimeWatched": 0
+   "totalTimeWatched": 6.7,
+   "averageTimeWatched": 1.62
   },
   "19|21:00|youtube|501": {
-   "viewCount": "28",
+   "viewCount": "452",
    "likeCount": "0",
    "dislikeCount": "0",
    "favoriteCount": "0",
    "commentCount": "0"
   },
   "1|13:00|facebook|1": {
-   "error": "Meta 400: {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (video_insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AHoXKsQ34jlSyEdtFZ_eM0B\"}}"
+   "error": "Meta 400: {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (video_insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AjtcnLAQhpR242PWuqiUUO0\"}}"
   },
   "1|13:00|instagram|1": {
    "id": "18014749770002301",
    "comments_count": 0,
    "like_count": 1,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AVHR9V6pNM7eINpPvEljrG9\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AEcULeiggRu-PdBKA5lCwH2\"}}"
   },
   "1|13:00|tiktok|1": {
    "status": "sent",
    "link": "https://www.tiktok.com/@sebhalyeg/video/7713697513747926280?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-   "metricsUpdatedAt": "2026-12-18T15:07:16.307Z",
+   "metricsUpdatedAt": "2026-12-19T14:08:03.404Z",
    "reactions": 1,
    "comments": 0,
    "engagementRate": 0.43,
@@ -385,12 +385,12 @@
    "id": "18163576930503366",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AufLZGdCF9gfS4IIJjSnxia\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ALNczNyjDpKdJObX_0trGMo\"}}"
   },
   "1|21:00|tiktok|2": {
    "status": "sent",
    "link": "https://www.tiktok.com/@sebhalyeg/video/7714042050907245845?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-   "metricsUpdatedAt": "2026-12-18T15:07:16.307Z",
+   "metricsUpdatedAt": "2026-12-19T14:08:03.404Z",
    "reactions": 2,
    "comments": 0,
    "engagementRate": 0.49,
@@ -410,21 +410,27 @@
   "20|13:00|facebook|403": {
    "error": "Meta 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
   },
+  "20|13:00|instagram|403": {
+   "id": "18008867976010282",
+   "comments_count": 0,
+   "like_count": 0,
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AQ6-bKBlEaE7JDDEyMwRzZM\"}}"
+  },
   "20|13:00|tiktok|403": {
-   "status": "scheduled",
-   "link": null,
-   "metricsUpdatedAt": "2026-12-18T06:31:03.480Z",
+   "status": "sent",
+   "link": "https://tiktok.com/@sebhalyeg/video/7720968789017332999",
+   "metricsUpdatedAt": "2026-12-19T14:08:03.404Z",
    "reactions": 0,
    "comments": 0,
    "engagementRate": 0,
-   "views": 0,
+   "views": 78,
    "shares": 0,
    "reach": 0,
-   "totalTimeWatched": 0,
-   "averageTimeWatched": 0
+   "totalTimeWatched": 1.97,
+   "averageTimeWatched": 1.43
   },
   "20|13:00|youtube|403": {
-   "viewCount": "0",
+   "viewCount": "24",
    "likeCount": "0",
    "dislikeCount": "0",
    "favoriteCount": "0",
@@ -453,6 +459,52 @@
    "favoriteCount": "0",
    "commentCount": "0"
   },
+  "21|13:00|facebook|25": {
+   "error": "Meta 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
+  },
+  "21|13:00|tiktok|25": {
+   "status": "scheduled",
+   "link": null,
+   "metricsUpdatedAt": "2026-12-19T06:09:12.969Z",
+   "reactions": 0,
+   "comments": 0,
+   "engagementRate": 0,
+   "views": 0,
+   "shares": 0,
+   "reach": 0,
+   "totalTimeWatched": 0,
+   "averageTimeWatched": 0
+  },
+  "21|13:00|youtube|25": {
+   "viewCount": "0",
+   "likeCount": "0",
+   "dislikeCount": "0",
+   "favoriteCount": "0",
+   "commentCount": "0"
+  },
+  "21|21:00|facebook|503": {
+   "error": "Meta 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
+  },
+  "21|21:00|tiktok|503": {
+   "status": "scheduled",
+   "link": null,
+   "metricsUpdatedAt": "2026-12-19T13:12:16.503Z",
+   "reactions": 0,
+   "comments": 0,
+   "engagementRate": 0,
+   "views": 0,
+   "shares": 0,
+   "reach": 0,
+   "totalTimeWatched": 0,
+   "averageTimeWatched": 0
+  },
+  "21|21:00|youtube|503": {
+   "viewCount": "0",
+   "likeCount": "0",
+   "dislikeCount": "0",
+   "favoriteCount": "0",
+   "commentCount": "0"
+  },
   "2|13:00|facebook|3": {
    "error": "Meta 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
   },
@@ -460,12 +512,12 @@
    "id": "18167197135539059",
    "comments_count": 0,
    "like_count": 1,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Aoe9Ybqsm0H6iFHnDsvBFso\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A3orgtm5tmO-xvGFYDrwEZP\"}}"
   },
   "2|13:00|tiktok|3": {
    "status": "sent",
    "link": "https://www.tiktok.com/@sebhalyeg/video/7714288783805533492?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-   "metricsUpdatedAt": "2026-12-18T15:07:16.307Z",
+   "metricsUpdatedAt": "2026-12-19T14:08:03.404Z",
    "reactions": 0,
    "comments": 0,
    "engagementRate": 0,
@@ -489,12 +541,12 @@
    "id": "18103101023663981",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AlEtjt55XnBk0dCs9ONDJal\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A8FVRWyVR9a9KQWPM2gwTK4\"}}"
   },
   "2|21:00|tiktok|4": {
    "status": "sent",
    "link": "https://www.tiktok.com/@sebhalyeg/video/7714413376725667124?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-   "metricsUpdatedAt": "2026-12-18T15:07:16.307Z",
+   "metricsUpdatedAt": "2026-12-19T14:08:03.404Z",
    "reactions": 1,
    "comments": 0,
    "engagementRate": 0.68,
@@ -518,12 +570,12 @@
    "id": "18391147903237428",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AJNIUyAlVlHiQv2LBTnvSaj\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A47t9q5byr2vX1Jbh197pPF\"}}"
   },
   "3|13:00|tiktok|5": {
    "status": "sent",
    "link": "https://www.tiktok.com/@sebhalyeg/video/7714660411760512262?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-   "metricsUpdatedAt": "2026-12-18T15:07:16.307Z",
+   "metricsUpdatedAt": "2026-12-19T14:08:03.404Z",
    "reactions": 2,
    "comments": 0,
    "engagementRate": 0.65,
@@ -547,12 +599,12 @@
    "id": "18095086553699300",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A62j4z5DvFVfFx6ntlGI9JR\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ACh6k8ZWU8dfd6v9aW8WEfN\"}}"
   },
   "3|21:00|tiktok|6": {
    "status": "sent",
    "link": "https://www.tiktok.com/@sebhalyeg/video/7714784490362621202?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-   "metricsUpdatedAt": "2026-12-18T15:07:16.307Z",
+   "metricsUpdatedAt": "2026-12-19T14:08:03.404Z",
    "reactions": 1,
    "comments": 0,
    "engagementRate": 0.53,
@@ -576,12 +628,12 @@
    "id": "18113139967908665",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AW_Mjj-w2AaRwnJLyz7JOYb\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A_Q4wp1gmYtHUxjmvk7eMUO\"}}"
   },
   "3|22:30|tiktok|201": {
    "status": "sent",
    "link": "https://www.tiktok.com/@sebhalyeg/video/7714807555612069138?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-   "metricsUpdatedAt": "2026-12-18T15:07:16.307Z",
+   "metricsUpdatedAt": "2026-12-19T14:08:03.404Z",
    "reactions": 2,
    "comments": 0,
    "engagementRate": 0.5,
@@ -605,12 +657,12 @@
    "id": "18102916406545117",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AyMRHzJ0Qi6Gx6IAZJDmvl9\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A6q3PhyfbFs_AQXdsKwJ4BB\"}}"
   },
   "4|13:00|tiktok|102": {
    "status": "sent",
    "link": "https://www.tiktok.com/@sebhalyeg/video/7715031459152596276?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-   "metricsUpdatedAt": "2026-12-18T15:07:16.307Z",
+   "metricsUpdatedAt": "2026-12-19T14:08:03.404Z",
    "reactions": 0,
    "comments": 0,
    "engagementRate": 0,
@@ -631,18 +683,18 @@
    "error": "Meta 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
   },
   "4|21:00|facebook|8": {
-   "error": "Meta 400: {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (video_insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AS-cynD9w-sQ416LfMIjCpR\"}}"
+   "error": "Meta 400: {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (video_insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A9Fg_8uqz-aj25MAa_Bj563\"}}"
   },
   "4|21:00|instagram|1": {
    "id": "18122098763601873",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AeWpA82rVh57pbSKjvmbhMP\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Aa-TOXx0DGBnKQ80PcYQzZ5\"}}"
   },
   "4|21:00|tiktok|1": {
    "status": "sent",
    "link": "https://www.tiktok.com/@sebhalyeg/video/7715155329318800661?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-   "metricsUpdatedAt": "2026-12-18T15:07:16.307Z",
+   "metricsUpdatedAt": "2026-12-19T14:08:03.404Z",
    "reactions": 2,
    "comments": 0,
    "engagementRate": 0.52,
@@ -676,12 +728,12 @@
    "id": "18120570062613719",
    "comments_count": 0,
    "like_count": 3,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AEIttNRrGtFtQmP0DOHaVVh\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Alh7-tupAjaLIgm_N3Smjcf\"}}"
   },
   "5|13:00|tiktok|104": {
    "status": "sent",
    "link": "https://www.tiktok.com/@sebhalyeg/video/7715402500295249160?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-   "metricsUpdatedAt": "2026-12-18T15:07:16.307Z",
+   "metricsUpdatedAt": "2026-12-19T14:08:03.404Z",
    "reactions": 2,
    "comments": 0,
    "engagementRate": 1.23,
@@ -705,12 +757,12 @@
    "id": "18361974487270959",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A4GUU4_zDmPf2ckYAWHAiN4\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AFmE2mVPoL5PHujJPn5MAfb\"}}"
   },
   "5|21:00|tiktok|8": {
    "status": "sent",
    "link": "https://www.tiktok.com/@sebhalyeg/video/7715526522114706696?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-   "metricsUpdatedAt": "2026-12-18T15:07:16.307Z",
+   "metricsUpdatedAt": "2026-12-19T14:08:03.404Z",
    "reactions": 2,
    "comments": 0,
    "engagementRate": 1.03,
@@ -733,7 +785,7 @@
   "6|13:00|tiktok|7": {
    "status": "sent",
    "link": "https://www.tiktok.com/@sebhalyeg/video/7715773675143843080?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-   "metricsUpdatedAt": "2026-12-18T15:07:16.307Z",
+   "metricsUpdatedAt": "2026-12-19T14:08:03.404Z",
    "reactions": 3,
    "comments": 0,
    "engagementRate": 0.78,
@@ -757,12 +809,12 @@
    "id": "18023609888738756",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ADzQ7o1ouN38vVPBaMY9R2p\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AfYm3RWz1D70E8odLlcwsk3\"}}"
   },
   "6|21:00|tiktok|12": {
    "status": "sent",
    "link": "https://www.tiktok.com/@sebhalyeg/video/7715897351017188628?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-   "metricsUpdatedAt": "2026-12-18T15:07:16.307Z",
+   "metricsUpdatedAt": "2026-12-19T14:08:03.404Z",
    "reactions": 1,
    "comments": 0,
    "engagementRate": 0.4,
@@ -786,12 +838,12 @@
    "id": "18007091270808079",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A1AXYSvb33rRm29G6Qb74k-\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AVMvtKyh4kqqOFuoRMHORKs\"}}"
   },
   "7|13:00|tiktok|9": {
    "status": "sent",
    "link": "https://www.tiktok.com/@sebhalyeg/video/7716144732325334292?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-   "metricsUpdatedAt": "2026-12-18T15:07:16.307Z",
+   "metricsUpdatedAt": "2026-12-19T14:08:03.404Z",
    "reactions": 1,
    "comments": 0,
    "engagementRate": 0.36,
@@ -815,12 +867,12 @@
    "id": "18121991878797410",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AgWzS8voBXiY80tEe1Y0-WI\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A_--esdD6XpYvVUkxb0kc4T\"}}"
   },
   "7|21:00|tiktok|14": {
    "status": "sent",
    "link": "https://www.tiktok.com/@sebhalyeg/video/7716268466969382150?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-   "metricsUpdatedAt": "2026-12-18T15:07:16.307Z",
+   "metricsUpdatedAt": "2026-12-19T14:08:03.404Z",
    "reactions": 5,
    "comments": 0,
    "engagementRate": 0.96,
@@ -844,20 +896,20 @@
    "id": "18130656691926369",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AsHlyRKBtXG_wEeNJUtmBG7\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A7uCzZCMP7XjQgQr8rq7IXX\"}}"
   },
   "8|21:00|tiktok|301": {
    "status": "sent",
    "link": "https://www.tiktok.com/@sebhalyeg/video/7716639446581464321?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-   "metricsUpdatedAt": "2026-12-18T15:07:16.307Z",
+   "metricsUpdatedAt": "2026-12-19T14:08:03.404Z",
    "reactions": 4,
    "comments": 0,
    "engagementRate": 1.07,
    "views": 375,
    "shares": 0,
-   "reach": 372,
-   "totalTimeWatched": 13.33,
-   "averageTimeWatched": 1.8
+   "reach": 375,
+   "totalTimeWatched": 13.35,
+   "averageTimeWatched": 1.79
   },
   "8|21:00|youtube|301": {
    "viewCount": "87",
