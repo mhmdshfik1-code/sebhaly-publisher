@@ -1528,6 +1528,21 @@
    "at": "2026-12-18T16:07:21.813644+02:00",
    "error": "replace: YouTube 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Request had insufficient authentication scopes.\",\n    \"errors\": [\n      {\n        \"message\": \"Insufficient Permission\",\n        \"domain\": \"global\",\n        \"reason\": \"insufficientPermissions\"\n      }\n    ],\n    \"status\": \"PERMISSION_DENIED\"",
    "key": "19|21:00|youtube|501"
+  },
+  {
+   "at": "2026-12-20T15:15:41.529147+02:00",
+   "error": "QA BLOCK: no QA report for reels 303",
+   "key": "22|21:00|tiktok|303"
+  },
+  {
+   "at": "2026-12-20T15:15:41.529147+02:00",
+   "error": "QA BLOCK: no QA report for reels 303",
+   "key": "22|21:00|youtube|303"
+  },
+  {
+   "at": "2026-12-20T15:15:41.529147+02:00",
+   "error": "QA BLOCK: no QA report for reels 303",
+   "key": "22|21:00|facebook|303"
   }
  ],
  "_missed": [
