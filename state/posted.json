@@ -246,6 +246,13 @@
   },
   "scheduled_for": "2026-12-16T21:00:00+02:00"
  },
+ "17|21:00|instagram|22": {
+  "at": "2026-12-16T20:57:44.413128+02:00",
+  "result": {
+   "id": "18076639502786513"
+  },
+  "scheduled_for": "2026-12-16T21:00:00+02:00"
+ },
  "17|21:00|tiktok|22": {
   "at": "2026-12-15T22:17:32.928597+02:00",
   "result": {
@@ -270,6 +277,13 @@
    "id": "1841477034267637",
    "state": "SCHEDULED",
    "type": "reel"
+  },
+  "scheduled_for": "2026-12-17T13:00:00+02:00"
+ },
+ "18|13:00|instagram|19": {
+  "at": "2026-12-17T12:57:47.703290+02:00",
+  "result": {
+   "id": "17885323110543300"
   },
   "scheduled_for": "2026-12-17T13:00:00+02:00"
  },
@@ -300,6 +314,13 @@
   },
   "scheduled_for": "2026-12-17T21:00:00+02:00"
  },
+ "18|21:00|instagram|402": {
+  "at": "2026-12-17T20:57:55.186232+02:00",
+  "result": {
+   "id": "18668792143012413"
+  },
+  "scheduled_for": "2026-12-17T21:00:00+02:00"
+ },
  "18|21:00|tiktok|402": {
   "at": "2026-12-16T14:20:19.587140+02:00",
   "result": {
@@ -317,6 +338,77 @@
    "upload_status": "uploaded"
   },
   "scheduled_for": "2026-12-17T21:00:00+02:00"
+ },
+ "19|13:00|facebook|21": {
+  "at": "2026-12-17T09:13:20.339749+02:00",
+  "result": {
+   "id": "2957817567925437",
+   "state": "SCHEDULED",
+   "type": "reel"
+  },
+  "scheduled_for": "2026-12-18T13:00:00+02:00"
+ },
+ "19|13:00|instagram|21": {
+  "at": "2026-12-18T12:57:41.665497+02:00",
+  "result": {
+   "id": "18478674562187051"
+  },
+  "scheduled_for": "2026-12-18T13:00:00+02:00"
+ },
+ "19|13:00|tiktok|21": {
+  "at": "2026-12-17T09:13:20.339749+02:00",
+  "result": {
+   "dueAt": "2026-12-18T11:00:00.000Z",
+   "id": "6b238b914de1011d2904a9f6",
+   "status": "scheduled"
+  },
+  "scheduled_for": "2026-12-18T13:00:00+02:00"
+ },
+ "19|13:00|youtube|21": {
+  "at": "2026-12-17T09:13:20.339749+02:00",
+  "result": {
+   "id": "fQsZsrTN6gI",
+   "privacy": "private",
+   "upload_status": "uploaded"
+  },
+  "scheduled_for": "2026-12-18T13:00:00+02:00"
+ },
+ "19|21:00|facebook|501": {
+  "at": "2026-12-18T16:07:21.813644+02:00",
+  "replaced": "1410063197694404",
+  "result": {
+   "id": "1488583583398059",
+   "state": "SCHEDULED",
+   "type": "reel"
+  },
+  "scheduled_for": "2026-12-18T21:00:00+02:00"
+ },
+ "19|21:00|instagram|501": {
+  "at": "2026-12-18T20:58:02.386754+02:00",
+  "result": {
+   "id": "18137946691666678"
+  },
+  "scheduled_for": "2026-12-18T21:00:00+02:00"
+ },
+ "19|21:00|tiktok|501": {
+  "at": "2026-12-18T16:07:21.813644+02:00",
+  "replaced": "6b238b9e7f34d5a51fe20409",
+  "result": {
+   "dueAt": "2026-12-18T19:00:00.000Z",
+   "id": "6b253e2c3a6a73f3108e61e6",
+   "status": "scheduled"
+  },
+  "scheduled_for": "2026-12-18T21:00:00+02:00"
+ },
+ "19|21:00|youtube|501": {
+  "at": "2026-12-18T16:07:21.813644+02:00",
+  "replaced": "Z4mabNGSQbM",
+  "result": {
+   "id": "QCdvomBs7JU",
+   "privacy": "private",
+   "upload_status": "uploaded"
+  },
+  "scheduled_for": "2026-12-18T21:00:00+02:00"
  },
  "1|13:00|facebook|1": {
   "at": "2026-11-29T22:42:36.964889+02:00",
@@ -388,6 +480,230 @@
    "upload_status": "uploaded"
   },
   "scheduled_for": "2026-11-30T21:00:00+02:00"
+ },
+ "20|13:00|facebook|403": {
+  "at": "2026-12-18T08:31:02.049407+02:00",
+  "result": {
+   "id": "1512189217652003",
+   "state": "SCHEDULED",
+   "type": "reel"
+  },
+  "scheduled_for": "2026-12-19T13:00:00+02:00"
+ },
+ "20|13:00|instagram|403": {
+  "at": "2026-12-19T12:58:16.652540+02:00",
+  "result": {
+   "id": "18008867976010282"
+  },
+  "scheduled_for": "2026-12-19T13:00:00+02:00"
+ },
+ "20|13:00|tiktok|403": {
+  "at": "2026-12-18T08:31:02.049407+02:00",
+  "result": {
+   "dueAt": "2026-12-19T11:00:00.000Z",
+   "id": "6b24d327081fd37b14a933fd",
+   "status": "scheduled"
+  },
+  "scheduled_for": "2026-12-19T13:00:00+02:00"
+ },
+ "20|13:00|youtube|403": {
+  "at": "2026-12-18T08:31:02.049407+02:00",
+  "result": {
+   "id": "LMcgnO4hEak",
+   "privacy": "private",
+   "upload_status": "uploaded"
+  },
+  "scheduled_for": "2026-12-19T13:00:00+02:00"
+ },
+ "20|21:00|facebook|28": {
+  "at": "2026-12-18T15:48:34.709494+02:00",
+  "result": {
+   "id": "1032523619899061",
+   "state": "SCHEDULED",
+   "type": "reel"
+  },
+  "scheduled_for": "2026-12-19T21:00:00+02:00"
+ },
+ "20|21:00|instagram|28": {
+  "at": "2026-12-19T20:57:56.461071+02:00",
+  "result": {
+   "id": "18046706444658492"
+  },
+  "scheduled_for": "2026-12-19T21:00:00+02:00"
+ },
+ "20|21:00|tiktok|28": {
+  "at": "2026-12-18T15:48:34.709494+02:00",
+  "result": {
+   "dueAt": "2026-12-19T19:00:00.000Z",
+   "id": "6b2539b445185fecb671bcf9",
+   "status": "scheduled"
+  },
+  "scheduled_for": "2026-12-19T21:00:00+02:00"
+ },
+ "20|21:00|youtube|28": {
+  "at": "2026-12-18T15:48:34.709494+02:00",
+  "result": {
+   "id": "4huRizhB0WM",
+   "privacy": "private",
+   "upload_status": "uploaded"
+  },
+  "scheduled_for": "2026-12-19T21:00:00+02:00"
+ },
+ "21|13:00|facebook|25": {
+  "at": "2026-12-19T08:09:11.623403+02:00",
+  "result": {
+   "id": "1035576312926779",
+   "state": "SCHEDULED",
+   "type": "reel"
+  },
+  "scheduled_for": "2026-12-20T13:00:00+02:00"
+ },
+ "21|13:00|instagram|25": {
+  "at": "2026-12-20T12:58:21.286780+02:00",
+  "result": {
+   "id": "18479778994142155"
+  },
+  "scheduled_for": "2026-12-20T13:00:00+02:00"
+ },
+ "21|13:00|tiktok|25": {
+  "at": "2026-12-19T08:09:11.623403+02:00",
+  "result": {
+   "dueAt": "2026-12-20T11:00:00.000Z",
+   "id": "6b261f88b69b913abba699fa",
+   "status": "scheduled"
+  },
+  "scheduled_for": "2026-12-20T13:00:00+02:00"
+ },
+ "21|13:00|youtube|25": {
+  "at": "2026-12-19T08:09:11.623403+02:00",
+  "result": {
+   "id": "nQk-OCK8ATM",
+   "privacy": "private",
+   "upload_status": "uploaded"
+  },
+  "scheduled_for": "2026-12-20T13:00:00+02:00"
+ },
+ "21|21:00|facebook|503": {
+  "at": "2026-12-19T15:12:15.662641+02:00",
+  "result": {
+   "id": "2236280427767983",
+   "state": "SCHEDULED",
+   "type": "reel"
+  },
+  "scheduled_for": "2026-12-20T21:00:00+02:00"
+ },
+ "21|21:00|instagram|503": {
+  "at": "2026-12-20T20:57:48.154378+02:00",
+  "result": {
+   "id": "17971089591251376"
+  },
+  "scheduled_for": "2026-12-20T21:00:00+02:00"
+ },
+ "21|21:00|tiktok|503": {
+  "at": "2026-12-19T15:12:15.662641+02:00",
+  "result": {
+   "dueAt": "2026-12-20T19:00:00.000Z",
+   "id": "6b2682b04100e28c115dbc13",
+   "status": "scheduled"
+  },
+  "scheduled_for": "2026-12-20T21:00:00+02:00"
+ },
+ "21|21:00|youtube|503": {
+  "at": "2026-12-19T15:12:15.662641+02:00",
+  "result": {
+   "id": "bCTUHim-XVs",
+   "privacy": "private",
+   "upload_status": "uploaded"
+  },
+  "scheduled_for": "2026-12-20T21:00:00+02:00"
+ },
+ "22|13:00|facebook|29": {
+  "at": "2026-12-20T08:14:04.690757+02:00",
+  "result": {
+   "id": "1545287757657819",
+   "state": "SCHEDULED",
+   "type": "reel"
+  },
+  "scheduled_for": "2026-12-21T13:00:00+02:00"
+ },
+ "22|13:00|instagram|29": {
+  "at": "2026-12-21T12:58:00.547883+02:00",
+  "result": {
+   "id": "18132237592917213"
+  },
+  "scheduled_for": "2026-12-21T13:00:00+02:00"
+ },
+ "22|13:00|tiktok|29": {
+  "at": "2026-12-20T08:14:04.690757+02:00",
+  "result": {
+   "dueAt": "2026-12-21T11:00:00.000Z",
+   "id": "6b27722dc7a6e541bd14a855",
+   "status": "scheduled"
+  },
+  "scheduled_for": "2026-12-21T13:00:00+02:00"
+ },
+ "22|13:00|youtube|29": {
+  "at": "2026-12-20T08:14:04.690757+02:00",
+  "result": {
+   "id": "TwNXQt7F9G0",
+   "privacy": "private",
+   "upload_status": "uploaded"
+  },
+  "scheduled_for": "2026-12-21T13:00:00+02:00"
+ },
+ "23|13:00|facebook|601": {
+  "at": "2026-12-21T09:13:41.839151+02:00",
+  "result": {
+   "id": "1845883999946977",
+   "state": "SCHEDULED",
+   "type": "reel"
+  },
+  "scheduled_for": "2026-12-22T13:00:00+02:00"
+ },
+ "23|13:00|tiktok|601": {
+  "at": "2026-12-21T09:13:41.839151+02:00",
+  "result": {
+   "dueAt": "2026-12-22T11:00:00.000Z",
+   "id": "6b28d1a61ade8fa540f29205",
+   "status": "scheduled"
+  },
+  "scheduled_for": "2026-12-22T13:00:00+02:00"
+ },
+ "23|13:00|youtube|601": {
+  "at": "2026-12-21T09:13:41.839151+02:00",
+  "result": {
+   "id": "vnC0VDjU0Zw",
+   "privacy": "private",
+   "upload_status": "uploaded"
+  },
+  "scheduled_for": "2026-12-22T13:00:00+02:00"
+ },
+ "23|21:00|facebook|602": {
+  "at": "2026-12-21T09:13:41.839151+02:00",
+  "result": {
+   "id": "1633726901377075",
+   "state": "SCHEDULED",
+   "type": "reel"
+  },
+  "scheduled_for": "2026-12-22T21:00:00+02:00"
+ },
+ "23|21:00|tiktok|602": {
+  "at": "2026-12-21T09:13:41.839151+02:00",
+  "result": {
+   "dueAt": "2026-12-22T19:00:00.000Z",
+   "id": "6b28d1b3544619e1606a9ff2",
+   "status": "scheduled"
+  },
+  "scheduled_for": "2026-12-22T21:00:00+02:00"
+ },
+ "23|21:00|youtube|602": {
+  "at": "2026-12-21T09:13:41.839151+02:00",
+  "result": {
+   "id": "REXhM2TK92U",
+   "privacy": "private",
+   "upload_status": "uploaded"
+  },
+  "scheduled_for": "2026-12-22T21:00:00+02:00"
  },
  "2|13:00|facebook|3": {
   "at": "2026-11-30T18:29:51.525653+02:00",
@@ -1275,6 +1591,41 @@
    "at": "2026-12-10T02:31:42.042469+02:00",
    "error": "QA BLOCK: no QA report for reels 20",
    "key": "10|21:00|facebook|20"
+  },
+  {
+   "at": "2026-12-18T16:07:21.813644+02:00",
+   "error": "replace: YouTube 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Request had insufficient authentication scopes.\",\n    \"errors\": [\n      {\n        \"message\": \"Insufficient Permission\",\n        \"domain\": \"global\",\n        \"reason\": \"insufficientPermissions\"\n      }\n    ],\n    \"status\": \"PERMISSION_DENIED\"",
+   "key": "19|21:00|youtube|501"
+  },
+  {
+   "at": "2026-12-20T15:15:41.529147+02:00",
+   "error": "QA BLOCK: no QA report for reels 303",
+   "key": "22|21:00|tiktok|303"
+  },
+  {
+   "at": "2026-12-20T15:15:41.529147+02:00",
+   "error": "QA BLOCK: no QA report for reels 303",
+   "key": "22|21:00|youtube|303"
+  },
+  {
+   "at": "2026-12-20T15:15:41.529147+02:00",
+   "error": "QA BLOCK: no QA report for reels 303",
+   "key": "22|21:00|facebook|303"
+  },
+  {
+   "at": "2026-12-21T09:13:41.839151+02:00",
+   "error": "QA BLOCK: no QA report for reels 303",
+   "key": "22|21:00|tiktok|303"
+  },
+  {
+   "at": "2026-12-21T09:13:41.839151+02:00",
+   "error": "QA BLOCK: no QA report for reels 303",
+   "key": "22|21:00|youtube|303"
+  },
+  {
+   "at": "2026-12-21T09:13:41.839151+02:00",
+   "error": "QA BLOCK: no QA report for reels 303",
+   "key": "22|21:00|facebook|303"
   }
  ],
  "_missed": [

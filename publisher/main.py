@@ -96,6 +96,40 @@ def fb_upgrade():
             st.setdefault("_failures", []).append({"key": k, "at": t.isoformat(), "error": "fb_upgrade: " + str(e)[:300]})
             save_state(st); traceback.print_exc()
 
+def replace_scheduled():
+    """state/replace_requests.json = [keys]: a post already scheduled natively (YouTube/Facebook/TikTok) whose video was
+    replaced after approval (e.g. 501–510 with the narrator voice, Mohamed's card 2026-12-18). New post first at the same
+    slot (passes qa_gate on the new sha256), the old scheduled one is deleted only after the new one is accepted."""
+    from . import meta, youtube, buffer
+    f = os.path.join(ROOT, "state", "replace_requests.json")
+    if not os.path.exists(f): return
+    keys = json.load(open(f, encoding="utf-8")); st, t, rows = load_state(), now(), {r["key"]: r for r in load_rows()}
+    left = []
+    for k in keys:
+        v = st.get(k)
+        if not v or k not in rows: continue                       # not scheduled yet -> normal flow uses the new file
+        due = dt.datetime.fromisoformat(v["scheduled_for"])
+        if due < t + LEAD: continue                               # too late (already live / about to go): leave it
+        plat, old = k.split("|")[2], (v.get("result") or {}).get("id")
+        try:
+            res = publish(rows[k], due)
+            st[k] = {"at": t.isoformat(), "scheduled_for": due.isoformat(), "result": res, "replaced": old}; save_state(st)
+        except Exception as e:
+            left.append(k)
+            st.setdefault("_failures", []).append({"key": k, "at": t.isoformat(), "error": "replace: " + str(e)[:300]})
+            save_state(st); traceback.print_exc(); continue
+        try:   # the new post exists now: a failed delete must NOT retry the upload (2026-12-18: YouTube token is upload-only -> 403)
+            if old:
+                if plat == "tiktok": buffer.delete_post(old)
+                elif plat.startswith("youtube"): youtube.delete(old)
+                elif plat == "facebook": meta.delete_video(old)
+            print("REPLACED", k, old, "->", res)
+        except Exception as e:
+            st.setdefault("_needs_manual_delete", []).append({"key": k, "platform": plat, "id": old, "at": t.isoformat(), "error": str(e)[:200]})
+            st.setdefault("_failures", []).append({"key": k, "at": t.isoformat(), "error": "replace: " + str(e)[:300]})
+            save_state(st); traceback.print_exc()
+    json.dump(left, open(f, "w", encoding="utf-8"), ensure_ascii=False) if left else os.remove(f)
+
 def stats():
     """Views per post -> state/stats.json (input for the weekly analytics: double what works, drop weak ideas)."""
     from . import meta, youtube
@@ -165,7 +199,7 @@ def check():
     print(json.dumps(s, ensure_ascii=False))
 
 def main():
-    a = argparse.ArgumentParser(); a.add_argument("mode", choices=["prepare", "slot", "test", "check", "channels", "meta_check", "fb_delete", "fb_upgrade", "stats", "followers", "delete", "audit", "fb_about"])
+    a = argparse.ArgumentParser(); a.add_argument("mode", choices=["prepare", "slot", "test", "check", "channels", "meta_check", "fb_delete", "fb_upgrade", "stats", "followers", "delete", "audit", "fb_about", "winners"])
     a.add_argument("--platform"); a.add_argument("--reel", default="1"); a.add_argument("--video", default=""); a.add_argument("--public", action="store_true")
     x = a.parse_args()
     if x.mode == "check":
@@ -176,6 +210,8 @@ def main():
         return
     if x.mode == "audit":  # v2 step 0: read-only distribution audit -> state/audit.json
         from .audit import audit; return audit()
+    if x.mode == "winners":  # «النجاح يتعاد» كل جمعة (قرار محمد 2026-12-15) -> state/winners/<date>.md
+        from .winners import run as winners_run; return winners_run()
     if x.mode == "stats": return stats()
     if x.mode == "followers": return followers()
     if x.mode == "fb_upgrade": return fb_upgrade()
@@ -209,6 +245,9 @@ def main():
         save_state(st); return print("TEST OK", res)
     if os.environ.get("PUBLISHING_ENABLED") != "true":
         return print("PUBLISHING_ENABLED is not 'true': regular posting is off (waits for الأثر launch + Mohamed).")
+    if x.mode in ("prepare", "slot"):
+        try: replace_scheduled()
+        except Exception: traceback.print_exc()
     sys.exit(1 if run(rows, x.mode) else 0)
 
 if __name__ == "__main__": main()

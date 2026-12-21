@@ -1,8 +1,26 @@
 {
- "date": "2026-12-16",
- "posts_last_24h": 8,
- "publish_failures_last_24h": 0,
- "failures": [],
+ "date": "2026-12-20",
+ "posts_last_24h": 5,
+ "publish_failures_last_24h": 3,
+ "failures": [
+  {
+   "at": "2026-12-20T15:15:41.529147+02:00",
+   "error": "QA BLOCK: no QA report for reels 303",
+   "key": "22|21:00|tiktok|303"
+  },
+  {
+   "at": "2026-12-20T15:15:41.529147+02:00",
+   "error": "QA BLOCK: no QA report for reels 303",
+   "key": "22|21:00|youtube|303"
+  },
+  {
+   "at": "2026-12-20T15:15:41.529147+02:00",
+   "error": "QA BLOCK: no QA report for reels 303",
+   "key": "22|21:00|facebook|303"
+  }
+ ],
  "missed": [],
- "upcoming_without_video": []
+ "upcoming_without_video": [
+  "reels 303 due 2026-12-21T21:00:00+02:00"
+ ]
 }
