@@ -1,0 +1,54 @@
+{
+ "script": "voice/scripts/daily_701_704.txt",
+ "voice": "Charon",
+ "time_utc": "2026-12-23 15:30",
+ "lines": [
+  {
+   "id": "701",
+   "script": "لَمّا رِيحِتْها تِنادي.",
+   "heard": "لما ريحتها تنادي",
+   "word_errors": [],
+   "ok": true,
+   "start": 0.0,
+   "end": 1.75,
+   "whisper": "لما رحيتها تنادي",
+   "whisper_pct": 91
+  },
+  {
+   "id": "702",
+   "script": "سَبَع حِلَل رُز ومَفيش لَحْمَة.",
+   "heard": "سبع حلل رز وما فيش لحمة",
+   "word_errors": [],
+   "ok": true,
+   "start": 1.75,
+   "end": 4.53,
+   "whisper": "السبع حلال رز وما فيش لحمه",
+   "whisper_pct": 97
+  },
+  {
+   "id": "703",
+   "script": "طِلِع هو القَديم.",
+   "heard": "طلع هو القديم",
+   "word_errors": [],
+   "ok": true,
+   "start": 4.53,
+   "end": 6.44,
+   "whisper": "طلع هو الأديم",
+   "whisper_pct": 95
+  },
+  {
+   "id": "704",
+   "script": "خِلْصان مِن إمْبارِح.",
+   "heard": "خلصان من امبارح",
+   "word_errors": [],
+   "ok": true,
+   "start": 6.44,
+   "end": 7.91,
+   "whisper": "خلصا من بيره",
+   "whisper_pct": 74
+  }
+ ],
+ "tts_model": "gemini-3.8-flash-tts",
+ "ear_model": "gemini-3.5-flash",
+ "pass": true
+}
