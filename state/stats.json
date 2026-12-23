@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T12:16:29.296270+02:00",
+ "at": "2026-12-23T19:51:53.296039+02:00",
  "posts": {
   "14|13:00|facebook|11": {
    "error": "Meta 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
@@ -8,7 +8,7 @@
    "id": "18150376507609318",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A8hMLSqxGnYc8SwLfS2BMbN\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AKnhHqhZm9icdjdMT9SJvgH\"}}"
   },
   "14|13:00|tiktok|11": {
    "status": "sent",
@@ -37,7 +37,7 @@
    "id": "18122458048972209",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ArXaKWcpWnLZFrqeR9lJd-u\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AMzL8A8lZrcOlkZHS9xXV2_\"}}"
   },
   "14|21:00|tiktok|13": {
    "status": "sent",
@@ -66,7 +66,7 @@
    "id": "17941841751418930",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A02jlJ3AzUF46z5IwIc-4UQ\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AyueV-INR5E1tGa8cpFsq_R\"}}"
   },
   "15|13:00|tiktok|18": {
    "status": "sent",
@@ -95,7 +95,7 @@
    "id": "18666483535045583",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Af9us2Y1J49aBhDEgF8ski_\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ARlqrVT7jAknnPrEs6dhWcl\"}}"
   },
   "15|21:00|tiktok|302": {
    "status": "sent",
@@ -124,7 +124,7 @@
    "id": "17878288440639527",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"APRHgem02AWpvaVflQdAYEH\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Ank74EN-DZg4QylLvBPLqpL\"}}"
   },
   "16|13:00|tiktok|15": {
    "status": "sent",
@@ -153,7 +153,7 @@
    "id": "18105013502410633",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AoHYavdRx7WHfTcDlbJXG-b\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AMSVos4YPlU406FZbQ5bdsf\"}}"
   },
   "16|21:00|tiktok|20": {
    "status": "sent",
@@ -182,7 +182,7 @@
    "id": "17933701287182893",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ARl1DcwogZtlx3hQjtXC7_q\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A5bIBU8OOOOjWrZC33GMTPv\"}}"
   },
   "17|13:00|tiktok|401": {
    "status": "sent",
@@ -211,7 +211,7 @@
    "id": "18076639502786513",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AMwciOdJWt7stJxuWvfahFA\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AV5VungazqST_afBLW8jhdW\"}}"
   },
   "17|21:00|tiktok|22": {
    "status": "sent",
@@ -240,7 +240,7 @@
    "id": "17885323110543300",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AGju9r5vVsNenHv_OnBVxh9\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Adz9BmOWct11kkVZSLQna_k\"}}"
   },
   "18|13:00|tiktok|19": {
    "status": "sent",
@@ -269,7 +269,7 @@
    "id": "18668792143012413",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AhNdjONXqtFKVC6_jCr-42y\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Ao6gUowdHn4AhoY4TW1ZLTn\"}}"
   },
   "18|21:00|tiktok|402": {
    "status": "sent",
@@ -298,7 +298,7 @@
    "id": "18478674562187051",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A9rFty4FPngM34mDmdEEbIa\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Actz_u4CDuHCbyc7l858dl8\"}}"
   },
   "19|13:00|tiktok|21": {
    "status": "sent",
@@ -327,7 +327,7 @@
    "id": "18137946691666678",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AEBDUhkT9Otc-flFiny3fwj\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A1ufhiG8qdBV0jFjqS1K5ft\"}}"
   },
   "19|21:00|tiktok|501": {
    "status": "sent",
@@ -350,13 +350,13 @@
    "commentCount": "0"
   },
   "1|13:00|facebook|1": {
-   "error": "Meta 400: {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (video_insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"ApcYWZdniLTle-WP-SM5DPY\"}}"
+   "error": "Meta 400: {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (video_insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AOQ8fffTzjepy8Wmbi0pVOS\"}}"
   },
   "1|13:00|instagram|1": {
    "id": "18014749770002301",
    "comments_count": 0,
    "like_count": 1,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AbrDZ2nAbpM4-P31bPncyaz\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A5ujwy5BIdFgwFZAbYp9aAJ\"}}"
   },
   "1|13:00|tiktok|1": {
    "status": "sent",
@@ -385,7 +385,7 @@
    "id": "18163576930503366",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Abvuvp-GpPPXQJp6l5_ppCN\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ANHOlepSdgBsaKfcTjuq0E4\"}}"
   },
   "1|21:00|tiktok|2": {
    "status": "sent",
@@ -414,7 +414,7 @@
    "id": "18008867976010282",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AmiGfrOvFhQv5w5DPJAR_cj\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AcYerY5y13RDJAc76S1W7Yy\"}}"
   },
   "20|13:00|tiktok|403": {
    "status": "sent",
@@ -443,7 +443,7 @@
    "id": "18046706444658492",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A5P657_U6JdivJc2u8ljS2E\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AD_2gaAFlwJbc2JKwu0UlYg\"}}"
   },
   "20|21:00|tiktok|28": {
    "status": "sent",
@@ -472,7 +472,7 @@
    "id": "18479778994142155",
    "comments_count": 0,
    "like_count": 1,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A7rkdqmxFyZcg9Fr575wlQk\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AsvU5zHYeifa7RS2Tr7eAbv\"}}"
   },
   "21|13:00|tiktok|25": {
    "status": "sent",
@@ -501,7 +501,7 @@
    "id": "17971089591251376",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AQUSr808lqiQEw9vql3jM_S\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Axtnos7TNzoACOA8IWOgDlV\"}}"
   },
   "21|21:00|tiktok|503": {
    "status": "sent",
@@ -530,7 +530,7 @@
    "id": "18132237592917213",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Ae2qC1g5zcUcwX-42jTJcpT\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AjQijN5_pZjkzLv38IK5ExJ\"}}"
   },
   "22|13:00|tiktok|29": {
    "status": "sent",
@@ -546,7 +546,7 @@
    "averageTimeWatched": 1.8
   },
   "22|13:00|youtube|29": {
-   "viewCount": "457",
+   "viewCount": "458",
    "likeCount": "2",
    "dislikeCount": "0",
    "favoriteCount": "0",
@@ -559,7 +559,7 @@
    "id": "18037463711878219",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AhtNj_tVE7QJTX66qzm4P7m\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AaFSJ78PTX_w_8jGo5kESa2\"}}"
   },
   "23|13:00|tiktok|601": {
    "status": "sent",
@@ -588,7 +588,7 @@
    "id": "18130915252889401",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Aa8_q_gvrNpq3SUUo3mxfu8\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A7ezBtM3oukHHNXNpqfUt2r\"}}"
   },
   "23|21:00|tiktok|602": {
    "status": "sent",
@@ -613,9 +613,15 @@
   "24|13:00|facebook|603": {
    "error": "Meta 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
   },
+  "24|13:00|instagram|603": {
+   "id": "18103279535661276",
+   "comments_count": 0,
+   "like_count": 0,
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AkL57IF8D7-_Rvwb5Uq-2Ll\"}}"
+  },
   "24|13:00|tiktok|603": {
-   "status": "scheduled",
-   "link": null,
+   "status": "sent",
+   "link": "https://tiktok.com/@sebhalyeg/video/7722453371394788660",
    "metricsUpdatedAt": "2026-12-22T07:30:15.280Z",
    "reactions": 0,
    "comments": 0,
@@ -627,7 +633,7 @@
    "averageTimeWatched": 0
   },
   "24|13:00|youtube|603": {
-   "viewCount": "0",
+   "viewCount": "163",
    "likeCount": "0",
    "dislikeCount": "0",
    "favoriteCount": "0",
@@ -650,6 +656,29 @@
    "averageTimeWatched": 0
   },
   "24|21:00|youtube|505": {
+   "viewCount": "0",
+   "likeCount": "0",
+   "dislikeCount": "0",
+   "favoriteCount": "0",
+   "commentCount": "0"
+  },
+  "25|13:00|facebook|404": {
+   "error": "Meta 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
+  },
+  "25|13:00|tiktok|404": {
+   "status": "scheduled",
+   "link": null,
+   "metricsUpdatedAt": "2026-12-23T14:51:35.604Z",
+   "reactions": 0,
+   "comments": 0,
+   "engagementRate": 0,
+   "views": 0,
+   "shares": 0,
+   "reach": 0,
+   "totalTimeWatched": 0,
+   "averageTimeWatched": 0
+  },
+  "25|13:00|youtube|404": {
    "viewCount": "0",
    "likeCount": "0",
    "dislikeCount": "0",
@@ -686,7 +715,7 @@
    "id": "18167197135539059",
    "comments_count": 0,
    "like_count": 1,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ARcMwgo8ph5Lde77lS80Ymh\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AhPq5yv8dKgEhKz-UeZtYTs\"}}"
   },
   "2|13:00|tiktok|3": {
    "status": "sent",
@@ -715,7 +744,7 @@
    "id": "18103101023663981",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AdjhFtmSzUYzsTNEbGttcdM\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AXOGkqU6FCzYIHH2qqozV08\"}}"
   },
   "2|21:00|tiktok|4": {
    "status": "sent",
@@ -744,7 +773,7 @@
    "id": "18391147903237428",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AHmMhNLNhmhFDiBhIGu3m1q\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AJc-Z6hta8n4nnbFl82EhZX\"}}"
   },
   "3|13:00|tiktok|5": {
    "status": "sent",
@@ -773,7 +802,7 @@
    "id": "18095086553699300",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AKPWk0hpAxpJUDTZ80lVajE\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AOaGrE6FfLbgkLA0uSaLBSR\"}}"
   },
   "3|21:00|tiktok|6": {
    "status": "sent",
@@ -802,7 +831,7 @@
    "id": "18113139967908665",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AbGQkrLdySfLOCqv1VKCzbc\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AgrrhxvResUgoaZWVl7-3g-\"}}"
   },
   "3|22:30|tiktok|201": {
    "status": "sent",
@@ -831,7 +860,7 @@
    "id": "18102916406545117",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AfKTmf0SC76bJ4mheht2kic\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AI0MdJD19GSyozUbU5b8GJl\"}}"
   },
   "4|13:00|tiktok|102": {
    "status": "sent",
@@ -857,13 +886,13 @@
    "error": "Meta 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
   },
   "4|21:00|facebook|8": {
-   "error": "Meta 400: {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (video_insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AiSfeM-VzUA_mVbfl5GjyOn\"}}"
+   "error": "Meta 400: {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (video_insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A6YITje5QQ_FDcbuRr51VCY\"}}"
   },
   "4|21:00|instagram|1": {
    "id": "18122098763601873",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A3ToEIKr6Tvecko-5xdxf-h\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A2cnd6VhM4VvjgoBgnOe91S\"}}"
   },
   "4|21:00|tiktok|1": {
    "status": "sent",
@@ -902,7 +931,7 @@
    "id": "18120570062613719",
    "comments_count": 0,
    "like_count": 3,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Asi4g0Hvokq5cTN_4uPNOGa\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AJaWDsSBBk-jo5FqOjwM_dr\"}}"
   },
   "5|13:00|tiktok|104": {
    "status": "sent",
@@ -931,7 +960,7 @@
    "id": "18361974487270959",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AA1WL7m8jHH2_1eYa2ROOjl\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AB3C9OfRZa9eqhSn6dPynvh\"}}"
   },
   "5|21:00|tiktok|8": {
    "status": "sent",
@@ -983,7 +1012,7 @@
    "id": "18023609888738756",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AMUQphkfbv8SR_rzJkl7KbS\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AOmW0YVq1BdK-o0b3w4CG_L\"}}"
   },
   "6|21:00|tiktok|12": {
    "status": "sent",
@@ -1012,7 +1041,7 @@
    "id": "18007091270808079",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ApQmZrjfmulJCsRwdEgQDVT\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AsU4JhVPh2lstIfiFdFTSZX\"}}"
   },
   "7|13:00|tiktok|9": {
    "status": "sent",
@@ -1041,7 +1070,7 @@
    "id": "18121991878797410",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A3SU2aVDP48OMA9qKQ9qOIS\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AkVg3KrHm8wKVWRfO88njEf\"}}"
   },
   "7|21:00|tiktok|14": {
    "status": "sent",
@@ -1070,7 +1099,7 @@
    "id": "18130656691926369",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A_cKOfoQGPypTkWyvlp4lr9\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ApAkpy5l8aUa_NtyLxD_lP6\"}}"
   },
   "8|21:00|tiktok|301": {
    "status": "sent",
