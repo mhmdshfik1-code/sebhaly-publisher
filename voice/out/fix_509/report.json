@@ -1,21 +1,26 @@
 {
  "script": "voice/scripts/fix_509.txt",
  "voice": "Charon",
- "time_utc": "2026-12-18 03:28",
+ "time_utc": "2026-12-24 22:48",
  "lines": [
   {
    "id": "509",
    "script": "والإجازَة خِلْصِت خَلاص.",
-   "heard": "والإجازة خلصت خلاص؟",
-   "word_errors": [],
-   "ok": true,
+   "heard": "",
+   "word_errors": [
+    {
+     "script": "والإجازَة خِلْصِت خَلاص.",
+     "heard": "عدد السطور المسموعة مختلف: "
+    }
+   ],
+   "ok": false,
    "start": 0.0,
-   "end": 2.13,
-   "whisper": "والإجازة خلصت خلاص",
+   "end": 1.88,
+   "whisper": "والأجازة خلصت خلاص",
    "whisper_pct": 100
   }
  ],
  "tts_model": "gemini-3.8-flash-tts",
- "ear_model": "gemini-3.5-flash",
- "pass": true
+ "ear_model": null,
+ "pass": false
 }
