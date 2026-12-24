@@ -5,7 +5,15 @@
 spec: {"reel","hook","narrator","narrator_at","narrator_end","duration","template","title","cover","ask","captions":{"facebook":..,"instagram":..,"tiktok":..,"youtube":..},"previous_templates":[آخر 4]}"""
 import csv, json, os, re, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); MIN = 8.5
-YOU = re.compile(r"(?<!\w)و?(انت|إنت|انتي|إنتي|بتاعك|عندك|معاك|ليك|عليك)(?!\w)|(?<!\w)(كتبت|جهّزت|صوّرت|رتّبت|بعت|ذاكرت|فتحت|نسيت|سهرت)(ي)?(?!\w)|ت?ك(?=[؟?])")
+YOU = re.compile(r"(?<!\w)و?(انت|إنت|انتي|إنتي|بتاعك|عندك|معاك|ليك|عليك)(?!\w)|(?<!\w)(كتبت|جهّزت|جهزت|صوّرت|صورت|رتّبت|رتبت|بعت|ذاكرت|فتحت|نسيت|سهرت)(ي)?(?!\w)|ت?ك(?=[؟?])")
+# مخاطبة من غير «انت»: كاف الملكية («أهدافك»، «زبونك») أو أول كلمة في الهوك فعل للمخاطب («بتصحى»). بتمسك المخاطبة بس؛ «الوجع» بيتقرا بالعين.
+KAF = re.compile(r"(?<!\w)\w{2,}ك(?!\w)")
+NOT_KAF = {w + k for k in ("بنك", "شيك", "سمك", "ملك", "شباك", "شبّاك", "فيسبوك", "توك", "تيك", "كيك", "ضحك", "شك", "ذلك", "هناك", "كذلك", "مشترك", "ديك", "شوك", "ترافيك", "بلوك", "ترك", "مسك", "اشترك") for w in ("", "ال", "و", "وال", "بال", "لل", "ب", "ف")}
+VERB = re.compile(r"^\W*(?:لسه\s+)?(?:ما)?بت\w{2,}")
+bare = lambda s: re.sub(r"[\u064b-\u0652]", "", s or "")
+def speaks_to_viewer(s):
+    s = bare(s)
+    return bool(YOU.search(s) or VERB.search(s) or any(w not in NOT_KAF for w in KAF.findall(s)))
 WORD = re.compile(r"اكتب(?:ي)?\s*(?:كلمة\s*)?«[^»]+»|comment\s+[\"“]", re.I)
 TAG, PROMISE = re.compile(r"منشن|شير الفيديو|اعمل لايك"), re.compile(r"ونقولك|وهبعتلك|وهنبعتلك|ونبعتلك|هنرد عليك")
 EXPERT = re.compile(r"أنا\s+(?:خبير|محامي|دكتور|مستشار)\s*(?:مالي|قانوني|ضرايب)?")
@@ -20,7 +28,7 @@ def review(x):
       "5 ريلز ورا بعض بنفس القالب": x.get("template") not in (None, "قديم") and len(prev) >= 4 and len(set(prev[-4:] + [x.get("template")])) == 1,
       "شخصية AI بتقول إنها خبير": bool(EXPERT.search(allc + hook + (x.get("narrator") or "")))}
     items = [("أول كلمة منطوقة قبل الثانية 1", 3.0, at is not None and at < 1.0, at),
-      ("الهوك بيكلّم المشاهد في وجعه", 2.0, bool(YOU.search(hook) or YOU.search(x.get("narrator") or "")), hook),
+      ("الهوك بيكلّم المشاهد في وجعه", 2.0, speaks_to_viewer(hook) or speaks_to_viewer(x.get("narrator")), hook),
       ("الهوك ≤ 9 كلمات", 1.0, 0 < len(hook.replace("…", " ").split()) <= 9, len(hook.split())),
       ("طلب واحد بس", 1.5, asks <= 1, asks),
       ("المدة 9–15 ث", 1.0, 9 <= (x.get("duration") or 0) <= 15, x.get("duration")),

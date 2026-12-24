@@ -17,4 +17,7 @@ assert len(top([dict(title="c", median=m, videos=v)])[0]) == 1
 _, new = multiples(mk(8, "2026-12-24"), now); assert top([dict(title="c", median=100, videos=new)])[0] == []   # أقل من 72 ساعة
 assert secs("PT1M5S") == 65 and secs("PT58S") == 58
 assert "أكل مصري" in tags("x #سيبهالي #أكل_مصري") and "CV" not in tags("#ماما")
+from v3.reviewer.score_v3 import speaks_to_viewer as sv
+for h in ("أهدافك هي هي كل سنة", "بتصحى بعد كام منبّه؟", "زبونك بيسأل بكام وبيمشي؟", "درجات فصلك في ورقة واحدة", "ضيّعوا يومك في اجتماع؟", "صوّرت المنتج 90 صورة؟"): assert sv(h), h
+for h in ("عُمَر فتح البنك الصبح", "المدير طلب اجتماع", "ماما بتسأل على الأكل", "كريم نزّل الصورة على الفيسبوك", "الشيك ضاع", "زياد ضحك", "", None): assert not sv(h), h
 print("OK")
