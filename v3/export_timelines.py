@@ -11,7 +11,8 @@ for mod in ("make_daily_reels", "make_6xx"):
     except Exception as e: print("تخطّي", mod, type(e).__name__, e)
 specs = dict(U.R)
 for m in list(sys.modules.values()):
-    r = getattr(m, "R", None)
+  for name in ("R", "W6"):
+    r = getattr(m, name, None)
     if isinstance(r, dict): specs.update({k: v for k, v in r.items() if isinstance(v, dict) and "hook" in v and "c1" in v})
 st = [sum(U.D[:i]) for i in range(len(U.D))]
 for n, s in specs.items():
