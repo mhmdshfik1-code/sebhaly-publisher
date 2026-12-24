@@ -1,12 +1,84 @@
-{"channels": [],
+{
+ "channels": [
+  {
+   "ref": "@ramyverse-e2i",
+   "lang": "ar"
+  },
+  {
+   "ref": "@toeencartoon",
+   "lang": "ar"
+  },
+  {
+   "ref": "@-esmailmostafa9453",
+   "lang": "ar"
+  },
+  {
+   "ref": "@arabi_ain",
+   "lang": "ar"
+  },
+  {
+   "ref": "@versojobs",
+   "lang": "en"
+  },
+  {
+   "ref": "@thejamiebrindle",
+   "lang": "en"
+  },
+  {
+   "ref": "@porteranimation",
+   "lang": "en"
+  },
+  {
+   "ref": "@boogytoons",
+   "lang": "en"
+  }
+ ],
  "queries": [
-  {"q": "اسكتش كوميدي مصري مواقف يومية", "lang": "ar", "region": "EG"},
-  {"q": "كرتون مصري كوميدي مواقف العيلة", "lang": "ar", "region": "EG"},
-  {"q": "لما المدير يقولك كوميدي مصري", "lang": "ar", "region": "EG"},
-  {"q": "طلبة الجامعة قبل الامتحان كوميدي", "lang": "ar", "region": "EG"},
-  {"q": "انيميشن مصري كوميدي", "lang": "ar", "region": "EG"},
-  {"q": "relatable animation skit work boss", "lang": "en", "region": "US"},
-  {"q": "animated short relatable family funny", "lang": "en", "region": "US"},
-  {"q": "freelancer client skit funny", "lang": "en", "region": "US"},
-  {"q": "corporate humor skit meeting", "lang": "en", "region": "US"}],
- "handles_to_check": []}
+  {
+   "q": "اسكتش كوميدي مصري مواقف يومية",
+   "lang": "ar",
+   "region": "EG"
+  },
+  {
+   "q": "كرتون مصري كوميدي مواقف العيلة",
+   "lang": "ar",
+   "region": "EG"
+  },
+  {
+   "q": "لما المدير يقولك كوميدي مصري",
+   "lang": "ar",
+   "region": "EG"
+  },
+  {
+   "q": "طلبة الجامعة قبل الامتحان كوميدي",
+   "lang": "ar",
+   "region": "EG"
+  },
+  {
+   "q": "انيميشن مصري كوميدي",
+   "lang": "ar",
+   "region": "EG"
+  },
+  {
+   "q": "relatable animation skit work boss",
+   "lang": "en",
+   "region": "US"
+  },
+  {
+   "q": "animated short relatable family funny",
+   "lang": "en",
+   "region": "US"
+  },
+  {
+   "q": "freelancer client skit funny",
+   "lang": "en",
+   "region": "US"
+  },
+  {
+   "q": "corporate humor skit meeting",
+   "lang": "en",
+   "region": "US"
+  }
+ ],
+ "handles_to_check": []
+}
