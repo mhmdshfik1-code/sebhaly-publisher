@@ -189,6 +189,9 @@ def make_v3(n, OUT, voice_dir, line):
     def render(OUT_, SC, SFX, heroes, script, disc=None, extra=None):
         def SFX2(st):
             base = SFX(st) if callable(SFX) else SFX; out = [(nm, t, min(db, -20) if t < VS + vd and db <= -7 else db) for nm, t, db in base]
+            ts = sorted({0, VS + vd, 10.9} | {x[1] for x in out if x[1] >= VS + vd and x[2] >= -15})      # مافيش سكوت أطول من 1.5 ث: كليك خفيف في نص أي فجوة
+            gaps = [(p, q) for p, q in zip(ts, ts[1:]) if q - p > .9 and p >= VS + vd]
+            out += [("../ميمز/بلوب" if i % 2 else "كليك", p + (q - p) * k / (int((q - p) / .9) + 1), -12) for i, (p, q) in enumerate(gaps) for k in range(1, int((q - p) / .9) + 1)]
             return out + [(f"../راوي/{n}", VS, 0)]
         ex = dict(extra or {}); ex["narrator"] = {"voice": "Gemini Charon", "line": line, "file": f"{n}.mp3", "start": VS, "end": round(VS + vd, 2)}
         return W._render(OUT_, SC, SFX2, heroes, os.path.abspath(__file__), disc, ex)
