@@ -15,11 +15,16 @@ for m in list(sys.modules.values()):
     r = getattr(m, name, None)
     if isinstance(r, dict): specs.update({k: v for k, v in r.items() if isinstance(v, dict) and "hook" in v and "c1" in v})
 st = [sum(U.D[:i]) for i in range(len(U.D))]
+DR = sys.modules.get("make_daily_reels"); V3, CHATS = getattr(DR, "V3", set()), getattr(DR, "CHATS", {})
 for n, s in specs.items():
+    D = [3.0, 2.9, 2.9, 2.2] if n in V3 else U.D; st = [sum(D[:i]) for i in range(len(D))]      # ريلز v3 مشاهدها أطول (الراوي في الأول)
     cues = [[0.0, " ".join(s["hook"])]]
     for i, k in ((1, "c1"), (2, "c2")): cues += [[round(st[i] + c[0], 2), " ".join(c[1])] for c in s[k]]
     cues.append([round(st[3], 2), s["end"][-1][2]])
-    T[str(n)] = {**T.get(str(n), {}), "cues": cues, "duration": round(sum(U.D), 2), "template": "مظلة", "exact": True}
+    T[str(n)] = {**T.get(str(n), {}), "cues": cues, "duration": round(sum(D), 2), "template": "مظلة", "exact": True}
+for n, s in CHATS.items():
+    cues = [[0.0, " ".join(s["hook"])]] + [[m[0], m[1]] for m in s["msgs"][1:]] + [[s["punch"][0], s["punch"][1]], [8.8, s["end"][-1][2]]]
+    T[str(n)] = {**T.get(str(n), {}), "cues": cues, "duration": 11.0, "template": "شات", "exact": True}
 for g in sys.argv[1:] or glob.glob(PF + "مظلة/ريلز/فيديوهات_بصوت_الراوي/*.gen.json") + glob.glob(PF + "فيديوهات/ريل_*/*.gen.json"):
     j = json.load(open(g, encoding="utf-8")); m = re.search(r"ريل_(\d+)", os.path.basename(g)) or re.match(r"(\d+)", os.path.basename(g))
     n = str(j.get("reel") or m.group(1)); e = T.setdefault(n, {"template": "قديم"})

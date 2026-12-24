@@ -82,7 +82,137 @@ R[704] = dict(n=704, cat="يوميات", tag="عُمَر والغسالة", bg=(
   sfx=[("م:تكسير_إزاز", (0, 0.0), -6, "حاجة اتكسرت"), ("تقليب_ورق", (1, .2), -11, "تقليب ورق"), ("لمعة", (2, .1), -12, "لمعة"), ("ختم", (2, .75), -6, "ختم")],
   why=[("وقفت", "العطل"), ("الورق", "بيدوّر"), ("لقاه", "فرحة ثانية"), ("خلصان", "الختم نزل")])
 
+# ---------- أسبوع 30/12/2026: يوميات 705–707 + الفئات 511–515، بقواعد «الفريق v3»: الراوي في أول ثانيتين، وطلب واحد (سؤال مفتوح أو هدية في الكابشن) ----------
+GIFT = lambda what: [(.15, "pill_w", what), (.4, "text", "الهدية في الكابشن"), (.7, "pill_ink", "احفظها")]   # الهدية نصها كامل في الكابشن (schedule_week1.py)
+R[706] = dict(n=706, cat="يوميات", tag="عُمَر وأهداف السنة", bg=(PURP, NAVY, TEAL),
+  hook=("أهدافك هي هي", "كل سنة"),
+  v0=lambda im, d, t: (paper(d, CX - 160, 900, 280, 300, "2026", ["أصحى بدري", "أقرا كتاب"]), paper(d, CX + 160, 900, 280, 300, "2027", ["أصحى بدري", "أقرا كتاب"])),
+  v1=lambda im, d, t: (paper(d, CX, 680, 440, 420, "أهداف السنة", ["أصحى بدري", "أتعلم سباحة", "أقرا كتاب"][: 1 + min(2, int(t / .5))]), person(d, CX, 1040, .36, "عُمَر", t)),
+  c1=[(0, ["عُمَر", "فتح", "قايمة", "2026"], ()), (1.4, ["ولا", "واحدة", "عليها", "صح"], ("ولا",))],
+  v2=lambda im, d, t: (paper(d, CX, 680, 440, 420, "أهداف 2026" if t < .7 else "أهداف 2027", ["أصحى بدري", "أتعلم سباحة", "أقرا كتاب"]), person(d, CX, 1040, .36, "عُمَر", t, mood="calm" if t > .7 else "tired")),
+  c2=[(0, ["الحل؟"], ()), (1.2, ["غيّر", "الرقم", "وبس"], ("وبس",))],
+  end=END("إيه الهدف اللي بيتنقل معاك؟"),
+  sfx=[("م:خربشة_أسطوانة", (0, 0.0), -6, "خربشة أسطوانة"), ("تقليب_ورق", (1, .2), -11, "تقليب ورق"), ("ختم", (2, .6), -6, "ختم")],
+  why=[("2026", "نفس القايمة"), ("فتح", "الورقة القديمة"), ("الحل", "السنة اتغيرت")])
+R[707] = dict(n=707, cat="يوميات", tag="عُمَر والمنبّه", bg=(NAVY, REDB, PURP),
+  hook=("بتصحى بعد", "كام منبّه؟"),
+  v0=lambda im, d, t: (clock(d, CX + (8 * math.sin(t * 70)), 890, 150, 7, 0), person(d, CX + 250, 1060, .3, "عُمَر", t, mood="tired")),
+  v1=lambda im, d, t: ([pill(d, CX + (i % 2 - .5) * 300, 540 + (i // 2) * 110, ("7:00", "7:01", "7:02", "7:03", "7:04", "7:05")[i], 52, INK, WHITE, k=pop(t, i * .22), rtl=False) for i in range(6)], person(d, CX, 1010, .42, "عُمَر", t, mood="tired")),
+  c1=[(0, ["منبّه", "كل", "دقيقة"], ()), (1.4, ["وكله", "على", "الغفوة"], ("الغفوة",))],
+  v2=lambda im, d, t: (person(d, CX - 230, 660, .34, "كريم", t, mood="shock"), person(d, CX, 660, .34, "ماما", t, mood="shock"), person(d, CX + 230, 660, .34, "زياد", t, mood="shock"), person(d, CX, 1010, .42, "عُمَر", 0.0, mood="tired")),
+  c2=[(0, ["النتيجة:"], ()), (1.2, ["صحّى", "الجيران", "وهو", "نايم"], ("نايم",))],
+  end=END("عندك كام منبّه؟"),
+  sfx=[("هزة_موبايل", (0, 0.0), -6, "هزة موبايل"), ("كليك", (1, 1.4), -12, "كليك"), ("م:بوينج", (2, .1), -6, "بوينج")],
+  why=[("منبّه", "الموبايل بيرن"), ("الغفوة", "داس غفوة"), ("النتيجة", "الجيران صحيوا")])
+R[511] = dict(n=511, cat="طلبة", tag="نور أخت عُمَر · جروب الدفعة", bg=(REDB, NAVY, PURP),
+  hook=("الامتحان بكره", "وانت تايه؟"),
+  v0=lambda im, d, t: (person(d, CX, 940, .58, "نور", t, mood="shock"), pill(d, CX + 220, 790, "99", 60, WHITE, RED, rtl=False)),
+  v1=lambda im, d, t: (bubble(d, CX - 40, 550, "من الفصل الأول", k=pop(t, 0)), bubble(d, CX + 40, 670, "لأ من التالت", k=pop(t, .7)), bubble(d, CX - 40, 790, "هو فيه امتحان؟", k=pop(t, 1.4)), person(d, CX, 1030, .36, "نور", t, mood="tired")),
+  c1=[(0, ["كل", "واحد", "بيقول", "حاجة"], ()), (1.4, ["«هو", "فيه", "امتحان؟»"], ("امتحان؟»",))],
+  v2=lambda im, d, t: (paper(d, CX, 680, 460, 380, "ورقة الامتحان", ["الجزء الملغي"]), person(d, CX, 1020, .38, "نور", t, mood="shock")),
+  c2=[(0, ["وطلع", "الامتحان"], ()), (1.2, ["في", "الجزء", "اللي", "اتلغى"], ("اتلغى",))],
+  end=GIFT("خطة ليلة الامتحان في 3 ساعات"),
+  sfx=[("هزة_موبايل", (0, 0.0), -6, "هزة موبايل"), ("بوب", (1, .7), -12, "بوب"), ("بوب", (1, 1.4), -13, None), ("م:صدمة", (2, .1), -6, "صدمة")],
+  why=[("الدفعة", "الجروب ولّع"), ("حاجة", "رسالة"), ("امتحان", "رسالة تانية"), ("وطلع", "الورقة اتفتحت")])
+R[512] = dict(n=512, cat="أصحاب مشاريع", tag="كريم صاحب عُمَر · الأسعار", bg=(TEAL, PURP, REDB),
+  hook=("زبونك بيسأل بكام", "وبيمشي؟"),
+  v0=lambda im, d, t: (bubble(d, CX, 820, "بكام؟"), person(d, CX, 1040, .38, "كريم", t, talking=True)),
+  v1=lambda im, d, t: ([bubble(d, CX + (-90, 90, -90)[i], 560 + i * 110, "بكام؟", k=pop(t, i * .4)) for i in range(3)], person(d, CX, 1000, .42, "كريم", t, talking=t > 1.4)),
+  c1=[(0, ["30", "واحد", "سأل"], ("30",)), (1.4, ["كلهم:", "تعالى", "خاص"], ("خاص",))],
+  v2=lambda im, d, t: (lock(d, CX, 640, "الرسايل مقفولة", bad=True), person(d, CX, 960, .48, "كريم", t, mood="shock")),
+  c2=[(0, ["راحوا", "الخاص"], ()), (1.2, ["والخاص", "مقفول"], ("مقفول",))],
+  end=GIFT("3 ردود جاهزة على «بكام؟»"),
+  sfx=[("م:بوينج", (0, 0.0), -6, "بوينج"), ("بوب", (1, .4), -12, "بوب"), ("باب", (2, .1), -6, "باب اتقفل")],
+  why=[("خاص", "الرد المعتاد"), ("سأل", "رسالة ورا رسالة"), ("الخاص", "الباب مقفول")])
+R[513] = dict(n=513, cat="مدرسين", tag="الأستاذ سيد خال عُمَر · الدرجات", bg=(NAVY, TEAL, REDB),
+  hook=("درجات فصلك", "ضاعت؟"),
+  v0=lambda im, d, t: (paper(d, CX - 120, 900, 320, 360, "الدرجات", ["نسخة واحدة"]), person(d, CX + 210, 980, .42, "الأستاذ سيد", t)),
+  v1=lambda im, d, t: (paper(d, CX, 680, 440, 400, "الدرجات", ["أحمد 18", "منى 20", "علي 17"][: 1 + min(2, int(t / .45))]), person(d, CX, 1030, .36, "الأستاذ سيد", t)),
+  c1=[(0, ["كتبها", "في", "3", "ساعات"], ("3",)), (1.4, ["ومفيش", "منها", "صورة"], ("صورة",))],
+  v2=lambda im, d, t: (paper(d, CX, 680, 440, 400, "الدرجات", []), d.ellipse((CX - 60 - 150 * min(1, t / .4), 700 - 110 * min(1, t / .4), CX + 60 + 130 * min(1, t / .4), 740 + 100 * min(1, t / .4)), fill=(150, 90, 40)), person(d, CX, 1030, .36, "الأستاذ سيد", t, mood="shock")),
+  c2=[(0, ["ثانية", "واحدة…"], ()), (1.2, ["والشاي", "وقع", "عليها"], ("والشاي",))],
+  end=GIFT("3 خطوات تحمي درجات فصلك"),
+  sfx=[("م:بووم", (0, 0.0), -6, "بووم"), ("قلم", (1, .2), -11, "قلم"), ("م:سبلات", (2, .05), -6, "سبلات")],
+  why=[("واحدة", "الخطر باين"), ("كتبها", "القلم شغال"), ("ثانية", "الشاي وقع")])
+R[515] = dict(n=515, cat="مديرين", tag="عُمَر ومديره · الاجتماع", bg=(TEAL, NAVY, PURP),
+  hook=("ضيّعوا يومك", "في اجتماع؟"),
+  v0=lambda im, d, t: (clock(d, CX - 190, 900, 130, 11, 0), person(d, CX + 170, 940, .48, "المدير", t, talking=True)),
+  v1=lambda im, d, t: (clock(d, CX, 640, 140, 11, t * 22), person(d, CX - 210, 980, .4, "عُمَر", t, mood="tired"), person(d, CX, 980, .4, "المدير", t, talking=True), person(d, CX + 210, 980, .4, "الأستاذ سيد", t, mood="tired")),
+  c1=[(0, ["ساعة", "كاملة", "كلام"], ()), (1.4, ["والموضوع", "سطرين"], ("سطرين",))],
+  v2=lambda im, d, t: (paper(d, CX, 660, 460, 340, "محضر الاجتماع", ["1: نتقابل تاني"]), person(d, CX - 180, 1010, .38, "عُمَر", t, mood="shock"), person(d, CX + 180, 1010, .38, "المدير", t)),
+  c2=[(0, ["وطلعنا", "بقرار"], ()), (1.2, ["واتفقنا", "على", "اجتماع", "تاني"], ("تاني",))],
+  end=END("أطول اجتماع حضرته كان كام ساعة؟"),
+  sfx=[("م:بووم", (0, 0.0), -6, "بووم"), ("شفطة_شاي", (1, .3), -11, "شفطة شاي"), ("ختم", (2, .1), -6, "ختم")],
+  why=[("ساعة", "حجم الكارثة"), ("كلام", "الشاي شغال"), ("بقرار", "القرار اتختم")])
+
+# ---------- شكل تاني (ريل من كل 4 على الأقل، سياسة يوتيوب عن القالب المتكرر): شات واحد متواصل من غير قطع ----------
+CHATS = {}
+CHATS[705] = dict(n=705, cat="يوميات", who="البيت", bg=NAVY, hook=("بتخاف من", "الرد القصير؟"),
+  msgs=[(0, "هتأخر نص ساعة", True), (2.6, "تمام.", False), (4.0, "انتي زعلانة؟", True), (5.4, "لا.", False)], punch=(6.9, "نقطتين يا عُمَر"),
+  end=END("إيه أكتر رد بيخوّفك؟"),
+  sfx=[("م:بووم", 2.6, -6, "بووم"), ("شهقة", 4.0, -12, "شهقة"), ("ختم", 6.9, -6, "ختم")], why=[("تمام.", "الرعب"), ("زعلانة", "عُمَر اتخض"), ("نقطتين", "الضربة")])
+CHATS[514] = dict(n=514, cat="فريلانسرز", who="العميل", bg=TEAL, hook=("عميلك عايز", "تعديل بسيط؟"),
+  msgs=[(0, "تعديل بسيط بس", False), (2.6, "كبّر اللوجو", False), (3.8, "لأ صغّره", False), (5.2, "رجّعه زي الأول", False)], punch=(6.9, "النسخة رقم 20"),
+  end=GIFT("رد جاهز على «تعديل بسيط»"),
+  sfx=[("م:بونك", 2.6, -6, "بونك"), ("بوب", 3.8, -12, "بوب"), ("م:صفعة", 6.9, -6, "صفعة")], why=[("كبّر", "أول تعديل"), ("صغّره", "رسالة"), ("النسخة", "الضربة")])
+def chat_frame(S, im, d, t):
+    bg(im, S["bg"]); progress(d, t / 11.0)
+    for i, l in enumerate(S["hook"]): txt(d, (CX, 395 + i * 105), l, min(84, 84 * 640 / max(1, d.textlength(l, font=F(84), direction="rtl", language="ar"))), YEL if i else WHITE, INK, sw=10)
+    card(d, (150, 590, 840, 1250), fill=(28, 34, 52), r=44); d.rounded_rectangle((150, 590, 840, 680), 44, fill=(44, 52, 78)); txt(d, (CX, 635), S["who"], 40, WHITE, INK, sw=0)
+    for i, (t0, m, me) in enumerate(S["msgs"]):
+        nxt = t0 - .8 <= t < t0 and i and not me
+        if nxt: pill(d, 225, 760 + i * 125, "." * (1 + int(t * 5) % 3), 44, INK, CHAT, rtl=False)
+        k = 1.0 if t0 == 0 else pop(t, t0)
+        hw = d.textlength(m, font=F(46), direction="rtl", language="ar") / 2 + 24      # الفقاعة لازقة في ناحيتها جوه الشات
+        if k > .02: pill(d, 812 - hw if me else 178 + hw, 760 + i * 125, m, 46, INK, ME if me else CHAT, k=k, pad=24)
+    t0, p = S["punch"]
+    if t >= t0: pill(d, CX, 1318, p, 62, INK, YEL, k=pop(t, t0))
+    for nm, at, db, c in S["sfx"]:
+        if at - .02 <= t <= at + .8 and at < t0: pill(d, CX, 1318, f"صوت: {c}", 30, INK, YEL, k=pop(t, at, .15), pad=16)
+def make_chat(S, OUT, render):
+    M = "../ميمز/"; path = lambda n: M + n[2:] if n.startswith("م:") else n
+    SC = [(lambda im, d, t: chat_frame(S, im, d, t), 8.8, [m[0] for m in S["msgs"][1:]] + [S["punch"][0]]), (lambda im, d, t: (bg(im, ORGB), end_card(d, t, S["end"])), 2.2, [0])]
+    sfx = [(path(n), at, db) for n, at, db, _ in S["sfx"]]
+    sfx += [(M + "بلوب", m[0], -13) for m in S["msgs"][1:] if not any(abs(m[0] - x[1]) < .2 for x in sfx)] + [(M + "ووش_سريع", 0.0, -20), ("كليك", 8.2, -16), (M + "بلوب", 8.95, -14), ("كليك", 10.0, -14)]
+    return render(OUT, SC, sfx, [at for _, at, db, _ in S["sfx"] if db >= -7], os.path.abspath(__file__),
+                  extra={"v2": True, "umbrella": S["cat"], "reel": S["n"], "form": "chat", "hook": " ".join(S["hook"]), "cta": S["end"][-1][2],
+                         "sfx_table": [{"الكلمة": w, "المؤثر": n.replace("م:", ""), "ليه": y} for (n, _, _, _), (w, y) in zip(S["sfx"], S["why"])]})
+
+# ---------- الراوي في الأول (v3): يبدأ 0.12 ث ويخلص قبل 2.5 ث ----------
+V3 = {706, 707, 511, 512, 513, 515} | set(CHATS); VS = .12
+def make_v3(n, OUT, voice_dir, line):
+    import subprocess, make_umbrella_reels_voice as W
+    K = U.K; mp3 = os.path.join(K.rk.LIB, "راوي", f"{n}.mp3")
+    trim = "silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse"
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", os.path.join(voice_dir, f"{n}.wav"), "-af", trim + ",loudnorm=I=-15:TP=-2:LRA=7,aresample=44100", "-ac", "2", "-b:a", "192k", mp3], check=True)
+    vd = W.dur(mp3); assert VS + vd <= 2.5, f"{n}: الراوي بيخلص عند {VS + vd:.2f} ث"
+    def render(OUT_, SC, SFX, heroes, script, disc=None, extra=None):
+        def SFX2(st):
+            base = SFX(st) if callable(SFX) else SFX; out = [(nm, t, min(db, -20) if t < VS + vd and db <= -7 else db) for nm, t, db in base]
+            ts = sorted({0, VS + vd, 10.9} | {x[1] for x in out if x[1] >= VS + vd and x[2] >= -15})      # مافيش سكوت أطول من 1.5 ث: كليك خفيف في نص أي فجوة
+            gaps = [(p, q) for p, q in zip(ts, ts[1:]) if q - p > .9 and p >= VS + vd]
+            out += [("../ميمز/بلوب" if i % 2 else "كليك", p + (q - p) * k / (int((q - p) / .9) + 1), -12) for i, (p, q) in enumerate(gaps) for k in range(1, int((q - p) / .9) + 1)]
+            return out + [(f"../راوي/{n}", VS, 0)]
+        ex = dict(extra or {}); ex["narrator"] = {"voice": "Gemini Charon", "line": line, "file": f"{n}.mp3", "start": VS, "end": round(VS + vd, 2)}
+        return W._render(OUT_, SC, SFX2, heroes, os.path.abspath(__file__), disc, ex)
+    K.VIOL.clear(); K.TEXTS.clear(); K.CUES.clear(); print(n, "الراوي", VS, "←", round(VS + vd, 2))
+    if n in CHATS: return make_chat(CHATS[n], OUT, render)
+    S = R[n]; U.D[:] = [3.0, 2.9, 2.9, 2.2]; U.T0[:] = [sum(U.D[:i]) for i in range(4)]
+    S["sfx"] = [(nm, (0, round(VS + vd + .08, 2)) if at[0] == 0 else at, db, c) for nm, at, db, c in S["sfx"]]   # مؤثر الهوك بعد الراوي مش فوقه
+    old = U.render; U.render = render
+    try: return U.make(S, OUT)
+    finally: U.render = old
+
 if __name__ == "__main__":
-    os.environ.setdefault("VOICE_SCRIPT", os.path.join(HERE, "..", "voice", "scripts", "daily_701_704.txt"))
-    if len(sys.argv) < 4: sys.argv += ["701", "702", "703", "704"]
-    runpy.run_path(os.path.join(LIB, "make_umbrella_reels_voice.py"), run_name="__main__")
+    import glob      # python3 make_daily_reels.py <out_dir> <voice_lines_dir> <أرقام>
+    if len(sys.argv) < 4: raise SystemExit("اكتب أرقام الريلز")
+    out, vdir, ids = sys.argv[1], sys.argv[2], [int(x) for x in sys.argv[3:]]; os.makedirs(out, exist_ok=True)
+    SCR = os.path.join(HERE, "..", "voice", "scripts"); lines = {}
+    for f in sorted(glob.glob(os.path.join(SCR, "daily_*.txt")) + glob.glob(os.path.join(SCR, "v3_*.txt"))):      # v3_fix قبل v3_week: أول سطر بيكسب
+        for l in open(f, encoding="utf-8"):
+            if "|" in l and not l.startswith("#"): i, x = l.strip().split("|", 1); lines.setdefault(int(i), x)
+    for n in [x for x in ids if x in V3]: make_v3(n, os.path.join(out, f"{n}.mp4"), vdir, lines[n])
+    if [x for x in ids if x not in V3]:
+        os.environ["VOICE_SCRIPT"] = os.path.join(SCR, "daily_701_704.txt")
+        sys.argv = ["", out, vdir] + [str(x) for x in ids if x not in V3]
+        runpy.run_path(os.path.join(LIB, "make_umbrella_reels_voice.py"), run_name="__main__")
