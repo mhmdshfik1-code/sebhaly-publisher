@@ -1,0 +1,125 @@
+{
+ "script": "voice/scripts/umbrella_501_510.txt",
+ "voice": "Charon",
+ "time_utc": "2026-12-18 03:25",
+ "lines": [
+  {
+   "id": "501",
+   "script": "لِسّه على صَفْحَة واحِد.",
+   "heard": "لسه على صفحة واحد",
+   "word_errors": [],
+   "ok": true,
+   "start": 0.0,
+   "end": 2.21,
+   "whisper": "لسه على صفحة واحد",
+   "whisper_pct": 100
+  },
+  {
+   "id": "502",
+   "script": "دَه في المَنْهَج؟",
+   "heard": "ده في المنهج؟",
+   "word_errors": [],
+   "ok": true,
+   "start": 2.21,
+   "end": 3.62,
+   "whisper": "دفل منهق",
+   "whisper_pct": 75
+  },
+  {
+   "id": "503",
+   "script": "بَس مَحَدِّش فاكِر فين.",
+   "heard": "بس محدش فاكر فين",
+   "word_errors": [],
+   "ok": true,
+   "start": 3.62,
+   "end": 5.42,
+   "whisper": "بس محدش فكر فين",
+   "whisper_pct": 100
+  },
+  {
+   "id": "504",
+   "script": "بَقِت خَمْسَة وأَرْبِعين دِقيقَة.",
+   "heard": "بقت خمسة وأربعين دقيقة",
+   "word_errors": [],
+   "ok": true,
+   "start": 5.42,
+   "end": 7.21,
+   "whisper": "بيت 5.40 دي",
+   "whisper_pct": 31
+  },
+  {
+   "id": "505",
+   "script": "التَّجْرِبَة رَقَم سَبْعَة الشَّهْر دَه.",
+   "heard": "التجربة رقم سبعة الشهر ده",
+   "word_errors": [],
+   "ok": true,
+   "start": 7.21,
+   "end": 9.4,
+   "whisper": "التجربة رقم 7 الشهردة",
+   "whisper_pct": 86
+  },
+  {
+   "id": "506",
+   "script": "ونِسي اسْمُه أَصْلاً.",
+   "heard": "ونسى اسمه أصلاً",
+   "word_errors": [],
+   "ok": true,
+   "start": 9.4,
+   "end": 10.99,
+   "whisper": "ونسي اسمو اسلام",
+   "whisper_pct": 70
+  },
+  {
+   "id": "507",
+   "script": "بِيِسْأَل أَكْتَر ما بْيُطْلُب.",
+   "heard": "بيسأل أكتر ما بيطلب",
+   "word_errors": [],
+   "ok": true,
+   "start": 10.99,
+   "end": 12.81,
+   "whisper": "بس الأكثر ما بيطلب",
+   "whisper_pct": 96
+  },
+  {
+   "id": "508",
+   "script": "مِش أَرْقام يا كَريم.",
+   "heard": "مش أرقام يا كريم",
+   "word_errors": [],
+   "ok": true,
+   "start": 12.81,
+   "end": 14.65,
+   "whisper": "مش أرقوم يا كريم",
+   "whisper_pct": 95
+  },
+  {
+   "id": "509",
+   "script": "والإجازَة خِلْصِت مَعاه.",
+   "heard": "والأجازة خلصت معايا",
+   "word_errors": [
+    {
+     "script": "معاه",
+     "heard": "معايا"
+    }
+   ],
+   "ok": false,
+   "start": 14.65,
+   "end": 16.39,
+   "whisper": "والأجاز خلصت معين.",
+   "whisper_pct": 83
+  },
+  {
+   "id": "510",
+   "script": "مِن دُفْعِة أَلْفين وخَمَسْتاشَر.",
+   "heard": "من دفعة ألفين وخمسطاشر",
+   "word_errors": [],
+   "ok": true,
+   "start": 16.39,
+   "end": 18.2,
+   "whisper": "من دفع 2015",
+   "whisper_pct": 38
+  }
+ ],
+ "tts_model": "gemini-3.8-flash-tts",
+ "ear_model": "gemini-3.5-flash",
+ "pass": false
+}
