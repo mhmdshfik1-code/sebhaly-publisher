@@ -1,32 +1,32 @@
 {
  "script": "voice/scripts/v3_fix_705_514.txt",
  "voice": "Charon",
- "time_utc": "2026-12-24 23:01",
+ "time_utc": "2026-12-24 23:16",
  "lines": [
   {
    "id": "705",
    "script": "بِتْخاف مِن الرَّد القُصَيَّر؟",
-   "heard": "بتخاف من الرد القصير",
+   "heard": "بتخاف من الرد القصير؟",
    "word_errors": [],
    "ok": true,
    "start": 0.0,
-   "end": 2.39,
-   "whisper": "بتخاف من الرد الأصير",
-   "whisper_pct": 96
+   "end": 2.91,
+   "whisper": "بتخاف من العد القصير؟",
+   "whisper_pct": 93
   },
   {
    "id": "514",
    "script": "عَميلَك عايِز تَعْديل بَسيط؟",
-   "heard": "عميلك عايز تعديل بسيط",
+   "heard": "عميلك عايز تعديل بسيط؟",
    "word_errors": [],
    "ok": true,
-   "start": 2.39,
-   "end": 4.57,
-   "whisper": "عميلك عايست عدي البسيط",
+   "start": 2.91,
+   "end": 5.13,
+   "whisper": "عميلك عايز تعدير بسيط",
    "whisper_pct": 94
   }
  ],
- "tts_model": "gemini-3.8-flash-tts",
- "ear_model": "gemini-flash-latest",
+ "tts_model": "gemini-3.8-flash-lite-tts",
+ "ear_model": "gemini-3.5-flash",
  "pass": true
 }

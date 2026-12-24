@@ -1,21 +1,21 @@
 {
  "script": "voice/scripts/v3_fix_513.txt",
  "voice": "Charon",
- "time_utc": "2026-12-24 23:08",
+ "time_utc": "2026-12-24 23:14",
  "lines": [
   {
    "id": "513",
    "script": "دَرَجات فَصْلَك ضاعِت؟",
-   "heard": "درجات فصلك ضاعت",
+   "heard": "درجات فصلك ضاعت؟",
    "word_errors": [],
    "ok": true,
    "start": 0.0,
-   "end": 1.81,
-   "whisper": "درجت فصلك ضاعت",
-   "whisper_pct": 100
+   "end": 1.84,
+   "whisper": "درجات فصلك داعت؟",
+   "whisper_pct": 91
   }
  ],
  "tts_model": "gemini-3.8-flash-tts",
- "ear_model": "gemini-flash-latest",
+ "ear_model": "gemini-3.5-flash",
  "pass": true
 }
