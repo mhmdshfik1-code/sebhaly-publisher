@@ -132,7 +132,7 @@ R[513] = dict(n=513, cat="مدرسين", tag="الأستاذ سيد خال عُ�
   v2=lambda im, d, t: (paper(d, CX, 680, 440, 400, "الدرجات", []), d.ellipse((CX - 60 - 150 * min(1, t / .4), 700 - 110 * min(1, t / .4), CX + 60 + 130 * min(1, t / .4), 740 + 100 * min(1, t / .4)), fill=(150, 90, 40)), person(d, CX, 1030, .36, "الأستاذ سيد", t, mood="shock")),
   c2=[(0, ["ثانية", "واحدة…"], ()), (1.2, ["والشاي", "وقع", "عليها"], ("والشاي",))],
   end=GIFT("3 خطوات تحمي درجات فصلك"),
-  sfx=[("م:زوم_درامي", (0, 0.0), -6, "زوم درامي"), ("قلم", (1, .2), -11, "قلم"), ("م:سبلات", (2, .05), -6, "سبلات")],
+  sfx=[("م:بووم", (0, 0.0), -6, "بووم"), ("قلم", (1, .2), -11, "قلم"), ("م:سبلات", (2, .05), -6, "سبلات")],
   why=[("واحدة", "الخطر باين"), ("كتبها", "القلم شغال"), ("ثانية", "الشاي وقع")])
 R[515] = dict(n=515, cat="مديرين", tag="عُمَر ومديره · الاجتماع", bg=(TEAL, NAVY, PURP),
   hook=("ضيّعوا يومك", "في اجتماع؟"),
@@ -208,9 +208,9 @@ if __name__ == "__main__":
     if len(sys.argv) < 4: raise SystemExit("اكتب أرقام الريلز")
     out, vdir, ids = sys.argv[1], sys.argv[2], [int(x) for x in sys.argv[3:]]; os.makedirs(out, exist_ok=True)
     SCR = os.path.join(HERE, "..", "voice", "scripts"); lines = {}
-    for f in glob.glob(os.path.join(SCR, "daily_*.txt")) + glob.glob(os.path.join(SCR, "v3_*.txt")):
+    for f in sorted(glob.glob(os.path.join(SCR, "daily_*.txt")) + glob.glob(os.path.join(SCR, "v3_*.txt"))):      # v3_fix قبل v3_week: أول سطر بيكسب
         for l in open(f, encoding="utf-8"):
-            if "|" in l and not l.startswith("#"): i, x = l.strip().split("|", 1); lines[int(i)] = x
+            if "|" in l and not l.startswith("#"): i, x = l.strip().split("|", 1); lines.setdefault(int(i), x)
     for n in [x for x in ids if x in V3]: make_v3(n, os.path.join(out, f"{n}.mp4"), vdir, lines[n])
     if [x for x in ids if x not in V3]:
         os.environ["VOICE_SCRIPT"] = os.path.join(SCR, "daily_701_704.txt")
