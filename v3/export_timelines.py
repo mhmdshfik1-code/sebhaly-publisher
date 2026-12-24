@@ -1,0 +1,31 @@
+"""اللي بيتقال/يتكتب على الشاشة عند كل ثانية، لكل ريل -> v3/timelines.json (بيدخل للمحلل).
+بيتقري من مواصفات المولّد نفسها (الهوك والكابشن بتوقيتهم + صوت الراوي)، مش تخمين. الريلز القديمة: بدايات المشاهد بس.
+شغّله بعد أي دفعة ريلز جديدة: python3 v3/export_timelines.py [ملف .gen.json ...]"""
+import glob, json, os, re, sys
+HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE); PF = "/mnt/project-files/"
+sys.path[:0] = [PF + "مظلة/ريلز", os.path.join(ROOT, "daily_reels"), os.path.join(ROOT, "winners_reels")]
+f = os.path.join(HERE, "timelines.json"); T = json.load(open(f, encoding="utf-8")) if os.path.exists(f) else {}
+import make_umbrella_reels as U
+for mod in ("make_daily_reels", "make_6xx"):
+    try: __import__(mod)
+    except Exception as e: print("تخطّي", mod, type(e).__name__, e)
+specs = dict(U.R)
+for m in list(sys.modules.values()):
+    r = getattr(m, "R", None)
+    if isinstance(r, dict): specs.update({k: v for k, v in r.items() if isinstance(v, dict) and "hook" in v and "c1" in v})
+st = [sum(U.D[:i]) for i in range(len(U.D))]
+for n, s in specs.items():
+    cues = [[0.0, " ".join(s["hook"])]]
+    for i, k in ((1, "c1"), (2, "c2")): cues += [[round(st[i] + c[0], 2), " ".join(c[1])] for c in s[k]]
+    cues.append([round(st[3], 2), s["end"][-1][2]])
+    T[str(n)] = {**T.get(str(n), {}), "cues": cues, "duration": round(sum(U.D), 2), "template": "مظلة", "exact": True}
+for g in sys.argv[1:] or glob.glob(PF + "مظلة/ريلز/فيديوهات_بصوت_الراوي/*.gen.json") + glob.glob(PF + "فيديوهات/ريل_*/*.gen.json"):
+    j = json.load(open(g, encoding="utf-8")); m = re.search(r"ريل_(\d+)", os.path.basename(g)) or re.match(r"(\d+)", os.path.basename(g))
+    n = str(j.get("reel") or m.group(1)); e = T.setdefault(n, {"template": "قديم"})
+    e["duration"] = j["duration"]; v = [s[1] for s in j["sfx"] if "راوي" in s[0]]
+    if v: e["narrator_at"], e["narrator"] = round(v[0], 2), j["narrator"]["line"]
+    if "cues" not in e:
+        hk = j.get("hook"); e["cues"] = [[round(s, 2), (hk if hk and i == 0 else f"مشهد {i + 1}")] for i, s in enumerate(j.get("starts") or [0])]; e["exact"] = False
+for n, h, dur in (("401", "ليه محدش بيرد على الـ CV بتاعك؟", None), ("403", "اترفض 47 مرة وأخيراً عرف السبب", None), ("404", "قدّم على 200 وظيفة في يوم واحد", 10.4)):
+    T.setdefault(n, {"template": "عُمَر v2", "cues": [[0.0, h]], "exact": False, **({"duration": dur} if dur else {})})
+json.dump(dict(sorted(T.items(), key=lambda x: int(x[0]))), open(f, "w", encoding="utf-8"), ensure_ascii=False, indent=0); print(len(T), "ريل،", sum(t.get("exact", False) for t in T.values()), "بتوقيت دقيق")

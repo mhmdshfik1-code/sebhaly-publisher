@@ -9,7 +9,12 @@ def access_token():
         grant_type="refresh_token"), timeout=30)
     r.raise_for_status(); return r.json()["access_token"]
 
-TAGS = ["سيبهالي", "CV", "سيرة ذاتية", "وظائف مصر", "شغل", "خريجين", "انترفيو", "لينكدإن", "كوميديا مصرية", "Shorts"]
+TAGS = ["سيبهالي", "كوميديا مصرية", "Shorts"]
+
+def tags(description):
+    """وسوم الفيديو من هاشتاجات كابشنه (قبل 2026-12-25 كانت وسوم CV ثابتة حتى على ريلز ماما والغسالة)."""
+    import re
+    return list(dict.fromkeys(TAGS + [h.replace("_", " ") for h in re.findall(r"#([\w\u0600-\u06FF]+)", description)]))[:15]
 
 def stats(ids):
     """views/likes/comments for our own videos (videos.list; needs a read scope on the token — best effort)."""
@@ -42,7 +47,7 @@ def upload(path, title, description, privacy="public", publish_at=None, shorts=T
     if publish_at:  # YouTube publishes it by itself at this time; must be private until then
         status.update(privacyStatus="private", publishAt=publish_at)
     body = {"snippet": {"title": title[:100], "description": description, "categoryId": "27",
-                        "defaultLanguage": "ar", "defaultAudioLanguage": "ar", "tags": TAGS}, "status": status}
+                        "defaultLanguage": "ar", "defaultAudioLanguage": "ar", "tags": tags(description)}, "status": status}
     tok = access_token()
     size = os.path.getsize(path)
     r = requests.post(UPLOAD, json=body, timeout=60, headers={"Authorization": f"Bearer {tok}",

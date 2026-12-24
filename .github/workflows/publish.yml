@@ -9,10 +9,12 @@ on:
     - cron: "3 10,11,18,19 * * *"    # slot: Instagram at 13:00 and 21:00 Cairo + catch-up
     - cron: "41 10,11,18,19 * * *"   # fallback: if GitHub delayed or skipped the run above
     - cron: "33 17 * * *"            # check: daily summary before the 21:00 Kuwait status page
+    - cron: "11 5 * * 4"             # scout: الكشّاف every Thursday (v3, read-only)
+    - cron: "23 5 * * 0"             # retention: المحلل every Sunday before the weekly one-fix decision (v3, read-only)
     - cron: "7 5 * * 5"              # winners: «النجاح يتعاد» every Friday (ranking for the Friday analysis)
   workflow_dispatch:
     inputs:
-      mode: {description: "prepare | slot | check | stats | followers | winners | fb_upgrade | test | channels | meta_check | fb_delete | delete", default: "check", required: true}
+      mode: {description: "prepare | slot | check | stats | followers | winners | scout | scout_discover | retention | caps | fb_upgrade | test | channels | meta_check | fb_delete | delete", default: "check", required: true}
       platform: {description: "test only: youtube | facebook | tiktok", default: "youtube"}
       reel: {description: "test only: reel number (caption from the schedule)", default: "1"}
       video: {description: "test only: file path inside sebhaly-media (optional)", default: ""}
@@ -40,6 +42,8 @@ jobs:
           elif [ "${{ github.event.schedule }}" = "17 1,3,5,7,9 * * *" ]; then echo "mode=prepare" >> $GITHUB_OUTPUT
           elif [ "${{ github.event.schedule }}" = "33 17 * * *" ]; then echo "mode=check" >> $GITHUB_OUTPUT
           elif [ "${{ github.event.schedule }}" = "7 5 * * 5" ]; then echo "mode=winners" >> $GITHUB_OUTPUT
+          elif [ "${{ github.event.schedule }}" = "11 5 * * 4" ]; then echo "mode=scout" >> $GITHUB_OUTPUT
+          elif [ "${{ github.event.schedule }}" = "23 5 * * 0" ]; then echo "mode=retention" >> $GITHUB_OUTPUT
           else echo "mode=slot" >> $GITHUB_OUTPUT; fi
       - name: publish
         env:

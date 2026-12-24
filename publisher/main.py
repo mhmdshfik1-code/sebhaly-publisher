@@ -199,7 +199,7 @@ def check():
     print(json.dumps(s, ensure_ascii=False))
 
 def main():
-    a = argparse.ArgumentParser(); a.add_argument("mode", choices=["prepare", "slot", "test", "check", "channels", "meta_check", "fb_delete", "fb_upgrade", "stats", "followers", "delete", "audit", "fb_about", "winners", "caps", "scout", "scout_discover"])
+    a = argparse.ArgumentParser(); a.add_argument("mode", choices=["prepare", "slot", "test", "check", "channels", "meta_check", "fb_delete", "fb_upgrade", "stats", "followers", "delete", "audit", "fb_about", "winners", "caps", "scout", "scout_discover", "retention"])
     a.add_argument("--platform"); a.add_argument("--reel", default="1"); a.add_argument("--video", default=""); a.add_argument("--public", action="store_true")
     x = a.parse_args()
     if x.mode == "check":
@@ -214,6 +214,8 @@ def main():
         from .winners import run as winners_run; return winners_run()
     if x.mode == "caps":  # الفريق v3: صلاحيات المفاتيح الحالية (قراية بس) -> state/v3/caps.json
         from .caps import run as caps_run; return caps_run()
+    if x.mode == "retention":  # المحلل (الفريق v3) -> state/v3/retention.json
+        from .retention import run as ret_run; return ret_run()
     if x.mode in ("scout", "scout_discover"):  # الكشّاف كل خميس (الفريق v3) -> state/v3/scout/
         from . import scout; return scout.run() if x.mode == "scout" else scout.discover()
     if x.mode == "stats": return stats()

@@ -1,0 +1,20 @@
+"""python3 v3/tests/test_v3.py : اختبار الحسابات من غير شبكة."""
+import datetime as dt, json, os, sys
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); sys.path.insert(0, ROOT)
+from publisher.retention import curve_facts, said
+from publisher.scout import multiples, secs, top
+from publisher.youtube import tags
+f = curve_facts([(i / 100, 1.2 - .012 * i if i < 27 else (.8 if i < 60 else .4)) for i in range(1, 101)], 11.0)
+assert abs(f["biggest_drop_s"] - 6.6) < .1 and 0 < f["lost_3s_pct"] < 50, f
+assert curve_facts([], 11) is None
+T = {"9": {"cues": [[0, "هوك"], [2.4, "وسط"], [5.6, "ضربة"]]}}
+assert said(T, 9, 1.5) == "هوك" and said(T, 9, 5.6) == "ضربة" and said(T, 1, 1) is None
+now = dt.datetime(2026, 12, 25, tzinfo=dt.timezone.utc)
+mk = lambda n, d="2026-12-01": [dict(id=str(i), title="t", published=d + "T00:00:00Z", views=100 if i else 900) for i in range(n)]
+assert multiples(mk(7), now) == (None, [])                       # أقل من 8 فيديوهات = برّه
+m, v = multiples(mk(8), now); assert m == 100 and v[0]["x"] == 9
+assert len(top([dict(title="c", median=m, videos=v)])[0]) == 1
+_, new = multiples(mk(8, "2026-12-24"), now); assert top([dict(title="c", median=100, videos=new)])[0] == []   # أقل من 72 ساعة
+assert secs("PT1M5S") == 65 and secs("PT58S") == 58
+assert "أكل مصري" in tags("x #سيبهالي #أكل_مصري") and "CV" not in tags("#ماما")
+print("OK")
