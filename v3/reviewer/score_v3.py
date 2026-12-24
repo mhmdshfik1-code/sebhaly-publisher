@@ -1,0 +1,48 @@
+"""المراجع المستقل (الفريق v3): فوق فحص v1 (42 بند) ومراجع v2 (v2/reviewer/score.py)، مش بدالهم. الحد 8.5، وله حق الرفض.
+الدرجة بتمسك الوحش بس؛ الحكم على الهوك للأرقام بعد 72 ساعة.
+  python3 v3/reviewer/score_v3.py last 20             <- آخر 20 ريل في الجدول الفعلي: كام مرفوض؟ (0 من 20 = مش بيراجع، شدّد)
+  python3 v3/reviewer/score_v3.py reel spec.json      <- ريل جديد قبل الريندر
+spec: {"reel","hook","narrator","narrator_at","narrator_end","duration","template","title","cover","ask","captions":{"facebook":..,"instagram":..,"tiktok":..,"youtube":..},"previous_templates":[آخر 4]}"""
+import csv, json, os, re, sys
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); MIN = 8.5
+YOU = re.compile(r"(?<!\w)و?(انت|إنت|انتي|إنتي|بتاعك|عندك|معاك|ليك|عليك)(?!\w)|(?<!\w)(كتبت|جهّزت|صوّرت|رتّبت|بعت|ذاكرت|فتحت|نسيت|سهرت)(ي)?(?!\w)|ت?ك(?=[؟?])")
+WORD = re.compile(r"اكتب(?:ي)?\s*(?:كلمة\s*)?«[^»]+»|comment\s+[\"“]", re.I)
+TAG, PROMISE = re.compile(r"منشن|شير الفيديو|اعمل لايك"), re.compile(r"ونقولك|وهبعتلك|وهنبعتلك|ونبعتلك|هنرد عليك")
+EXPERT = re.compile(r"أنا\s+(?:خبير|محامي|دكتور|مستشار)\s*(?:مالي|قانوني|ضرايب)?")
+norm = lambda s: set(re.sub(r"[^\w\s]", " ", s or "").split())
+def review(x):
+    cap = x.get("captions") or {}; fb, allc = cap.get("facebook", ""), "\n".join(cap.values()); hook, at = x.get("hook") or "", x.get("narrator_at")
+    asks = sum(bool(r.search(fb)) for r in (WORD, TAG)) + bool(re.search(r"احفظ", fb))
+    prev = x.get("previous_templates") or []
+    hard = {  # أي واحد منهم = رفض من غير درجة
+      "كلمة/منشن على فيسبوك (engagement bait)": bool(WORD.search(fb) or TAG.search(fb)),
+      "وعد برد أو إرسال ومفاتيحنا مابتردش": bool(PROMISE.search(allc)),
+      "5 ريلز ورا بعض بنفس القالب": x.get("template") not in (None, "قديم") and len(prev) >= 4 and len(set(prev[-4:] + [x.get("template")])) == 1,
+      "شخصية AI بتقول إنها خبير": bool(EXPERT.search(allc + hook + (x.get("narrator") or "")))}
+    items = [("أول كلمة منطوقة قبل الثانية 1", 3.0, at is not None and at < 1.0, at),
+      ("الهوك بيكلّم المشاهد في وجعه", 2.0, bool(YOU.search(hook) or YOU.search(x.get("narrator") or "")), hook),
+      ("الهوك ≤ 9 كلمات", 1.0, 0 < len(hook.replace("…", " ").split()) <= 9, len(hook.split())),
+      ("طلب واحد بس", 1.5, asks <= 1, asks),
+      ("المدة 9–15 ث", 1.0, 9 <= (x.get("duration") or 0) <= 15, x.get("duration")),
+      ("مافيش ذيل ساكت (الراوي بيخلص قبل 2.5 ث والنهاية ≤ 2.2 ث)", .5, x.get("narrator_end") is None or x["narrator_end"] <= 2.5, x.get("narrator_end"))]
+    if x.get("cover") is not None: items.append(("الغلاف ≤ 3 كلمات ومابيكررش العنوان", 1.0, 0 < len(x["cover"].split()) <= 3 and not norm(x["cover"]) <= norm(x.get("title")), x["cover"]))
+    score = round(10 * sum(w for _, w, ok, _ in items if ok) / sum(w for _, w, _, _ in items), 2); bad = [k for k, v in hard.items() if v]
+    return dict(reel=x.get("reel"), score=score, ok=score >= MIN and not bad, hard_rejects=bad, misses=[f"{n} ({v})" for n, _, ok, v in items if not ok])
+def from_schedule(n):
+    T = json.load(open(os.path.join(ROOT, "v3", "timelines.json"), encoding="utf-8")); P = {"فيسبوك": "facebook", "إنستجرام": "instagram", "تيك توك": "tiktok", "يوتيوب Shorts": "youtube"}
+    S, st = {}, json.load(open(os.path.join(ROOT, "state", "posted.json"), encoding="utf-8")); done = {k.split("|")[3] for k in st if not k.startswith("_")}
+    for r in csv.DictReader(open(os.path.join(ROOT, "content", "schedule.csv"), encoding="utf-8-sig")):
+        if r["المنصة"] in P and r["رقم_الريل"] in done and r["التاريخ"]: S.setdefault((r["التاريخ"], r["الساعة_القاهرة"], r["رقم_الريل"]), {})[P[r["المنصة"]]] = r["الكابشن"]
+    out, prev = [], []
+    for (d, h, n_), cap in sorted(S.items()):
+        t = T.get(n_, {}); hk = (t.get("cues") or [[0, ""]])[0][1]
+        out.append(dict(reel=n_, date=d, hook="" if hk.startswith("مشهد") else hk, narrator=t.get("narrator"), narrator_at=t.get("narrator_at"), duration=t.get("duration"), template=t.get("template"), captions=cap, previous_templates=prev[-4:]))
+        prev.append(t.get("template"))
+    return out[-n:]
+if __name__ == "__main__":
+    if sys.argv[1] == "last":
+        res = [review(x) for x in from_schedule(int(sys.argv[2]))]
+        for r in res: print(r["reel"], r["score"], "✓" if r["ok"] else "✗", " · ".join(r["hard_rejects"]) or " · ".join(r["misses"])[:110])
+        rej = sum(not r["ok"] for r in res); print(f"مرفوض {rej} من {len(res)}", "← مش بيراجع، شدّد المعايير" if rej == 0 else "")
+    else:
+        r = review(json.load(open(sys.argv[2], encoding="utf-8"))); print(json.dumps(r, ensure_ascii=False, indent=1)); sys.exit(0 if r["ok"] else 1)
