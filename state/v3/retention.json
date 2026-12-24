@@ -1,0 +1,162 @@
+{
+ "at": "2026-12-25T00:53:38.234285+02:00",
+ "youtube": [],
+ "tiktok": [
+  {
+   "reel": "11",
+   "when": "2026-12-13",
+   "views": 347.0,
+   "avg_s": 1.65,
+   "said": "مشهد 1",
+   "narrator_at": null,
+   "narrator_heard": null
+  },
+  {
+   "reel": "13",
+   "when": "2026-12-13",
+   "views": 278.0,
+   "avg_s": 1.67,
+   "said": "مشهد 1",
+   "narrator_at": null,
+   "narrator_heard": null
+  },
+  {
+   "reel": "18",
+   "when": "2026-12-14",
+   "views": 221.0,
+   "avg_s": 9.04,
+   "said": "مشهد 5",
+   "narrator_at": null,
+   "narrator_heard": null
+  },
+  {
+   "reel": "302",
+   "when": "2026-12-14",
+   "views": 258.0,
+   "avg_s": 1.35,
+   "said": "مشهد 1",
+   "narrator_at": null,
+   "narrator_heard": null
+  },
+  {
+   "reel": "15",
+   "when": "2026-12-15",
+   "views": 297.0,
+   "avg_s": 2.44,
+   "said": "مشهد 2",
+   "narrator_at": null,
+   "narrator_heard": null
+  },
+  {
+   "reel": "20",
+   "when": "2026-12-15",
+   "views": 234.0,
+   "avg_s": 1.39,
+   "said": "مشهد 1",
+   "narrator_at": null,
+   "narrator_heard": null
+  },
+  {
+   "reel": "401",
+   "when": "2026-12-16",
+   "views": 185.0,
+   "avg_s": 1.21,
+   "said": "ليه محدش بيرد على الـ CV بتاعك؟",
+   "narrator_at": null,
+   "narrator_heard": null
+  },
+  {
+   "reel": "22",
+   "when": "2026-12-16",
+   "views": 349.0,
+   "avg_s": 1.8,
+   "said": "مشهد 1",
+   "narrator_at": null,
+   "narrator_heard": null
+  },
+  {
+   "reel": "19",
+   "when": "2026-12-17",
+   "views": 224.0,
+   "avg_s": 1.55,
+   "said": "مشهد 1",
+   "narrator_at": null,
+   "narrator_heard": null
+  },
+  {
+   "reel": "402",
+   "when": "2026-12-17",
+   "views": 133.0,
+   "avg_s": 1.07,
+   "said": null,
+   "narrator_at": null,
+   "narrator_heard": null
+  },
+  {
+   "reel": "21",
+   "when": "2026-12-18",
+   "views": 246.0,
+   "avg_s": 1.21,
+   "said": "مشهد 1",
+   "narrator_at": null,
+   "narrator_heard": null
+  },
+  {
+   "reel": "501",
+   "when": "2026-12-18",
+   "views": 300.0,
+   "avg_s": 1.56,
+   "said": "التسليم 8 الصبح والساعة 3 الفجر",
+   "narrator_at": 6.8,
+   "narrator_heard": false
+  },
+  {
+   "reel": "403",
+   "when": "2026-12-19",
+   "views": 412.0,
+   "avg_s": 1.79,
+   "said": "اترفض 47 مرة وأخيراً عرف السبب",
+   "narrator_at": null,
+   "narrator_heard": null
+  },
+  {
+   "reel": "28",
+   "when": "2026-12-19",
+   "views": 407.0,
+   "avg_s": 2.11,
+   "said": "مشهد 2",
+   "narrator_at": null,
+   "narrator_heard": null
+  },
+  {
+   "reel": "25",
+   "when": "2026-12-20",
+   "views": 126.0,
+   "avg_s": 1.48,
+   "said": "مشهد 1",
+   "narrator_at": null,
+   "narrator_heard": null
+  },
+  {
+   "reel": "503",
+   "when": "2026-12-20",
+   "views": 183.0,
+   "avg_s": 1.2,
+   "said": "المدير: محتاج تقرير للمجلس بكره 9 الصبح",
+   "narrator_at": 7.29,
+   "narrator_heard": false
+  },
+  {
+   "reel": "29",
+   "when": "2026-12-21",
+   "views": 381.0,
+   "avg_s": 1.77,
+   "said": "مشهد 1",
+   "narrator_at": null,
+   "narrator_heard": null
+  }
+ ],
+ "youtube_error": "403 YouTube Analytics API has not been used in project 480573246727 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/y",
+ "tiktok_median_avg_s": 1.56,
+ "narrator_never_heard": "2 من 2"
+}
