@@ -1,0 +1,59 @@
+{
+ "script": "voice/scripts/winners_611_614.txt",
+ "voice": "Charon",
+ "time_utc": "2026-12-25 08:18",
+ "lines": [
+  {
+   "id": "611",
+   "script": "رِسالْتَك لِلْجروب مَحَدِّش بِيِقْراها؟",
+   "heard": "رسالتك للجروب محدش بيقراها؟",
+   "word_errors": [],
+   "ok": true,
+   "start": 0.0,
+   "end": 2.09,
+   "whisper": "رسلتك للجروب ما حدش بيقرها؟",
+   "whisper_pct": 100
+  },
+  {
+   "id": "612",
+   "script": "بِتِنْزِل السّوبَرْماركِت تِرْجَع بِإيه؟",
+   "heard": "بتنزل السوبر ماركت ترجع بإيه؟",
+   "word_errors": [],
+   "ok": true,
+   "start": 2.09,
+   "end": 4.64,
+   "whisper": "بتنزل السوبر مركض ترجع بأي",
+   "whisper_pct": 93
+  },
+  {
+   "id": "613",
+   "script": "بِتِحْرَق الأَكْل وانْت ماسِك الموبايِل؟",
+   "heard": "بيحلى الأكل وانت ماسك الموبايل؟",
+   "word_errors": [
+    {
+     "script": "بتحرق",
+     "heard": "بيحلي"
+    }
+   ],
+   "ok": false,
+   "start": 4.64,
+   "end": 7.18,
+   "whisper": "بتحرى الأكل وانتماسك الموبايل؟",
+   "whisper_pct": 95
+  },
+  {
+   "id": "614",
+   "script": "النِّت بِيِفْصِل كُل يوم السّاعَة تِسْعَة؟",
+   "heard": "النت بيفصل كل يوم الساعة تسعة؟",
+   "word_errors": [],
+   "ok": true,
+   "start": 7.18,
+   "end": 9.23,
+   "whisper": "انت بيفصل كل يوم الساعة 9",
+   "whisper_pct": 84
+  }
+ ],
+ "tts_model": "gemini-3.8-flash-tts",
+ "ear_model": "gemini-3.5-flash",
+ "pass": false
+}
