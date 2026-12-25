@@ -1,20 +1,20 @@
 {
- "at": "2026-12-25T10:13:56.892784+02:00",
+ "at": "2026-12-25T14:03:25.160442+02:00",
  "window_days": 14,
  "min_age_h": 72,
- "posts_in_window": 68,
- "publish_days": 9,
- "ranked": 44,
+ "posts_in_window": 72,
+ "publish_days": 10,
+ "ranked": 47,
  "baseline_only": false,
  "first_real_comparison": null,
  "platform_avg_views": {
-  "youtube": 241.4,
-  "tiktok": 269.5,
-  "facebook": 179.6
+  "youtube": 231.4,
+  "tiktok": 262.4,
+  "facebook": 183.1
  },
  "access_steps": {
-  "facebook": "read_insights: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"A5FsCuJm",
-  "instagram": "instagram_manage_insights: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ARTFBehk0Eu72fX-Gi37TOa\"}}"
+  "facebook": "read_insights: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AHxbTCH9",
+  "instagram": "instagram_manage_insights: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AB_GjPvOW44vqtcklkVjAjY\"}}"
  },
  "notes": [
   "YouTube Analytics API وقع (403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"YouTube Analytics API has not been used in project 480573246727 before or it is disabled. Enable it by visit) ← البديل: الأرقام العامة من Data API",
@@ -41,7 +41,7 @@
    "yt_privacy": "public",
    "yt_upload": "processed",
    "score": 5.01,
-   "rel": 5.98
+   "rel": 6.35
   },
   {
    "key": "15|13:00|youtube|18",
@@ -62,7 +62,7 @@
    "yt_privacy": "public",
    "yt_upload": "processed",
    "score": 4.98,
-   "rel": 5.94
+   "rel": 6.31
   },
   {
    "key": "20|13:00|facebook|403",
@@ -80,7 +80,7 @@
    "comments": 0.0,
    "source": "Facebook عام",
    "score": 3.36,
-   "rel": 4.63
+   "rel": 3.97
   }
  ],
  "bottom3": [
@@ -93,6 +93,27 @@
    "name": "لعبة: «كمّل الجملة: أنا شخص…»",
    "pattern": "لعبة",
    "views": 32.0,
+   "likes": 0.0,
+   "comments": 0.0,
+   "shares": null,
+   "saves": null,
+   "reach": null,
+   "completion": null,
+   "source": "YouTube Data API (عام)",
+   "yt_privacy": "public",
+   "yt_upload": "processed",
+   "score": 0.0,
+   "rel": 0.0
+  },
+  {
+   "key": "23|13:00|youtube|601",
+   "platform": "youtube",
+   "reel": "601",
+   "id": "vnC0VDjU0Zw",
+   "when": "2026-12-22T13:00:00+02:00",
+   "name": "النجاح يتعاد 601 (من ريل 5): الحكم: الجملة دي تتشال من الـ CV",
+   "pattern": "النجاح يتعاد",
+   "views": 62.0,
    "likes": 0.0,
    "comments": 0.0,
    "shares": null,
@@ -125,49 +146,28 @@
    "yt_upload": "processed",
    "score": 0.0,
    "rel": 0.0
-  },
-  {
-   "key": "16|21:00|youtube|20",
-   "platform": "youtube",
-   "reel": "20",
-   "id": "UXVs_YeMOfE",
-   "when": "2026-12-15T21:00:00+02:00",
-   "name": "نصيحة: الكلمات اللي الفلتر بيدوّر عليها",
-   "pattern": "نصيحة",
-   "views": 88.0,
-   "likes": 0.0,
-   "comments": 0.0,
-   "shares": null,
-   "saves": null,
-   "reach": null,
-   "completion": null,
-   "source": "YouTube Data API (عام)",
-   "yt_privacy": "public",
-   "yt_upload": "processed",
-   "score": 0.0,
-   "rel": 0.0
   }
  ],
  "dropped": [
   {
    "key": "14|13:00|facebook|11",
    "views": 1.0,
-   "why": "أقل من 10٪ من متوسط facebook (180)"
+   "why": "أقل من 10٪ من متوسط facebook (183)"
   },
   {
    "key": "14|21:00|youtube|13",
    "views": 11.0,
-   "why": "أقل من 10٪ من متوسط youtube (241)"
+   "why": "أقل من 10٪ من متوسط youtube (231)"
   },
   {
    "key": "16|13:00|facebook|15",
    "views": 1.0,
-   "why": "أقل من 10٪ من متوسط facebook (180)"
+   "why": "أقل من 10٪ من متوسط facebook (183)"
   },
   {
    "key": "18|21:00|facebook|402",
    "views": 7.0,
-   "why": "أقل من 10٪ من متوسط facebook (180)"
+   "why": "أقل من 10٪ من متوسط facebook (183)"
   }
  ],
  "stopped_patterns": [
@@ -193,7 +193,7 @@
    "yt_privacy": "public",
    "yt_upload": "processed",
    "score": 5.01,
-   "rel": 5.98
+   "rel": 6.35
   },
   {
    "key": "15|13:00|youtube|18",
@@ -214,7 +214,7 @@
    "yt_privacy": "public",
    "yt_upload": "processed",
    "score": 4.98,
-   "rel": 5.94
+   "rel": 6.31
   },
   {
    "key": "20|13:00|facebook|403",
@@ -232,7 +232,7 @@
    "comments": 0.0,
    "source": "Facebook عام",
    "score": 3.36,
-   "rel": 4.63
+   "rel": 3.97
   },
   {
    "key": "19|13:00|facebook|21",
@@ -250,25 +250,7 @@
    "comments": 0.0,
    "source": "Facebook عام",
    "score": 2.38,
-   "rel": 3.28
-  },
-  {
-   "key": "17|21:00|facebook|22",
-   "platform": "facebook",
-   "reel": "22",
-   "id": "1529538595711690",
-   "when": "2026-12-16T21:00:00+02:00",
-   "name": "مسلسل، حلقة 4: «عُمَر بيقابل CV جديد لامع»",
-   "pattern": "مسلسل",
-   "views": 222.0,
-   "reach": null,
-   "saves": null,
-   "shares": null,
-   "likes": 1.0,
-   "comments": 0.0,
-   "source": "Facebook عام",
-   "score": 2.25,
-   "rel": 3.1
+   "rel": 2.81
   },
   {
    "key": "22|13:00|youtube|29",
@@ -289,7 +271,43 @@
    "yt_privacy": "public",
    "yt_upload": "processed",
    "score": 2.18,
-   "rel": 2.6
+   "rel": 2.76
+  },
+  {
+   "key": "17|21:00|facebook|22",
+   "platform": "facebook",
+   "reel": "22",
+   "id": "1529538595711690",
+   "when": "2026-12-16T21:00:00+02:00",
+   "name": "مسلسل، حلقة 4: «عُمَر بيقابل CV جديد لامع»",
+   "pattern": "مسلسل",
+   "views": 222.0,
+   "reach": null,
+   "saves": null,
+   "shares": null,
+   "likes": 1.0,
+   "comments": 0.0,
+   "source": "Facebook عام",
+   "score": 2.25,
+   "rel": 2.66
+  },
+  {
+   "key": "23|13:00|facebook|601",
+   "platform": "facebook",
+   "reel": "601",
+   "id": "1845883999946977",
+   "when": "2026-12-22T13:00:00+02:00",
+   "name": "النجاح يتعاد 601 (من ريل 5): الحكم: الجملة دي تتشال من الـ CV",
+   "pattern": "النجاح يتعاد",
+   "views": 232.0,
+   "reach": null,
+   "saves": null,
+   "shares": null,
+   "likes": 1.0,
+   "comments": 0.0,
+   "source": "Facebook عام",
+   "score": 2.16,
+   "rel": 2.55
   },
   {
    "key": "22|13:00|tiktok|29",
@@ -311,7 +329,7 @@
    "source": "Buffer (TikTok)",
    "completion": 0.12,
    "score": 4.07,
-   "rel": 2.11
+   "rel": 2.1
   },
   {
    "key": "17|21:00|tiktok|22",
@@ -333,7 +351,7 @@
    "source": "Buffer (TikTok)",
    "completion": 0.141,
    "score": 3.67,
-   "rel": 1.9
+   "rel": 1.89
   },
   {
    "key": "20|13:00|tiktok|403",
@@ -355,7 +373,7 @@
    "source": "Buffer (TikTok)",
    "completion": 0.172,
    "score": 3.26,
-   "rel": 1.69
+   "rel": 1.68
   },
   {
    "key": "19|21:00|tiktok|501",
@@ -398,7 +416,7 @@
    "yt_privacy": "public",
    "yt_upload": "processed",
    "score": 1.24,
-   "rel": 1.48
+   "rel": 1.57
   },
   {
    "key": "20|21:00|tiktok|28",
@@ -409,7 +427,7 @@
    "name": "لعبة: «صوّت: أوحش جملة في الـ CV»",
    "pattern": "لعبة",
    "views": 407.0,
-   "reach": 212.0,
+   "reach": 404.0,
    "likes": 3.0,
    "comments": 0.0,
    "shares": 0.0,
@@ -419,28 +437,6 @@
    "link": "https://www.tiktok.com/@sebhalyeg/video/7721092455868747014?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
    "source": "Buffer (TikTok)",
    "completion": 0.187,
-   "score": 2.53,
-   "rel": 1.31
-  },
-  {
-   "key": "16|21:00|tiktok|20",
-   "platform": "tiktok",
-   "reel": "20",
-   "id": "6b200ce70367622328459613",
-   "when": "2026-12-15T21:00:00+02:00",
-   "name": "نصيحة: الكلمات اللي الفلتر بيدوّر عليها",
-   "pattern": "نصيحة",
-   "views": 234.0,
-   "reach": 229.0,
-   "likes": 2.0,
-   "comments": 0.0,
-   "shares": 0.0,
-   "saves": null,
-   "avg_watch_s": 1.39,
-   "status": "sent",
-   "link": "https://www.tiktok.com/@sebhalyeg/video/7719608608828296466?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-   "source": "Buffer (TikTok)",
-   "completion": 0.092,
    "score": 2.53,
    "rel": 1.31
   },
@@ -467,6 +463,28 @@
    "rel": 1.29
   },
   {
+   "key": "16|21:00|tiktok|20",
+   "platform": "tiktok",
+   "reel": "20",
+   "id": "6b200ce70367622328459613",
+   "when": "2026-12-15T21:00:00+02:00",
+   "name": "نصيحة: الكلمات اللي الفلتر بيدوّر عليها",
+   "pattern": "نصيحة",
+   "views": 234.0,
+   "reach": 229.0,
+   "likes": 2.0,
+   "comments": 0.0,
+   "shares": 0.0,
+   "saves": null,
+   "avg_watch_s": 1.18,
+   "status": "sent",
+   "link": "https://www.tiktok.com/@sebhalyeg/video/7719608608828296466?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+   "source": "Buffer (TikTok)",
+   "completion": 0.078,
+   "score": 2.47,
+   "rel": 1.28
+  },
+  {
    "key": "21|13:00|tiktok|25",
    "platform": "tiktok",
    "reel": "25",
@@ -474,19 +492,41 @@
    "when": "2026-12-20T13:00:00+02:00",
    "name": "قبل وبعد: مدير",
    "pattern": "قبل وبعد",
-   "views": 126.0,
-   "reach": 121.0,
+   "views": 128.0,
+   "reach": 126.0,
    "likes": 1.0,
    "comments": 0.0,
    "shares": 0.0,
    "saves": null,
-   "avg_watch_s": 1.48,
+   "avg_watch_s": 1.51,
    "status": "sent",
    "link": "https://www.tiktok.com/@sebhalyeg/video/7721339805182758164?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
    "source": "Buffer (TikTok)",
-   "completion": 0.11,
-   "score": 2.42,
-   "rel": 1.25
+   "completion": 0.112,
+   "score": 2.39,
+   "rel": 1.23
+  },
+  {
+   "key": "23|13:00|tiktok|601",
+   "platform": "tiktok",
+   "reel": "601",
+   "id": "6b28d1a61ade8fa540f29205",
+   "when": "2026-12-22T13:00:00+02:00",
+   "name": "النجاح يتعاد 601 (من ريل 5): الحكم: الجملة دي تتشال من الـ CV",
+   "pattern": "النجاح يتعاد",
+   "views": 130.0,
+   "reach": 130.0,
+   "likes": 1.0,
+   "comments": 0.0,
+   "shares": 0.0,
+   "saves": null,
+   "avg_watch_s": 1.24,
+   "status": "sent",
+   "link": "https://tiktok.com/@sebhalyeg/video/7722082084638051590",
+   "source": "Buffer (TikTok)",
+   "completion": 0.113,
+   "score": 2.36,
+   "rel": 1.22
   },
   {
    "key": "14|21:00|tiktok|13",
@@ -524,13 +564,13 @@
    "comments": 0.0,
    "shares": 0.0,
    "saves": null,
-   "avg_watch_s": 2.44,
+   "avg_watch_s": 1.74,
    "status": "sent",
    "link": "https://www.tiktok.com/@sebhalyeg/video/7719484423007145234?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
    "source": "Buffer (TikTok)",
-   "completion": 0.164,
-   "score": 2.24,
-   "rel": 1.16
+   "completion": 0.117,
+   "score": 2.08,
+   "rel": 1.07
   },
   {
    "key": "14|13:00|tiktok|11",
@@ -552,7 +592,7 @@
    "source": "Buffer (TikTok)",
    "completion": 0.122,
    "score": 1.79,
-   "rel": 0.93
+   "rel": 0.92
   },
   {
    "key": "19|13:00|tiktok|21",
@@ -562,19 +602,19 @@
    "when": "2026-12-18T13:00:00+02:00",
    "name": "لعبة: «كمّل الجملة: أنا شخص…»",
    "pattern": "لعبة",
-   "views": 246.0,
-   "reach": 226.0,
+   "views": 256.0,
+   "reach": 242.0,
    "likes": 1.0,
    "comments": 0.0,
    "shares": 0.0,
    "saves": null,
-   "avg_watch_s": 1.21,
+   "avg_watch_s": 1.2,
    "status": "sent",
    "link": "https://www.tiktok.com/@sebhalyeg/video/7720597870130236693?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
    "source": "Buffer (TikTok)",
-   "completion": 0.094,
-   "score": 1.21,
-   "rel": 0.63
+   "completion": 0.093,
+   "score": 1.16,
+   "rel": 0.6
   },
   {
    "key": "15|21:00|tiktok|302",
@@ -596,7 +636,7 @@
    "source": "Buffer (TikTok)",
    "completion": 0.082,
    "score": 1.13,
-   "rel": 0.59
+   "rel": 0.58
   },
   {
    "key": "18|13:00|youtube|19",
@@ -819,8 +859,8 @@
    "when": "2026-12-17T13:00:00+02:00",
    "name": "محاكمة (احتياطي لو مافيش مشاركات): «الهوايات»",
    "pattern": "محاكمة",
-   "views": 224.0,
-   "reach": 213.0,
+   "views": 225.0,
+   "reach": 220.0,
    "likes": 0.0,
    "comments": 0.0,
    "shares": 0.0,
@@ -1028,6 +1068,27 @@
    "name": "عُمَر بيتعلم AI، حلقة 2: «إنترفيو تجريبي في المطبخ» (Claude)",
    "pattern": "عُمَر بيتعلم AI",
    "views": 76.0,
+   "likes": 0.0,
+   "comments": 0.0,
+   "shares": null,
+   "saves": null,
+   "reach": null,
+   "completion": null,
+   "source": "YouTube Data API (عام)",
+   "yt_privacy": "public",
+   "yt_upload": "processed",
+   "score": 0.0,
+   "rel": 0.0
+  },
+  {
+   "key": "23|13:00|youtube|601",
+   "platform": "youtube",
+   "reel": "601",
+   "id": "vnC0VDjU0Zw",
+   "when": "2026-12-22T13:00:00+02:00",
+   "name": "النجاح يتعاد 601 (من ريل 5): الحكم: الجملة دي تتشال من الـ CV",
+   "pattern": "النجاح يتعاد",
+   "views": 62.0,
    "likes": 0.0,
    "comments": 0.0,
    "shares": null,
