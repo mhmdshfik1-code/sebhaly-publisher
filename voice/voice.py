@@ -65,11 +65,12 @@ def ear(mp3):
     a = base64.b64encode(open(mp3, "rb").read()).decode()
     body = {"contents": [{"parts": [{"inlineData": {"mimeType": "audio/mp3", "data": a}}, {"text": EAR_PROMPT}]}],
             "generationConfig": {"temperature": 0}}
-    for m in EAR_MODELS:
-        try:
-            d = call(m, body); return m, d["candidates"][0]["content"]["parts"][-1]["text"].strip().splitlines()
-        except Exception as e:  # noqa
-            time.sleep(5)
+    for wait in (5, 20, 40):      # الودن ساعات بترد 503/429 لثواني: 3 لفات قبل ما نستسلم، والسبب بيتطبع
+        for m in EAR_MODELS:
+            try:
+                d = call(m, body); return m, d["candidates"][0]["content"]["parts"][-1]["text"].strip().splitlines()
+            except Exception as e:  # noqa
+                print("الودن", m, str(e)[:120]); time.sleep(wait)
     return None, []
 
 
@@ -143,7 +144,10 @@ def main(path):
     rep = {"script": path, "voice": VOICE, "time_utc": time.strftime("%Y-%m-%d %H:%M"), "lines": []}
     if not os.environ.get("GEMINI_API_KEY"):
         rep["error"] = "GEMINI_API_KEY مش موجود"; json.dump(rep, open(f"{out}/report.json", "w"), ensure_ascii=False, indent=1); sys.exit(1)
-    rep["tts_model"] = tts(rows, mp3)
+    old = json.load(open(f"{out}/report.json")) if os.path.exists(f"{out}/report.json") and os.path.exists(mp3) else {}
+    if old.get("tts_model") and not old.get("ear_model") and [(l["id"], l["script"]) for l in old["lines"]] == [tuple(x) for x in rows]:
+        rep["tts_model"] = old["tts_model"]; print("نفس التسجيل، بنعيد السمع بس")      # مايضيّعش طلب تسجيل من الحد اليومي
+    else: rep["tts_model"] = tts(rows, mp3)
     rep["ear_model"], heard = ear(mp3)
     heard = [h.strip() for h in heard if h.strip()]
     try: wh = whisper_split(mp3, rows, f"{out}/lines")
