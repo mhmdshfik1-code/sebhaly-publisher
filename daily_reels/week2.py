@@ -68,7 +68,7 @@ R[801] = dict(n=801, cat="أصحاب مشاريع", tag="كريم صاحب عُ�
   sfx=[("م:صفعة", (0, 0.0), -6, "صفعة"), ("كليك", (1, .1), -12, "كليك"), ("كليك", (1, .6), -13, None), ("م:بونك", (2, 1.0), -6, "بونك")],
   why=[("المهزوزة", "الصدمة"), ("الزوايا", "بيصوّر"), ("90", "لسه بيصوّر"), ("بكام", "السؤال المعتاد")])
 R[803] = dict(n=803, cat="يوميات", tag="عُمَر بعد الخناقة", bg=(REDB, NAVY, TEAL),
-  hook=("الرد بييجيلك", "بعد الخناقة؟"),
+  hook=("بتفتكر الرد", "بعد الخناقة؟"),
   v0=lambda im, d, t: (d.line([(CX, 730), (CX, 1210)], fill=WHITE, width=8), pill(d, CX - 185, 785, "ساعتها", 40, INK, WHITE), pill(d, CX + 185, 785, "دلوقتي", 40, INK, YEL),
                        person(d, CX - 185, 1000, .4, "عُمَر", t, mood="shock"), person(d, CX + 185, 1000, .4, "عُمَر", t, talking=True)),
   v1=lambda im, d, t: (person(d, CX - 190, 860, .46, "زياد", t, talking=t < 1.3), person(d, CX + 190, 860, .46, "عُمَر", t, mood="shock"), bubble(d, CX, 570, "…", k=pop(t, 1.2))),
@@ -130,5 +130,5 @@ IDS = [517, 708, 516, 801, 803, 518, 802, 520, 709, 710]; M.V3 |= set(IDS)
 
 if __name__ == "__main__":
     out, vdir = sys.argv[1], sys.argv[2]; os.makedirs(out, exist_ok=True)
-    lines = {int(l.split("|")[0]): l.strip().split("|", 1)[1] for l in open(SCRIPT, encoding="utf-8") if "|" in l and not l.startswith("#")}
+    lines = {int(l.split("|")[0]): l.strip().split("|", 1)[1] for f in (SCRIPT, SCRIPT.replace("v3_week_2027-01-06", "v3_fix_803")) for l in open(f, encoding="utf-8") if "|" in l and not l.startswith("#")}      # الإعادة بتكسب
     for n in [int(x) for x in sys.argv[3:]] or IDS: M.make_v3(n, os.path.join(out, f"{n}.mp4"), vdir, lines[n])
