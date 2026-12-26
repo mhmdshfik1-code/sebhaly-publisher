@@ -68,7 +68,7 @@ R[801] = dict(n=801, cat="أصحاب مشاريع", tag="كريم صاحب عُ�
   sfx=[("م:صفعة", (0, 0.0), -6, "صفعة"), ("كليك", (1, .1), -12, "كليك"), ("كليك", (1, .6), -13, None), ("م:بونك", (2, 1.0), -6, "بونك")],
   why=[("المهزوزة", "الصدمة"), ("الزوايا", "بيصوّر"), ("90", "لسه بيصوّر"), ("بكام", "السؤال المعتاد")])
 R[803] = dict(n=803, cat="يوميات", tag="عُمَر بعد الخناقة", bg=(REDB, NAVY, TEAL),
-  hook=("ردّك وصل", "بعد الخناقة؟"),
+  hook=("كسبت الخناقة", "وانت لوحدك؟"),
   v0=lambda im, d, t: (d.line([(CX, 730), (CX, 1210)], fill=WHITE, width=8), pill(d, CX - 185, 785, "ساعتها", 40, INK, WHITE), pill(d, CX + 185, 785, "دلوقتي", 40, INK, YEL),
                        person(d, CX - 185, 1000, .4, "عُمَر", t, mood="shock"), person(d, CX + 185, 1000, .4, "عُمَر", t, talking=True)),
   v1=lambda im, d, t: (person(d, CX - 190, 860, .46, "زياد", t, talking=t < 1.3), person(d, CX + 190, 860, .46, "عُمَر", t, mood="shock"), bubble(d, CX, 570, "…", k=pop(t, 1.2))),
@@ -94,7 +94,7 @@ R[520] = dict(n=520, cat="مدرسين", tag="الأستاذ سيد خال عُ�
   v1=lambda im, d, t: (pill(d, CX, 580, f"الفصل {min(5, 1 + int(t / .35))}", 64, INK, YEL), person(d, CX, 900, .54, "الأستاذ سيد", t, talking=True, mood="tired" if t > 1.4 else "calm")),
   c1=[(0, ["نفس", "الكلام"], ()), (1.4, ["لحد", "ما", "صوته", "راح"], ("راح",))],
   v2=lambda im, d, t: (bubble(d, CX, 570, "هو إحنا بدأنا؟", k=pop(t, .9)), person(d, CX - 180, 900, .46, "الأستاذ سيد", t, mood="shock" if t > 1 else "tired"), person(d, CX + 190, 940, .4, "نور", t, talking=t > .9)),
-  c2=[(0, ["وطالبة", "رفعت", "إيدها"], ()), (1.4, ["هو", "إحنا", "بدأنا؟"], ("بدأنا؟",))],
+  c2=[(0, ["وطالبة", "سألت"], ()), (1.4, ["هو", "إحنا", "بدأنا؟"], ("بدأنا؟",))],
   end=GIFT("خطة حصة تتكتب مرة واحدة"),
   sfx=[("م:بووم", (0, 0.0), -6, "بووم"), ("احم", (1, 1.3), -11, "احم"), ("م:صفعة", (2, 1.0), -6, "صفعة")],
   why=[("خمس", "الفصل الخامس"), ("صوته", "صوته راح"), ("بدأنا", "الضربة")])
@@ -131,4 +131,5 @@ IDS = [517, 708, 516, 801, 803, 518, 802, 520, 709, 710]; M.V3 |= set(IDS)
 if __name__ == "__main__":
     out, vdir = sys.argv[1], sys.argv[2]; os.makedirs(out, exist_ok=True)
     lines = {int(l.split("|")[0]): l.strip().split("|", 1)[1] for f in (SCRIPT, SCRIPT.replace("v3_week_2027-01-06", "v3_fix_803")) for l in open(f, encoding="utf-8") if "|" in l and not l.startswith("#")}      # الإعادة بتكسب
+    lines[803] = lines.pop(8032)      # السطر اللي عدّى فحص النطق (voice/out/v3_fix_803)، وبيتسجل بـ 803.wav في فولدر الصوت
     for n in [int(x) for x in sys.argv[3:]] or IDS: M.make_v3(n, os.path.join(out, f"{n}.mp4"), vdir, lines[n])
