@@ -1,16 +1,7 @@
 {
- "at": "2026-12-27T11:24:45.889321+02:00",
+ "at": "2026-12-27T13:55:04.285521+02:00",
  "youtube": [],
  "tiktok": [
-  {
-   "reel": "11",
-   "when": "2026-12-13",
-   "views": 347.0,
-   "avg_s": 1.65,
-   "said": "مشهد 1",
-   "narrator_at": null,
-   "narrator_heard": null
-  },
   {
    "reel": "13",
    "when": "2026-12-13",
@@ -190,6 +181,15 @@
    "said": "عميل: ممكن تجربة ببلاش الأول؟",
    "narrator_at": 6.1,
    "narrator_heard": false
+  },
+  {
+   "reel": "404",
+   "when": "2026-12-24",
+   "views": 207.0,
+   "avg_s": 1.71,
+   "said": "قدّم على 200 وظيفة في يوم واحد",
+   "narrator_at": null,
+   "narrator_heard": null
   }
  ],
  "youtube_error": "403 YouTube Analytics API has not been used in project 480573246727 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/y",
