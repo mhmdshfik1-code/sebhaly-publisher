@@ -1,0 +1,34 @@
+{
+ "script": "voice/scripts/v4_2027-01_f.txt",
+ "voice": "Charon",
+ "time_utc": "2026-12-27 17:35",
+ "lines": [
+  {
+   "id": "5132",
+   "script": "وفَجْأَة الشّاي وِقِع عليهُم كُلُّهُم.",
+   "heard": "وفجأة الشاي وقع عليهم كلهم",
+   "word_errors": [],
+   "ok": true,
+   "start": 0.0,
+   "end": 3.86,
+   "whisper": "وفجأة الشاي وقع عليهم كلهم",
+   "whisper_pct": 100,
+   "cut_ok": true
+  },
+  {
+   "id": "51320",
+   "script": "والشّاي غَرَّق الوَرَقَة كُلَّها.",
+   "heard": "والشاي غرق الورقة كلها",
+   "word_errors": [],
+   "ok": true,
+   "start": 3.86,
+   "end": 6.09,
+   "whisper": "والشاي غرأ الورع كله",
+   "whisper_pct": 83,
+   "cut_ok": true
+  }
+ ],
+ "tts_model": "gemini-3.8-flash-tts",
+ "ear_model": "gemini-3.5-flash",
+ "pass": true
+}
