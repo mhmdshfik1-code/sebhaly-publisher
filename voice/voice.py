@@ -97,6 +97,20 @@ def compare(script_line, heard_line):
     return bad
 
 
+def realign(rows, heard):
+    """الودن ساعات بتقسم الجملة الطويلة على سطرين: نقسم نفس الكلام المسموع على سطور السكريبت (من غير ما نغيّر ولا كلمة)، والمقارنة بعدها بنفس الشدة."""
+    W = " ".join(heard).split(); n, H = len(rows), len(W); S = [[soft(w) for w in words(t)] for _, t in rows]
+    hw = [soft("".join(words(w))) if words(w) else "" for w in W]
+    if H < n: return heard
+    best = {(0, 0): (0.0, [])}
+    for i in range(n):
+        for j in range(i + 1, H - (n - i - 1) + 1):
+            c = [(best[(i, k)][0] + 2 * sum(b.size for b in difflib.SequenceMatcher(None, S[i], hw[k:j], autojunk=False).get_matching_blocks()) - abs(len(S[i]) - (j - k)) * .1, k)
+                 for k in range(max(i, j - len(S[i]) - 4), j) if (i, k) in best]
+            if c: v, k = max(c); best[(i + 1, j)] = (v, best[(i, k)][1] + [" ".join(W[k:j])])
+    return best[(n, H)][1] if (n, H) in best else heard
+
+
 def whisper_split(mp3, rows, outdir):
     import numpy as np, sherpa_onnx
     lines = [t for _, t in rows]; n = len(lines)
@@ -150,6 +164,7 @@ def main(path):
     else: rep["tts_model"] = tts(rows, mp3)
     rep["ear_model"], heard = ear(mp3)
     heard = [h.strip() for h in heard if h.strip()]
+    if heard and len(heard) != len(rows): heard = realign(rows, heard)
     try: wh = whisper_split(mp3, rows, f"{out}/lines")
     except Exception as e: wh = [{"error": str(e)[:200]}] * len(rows)  # noqa
     ok_all = len(heard) == len(rows)
