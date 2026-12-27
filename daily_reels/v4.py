@@ -28,10 +28,11 @@ def voice_line(i):
     if not hit: raise SystemExit(f"السطر {i} مالوش تسجيل ناجح")
     return hit[:2]
 
+need = lambda s: max(1.0, .3 * len(s.split()) + .1) + .08      # أقل وقت علشان النص يتقري (نفس حد الفحص)
 SHOW = {"عمر": "عُمَر", "روح": "روّح", "ردت": "ردّت", "غير": "غيّر", "نزل": "نزّل", "صور": "صوّر", "يكبر": "يكبّر", "يصغره": "يصغّره", "تلون": "تلوّن"}      # كلمات بتتقري غلط من غير الشدّة
 def clean(s):      # الكابشن من غير تشكيل، واسم عُمَر بس بتشكيله
     s = re.sub(r"[\u064b-\u0652]", "", s)
-    for a, b in SHOW.items(): s = re.sub(rf"(?<!\w){a}(?!\w)", b, s)
+    for a, b in SHOW.items(): s = re.sub(rf"(?<!\w)(و?){a}(?!\w)", rf"\g<1>{b}", s)
     return s.strip(" .،")
 
 class Line:
@@ -67,13 +68,13 @@ def make_v4(n, OUT):
     if chat: body.append(Line(n * 10 + 3))
     K.VIOL.clear(); K.TEXTS.clear(); K.CUES.clear(); K._cam = calm_cam
     voice, sfx, reads = [], [], []      # (السطر، يبدأ إمتى) · (المؤثر، ثانية، dB، بطل؟) · (نص، ظاهر كام ثانية)
-    d0 = VS + H.dur + .45; hero_pad = .6
+    d0 = max(VS + H.dur + .45, need(" ".join(S["hook"]))); hero_pad = .6
     voice.append((H, VS))
     if chat:
         t = d0; starts = []
-        for L in body: starts.append(t); voice.append((L, t)); t += L.dur + GAP
+        for L in body: starts.append(t); voice.append((L, t)); t += max(L.dur + GAP, need(L.parts[0]) if len(L.parts) == 1 else L.cut + need(L.parts[1]))
         t += hero_pad - GAP; cues = [0 if c is None else starts[c[0] - 1] + (body[c[0] - 1].cut if c[1] else 0) for c in CHAT_CUES[n]]
-        total = t; e0 = t; end_len = max(2.4, .18 + E.dur + .5); TOTAL = total + end_len
+        total = t; e0 = t; end_len = max(2.5, .18 + E.dur + .5, .7 + need(S["end"][-1][2])); TOTAL = total + end_len
         heroes = [(nm, at, db, c) for nm, at, db, c in S["sfx"]]
         near = lambda at: S["punch"][0] == at and body[-1].dur + starts[-1] + .05 or cues[[m[0] for m in S["msgs"]].index(at)]
         cardsfx = [(nm, near(at), db, c) for nm, at, db, c in heroes]
@@ -100,8 +101,8 @@ def make_v4(n, OUT):
             else: reads.append((L.parts[0], nx - s))
         sfx += [(path(nm), at, db) for nm, at, db, _ in cardsfx] + [(MEM + "بلوب", c, -16) for c in cues[1:] if not any(abs(c - x[1]) < .2 for x in cardsfx)]
     else:
-        D = [max(2.2, d0)] + [max(2.6, .15 + L.dur + hero_pad) for L in body]; T0 = [0, D[0], D[0] + D[1]]
-        total = e0 = sum(D); end_len = max(2.4, .18 + E.dur + .5); TOTAL = total + end_len
+        D = [d0] + [max(.15 + L.dur + hero_pad, .15 + L.cut + need(L.parts[-1])) for L in body]; T0 = [0, D[0], D[0] + D[1]]
+        total = e0 = sum(D); end_len = max(2.5, .18 + E.dur + .5, .7 + need(S["end"][-1][2])); TOTAL = total + end_len
         voice += [(L, T0[i + 1] + .15) for i, L in enumerate(body)]
         cardsfx = []; old = [3.0, 2.9, 2.9]
         for nm, (si, at), db, c in S["sfx"]:
@@ -125,7 +126,7 @@ def make_v4(n, OUT):
             reads.append((L.parts[0], D[i + 1]))
             if len(L.parts) > 1: reads.append((L.parts[1], D[i + 1] - .15 - L.cut))
         sfx += [(path(nm), T0[si] + at, db) for nm, si, at, db, _ in cardsfx]
-    voice.append((E, e0 + .18)); SC.append((lambda im, d, t: (bg(im, ORGB), end_card(d, t, S["end"])), end_len, []))
+    voice.append((E, e0 + max(.18, min(.6, end_len - E.dur - 1.0)))); SC.append((lambda im, d, t: (bg(im, ORGB), end_card(d, t, S["end"])), end_len, []))
     reads += [(" ".join(S["hook"]), d0), (S["end"][-1][2], end_len - .7)]
     busy = [(s, s + L.dur) for L, s in voice]
     def mix(starts):
