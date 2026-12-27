@@ -10,7 +10,7 @@ HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE);
 import make_daily_reels as M, week2
 from make_daily_reels import *
 import make_umbrella_reels_voice as W
-K = U.K; MEM = "../ميمز/"; VS = .12; GAP = .35
+K = U.K; MEM = "../ميمز/"; VS = .12; GAP = .28
 path = lambda n: MEM + n[2:] if n.startswith("م:") else n
 ALIAS = {803: 8032}      # الهوك اللي عدّى الفحص برقم تاني، فضربة 803 سطرها 8033
 
@@ -28,18 +28,22 @@ def voice_line(i):
     if not hit: raise SystemExit(f"السطر {i} مالوش تسجيل ناجح")
     return hit[:2]
 
+SHOW = {"عمر": "عُمَر", "روح": "روّح", "ردت": "ردّت", "غير": "غيّر", "نزل": "نزّل", "صور": "صوّر", "يكبر": "يكبّر", "يصغره": "يصغّره", "تلون": "تلوّن"}      # كلمات بتتقري غلط من غير الشدّة
 def clean(s):      # الكابشن من غير تشكيل، واسم عُمَر بس بتشكيله
-    return re.sub(r"(?<!\w)عمر(?!\w)", "عُمَر", re.sub(r"[\u064b-\u0652]", "", s)).strip(" .،")
+    s = re.sub(r"[\u064b-\u0652]", "", s)
+    for a, b in SHOW.items(): s = re.sub(rf"(?<!\w){a}(?!\w)", b, s)
+    return s.strip(" .،")
 
 class Line:
     def __init__(self, i):
         wav, self.script = voice_line(i); self.name = f"v4_{i}"; mp3 = os.path.join(K.rk.LIB, "راوي", self.name + ".mp3")
         trim = "silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse"
-        subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", wav, "-af", trim + ",loudnorm=I=-15:TP=-2:LRA=7,aresample=44100", "-ac", "2", "-b:a", "192k", mp3], check=True)
+        subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", wav, "-af", trim + ",silenceremove=stop_periods=-1:stop_duration=0.3:stop_threshold=-40dB,loudnorm=I=-15:TP=-2:LRA=7,aresample=44100", "-ac", "2", "-b:a", "192k", mp3], check=True)
         self.dur = W.dur(mp3); self.parts = [clean(p) for p in re.split("[،؟] ", self.script) if clean(p)]
         if "؟ " in self.script: self.parts[0] += "؟"
         if self.script.rstrip().endswith("؟"): self.parts[-1] += "؟"
         if len(self.parts) > 2: self.parts = [self.parts[0], "، ".join(self.parts[1:])]
+        if len(self.parts) == 2 and len("".join(self.parts)) < 26: self.parts = ["، ".join(self.parts)]      # جملة قصيرة: مرة واحدة
         self.cut = 0.0
         if len(self.parts) == 2:      # لحظة الجزء التاني = أقرب سكتة لمكانه المتوقع
             exp = self.dur * len(self.parts[0]) / sum(map(len, self.parts))
@@ -63,13 +67,13 @@ def make_v4(n, OUT):
     if chat: body.append(Line(n * 10 + 3))
     K.VIOL.clear(); K.TEXTS.clear(); K.CUES.clear(); K._cam = calm_cam
     voice, sfx, reads = [], [], []      # (السطر، يبدأ إمتى) · (المؤثر، ثانية، dB، بطل؟) · (نص، ظاهر كام ثانية)
-    d0 = VS + H.dur + .55; hero_pad = .75
+    d0 = VS + H.dur + .45; hero_pad = .6
     voice.append((H, VS))
     if chat:
         t = d0; starts = []
         for L in body: starts.append(t); voice.append((L, t)); t += L.dur + GAP
         t += hero_pad - GAP; cues = [0 if c is None else starts[c[0] - 1] + (body[c[0] - 1].cut if c[1] else 0) for c in CHAT_CUES[n]]
-        total = t; e0 = t; end_len = max(2.4, .25 + E.dur + .55); TOTAL = total + end_len
+        total = t; e0 = t; end_len = max(2.4, .18 + E.dur + .5); TOTAL = total + end_len
         heroes = [(nm, at, db, c) for nm, at, db, c in S["sfx"]]
         near = lambda at: S["punch"][0] == at and body[-1].dur + starts[-1] + .05 or cues[[m[0] for m in S["msgs"]].index(at)]
         cardsfx = [(nm, near(at), db, c) for nm, at, db, c in heroes]
@@ -97,7 +101,7 @@ def make_v4(n, OUT):
         sfx += [(path(nm), at, db) for nm, at, db, _ in cardsfx] + [(MEM + "بلوب", c, -16) for c in cues[1:] if not any(abs(c - x[1]) < .2 for x in cardsfx)]
     else:
         D = [max(2.2, d0)] + [max(2.6, .15 + L.dur + hero_pad) for L in body]; T0 = [0, D[0], D[0] + D[1]]
-        total = e0 = sum(D); end_len = max(2.4, .25 + E.dur + .55); TOTAL = total + end_len
+        total = e0 = sum(D); end_len = max(2.4, .18 + E.dur + .5); TOTAL = total + end_len
         voice += [(L, T0[i + 1] + .15) for i, L in enumerate(body)]
         cardsfx = []; old = [3.0, 2.9, 2.9]
         for nm, (si, at), db, c in S["sfx"]:
@@ -121,11 +125,11 @@ def make_v4(n, OUT):
             reads.append((L.parts[0], D[i + 1]))
             if len(L.parts) > 1: reads.append((L.parts[1], D[i + 1] - .15 - L.cut))
         sfx += [(path(nm), T0[si] + at, db) for nm, si, at, db, _ in cardsfx]
-    voice.append((E, e0 + .25)); SC.append((lambda im, d, t: (bg(im, ORGB), end_card(d, t, S["end"])), end_len, []))
+    voice.append((E, e0 + .18)); SC.append((lambda im, d, t: (bg(im, ORGB), end_card(d, t, S["end"])), end_len, []))
     reads += [(" ".join(S["hook"]), d0), (S["end"][-1][2], end_len - .7)]
     busy = [(s, s + L.dur) for L, s in voice]
     def mix(starts):
-        out = [(MEM + "ووش_سريع", 0.0, -20)] + [(nm, t, min(db, -19) if any(a - .02 < t < b for a, b in busy) else db) for nm, t, db in sfx]
+        out = [(MEM + "ووش_سريع", 0.0, -14), ("كليك", .45, -13), (MEM + "بلوب", .75, -15)] + [(nm, t, min(db, -19) if any(a - .02 < t < b for a, b in busy) else db) for nm, t, db in sfx]
         K.CUES.clear()      # مافيش بلوب زيادة تحت الكلام
         return out + [("../راوي/" + L.name, s, 0) for L, s in voice]
     hero_t = [t for nm, t, db in sfx if db >= -7]

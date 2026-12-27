@@ -44,7 +44,7 @@ ck("الإفصاح على الشاشة", any("فيديو بالذكاء الاص
 ck("مافيش كارت باسم المؤثر (مافيش صور كروت في المولّد)", "كروت" not in open(g.get("script", V + ".gen.json"), encoding="utf-8", errors="ignore").read() if g.get("script") else True, "")
 miss = [n for n, _, _ in g["sfx"] if not os.path.exists(f"{LIB}/{n}.mp3")]
 ck("كل المؤثرات من المكتبة (مافيش موسيقى)", not miss, str(miss))
-ck("عدد المؤثرات البطل ≤ 2", sum(1 for _, _, db in g["sfx"] if db >= 0) <= 2, "")
+ck("عدد المؤثرات البطل ≤ 2", sum(1 for n, _, db in g["sfx"] if db >= 0 and "راوي" not in n) <= 2, "")
 
 # 2-ب) ريل ترند (ف-016): الوقائع بمصدرين، وسطر المصادر على الشاشة، والإفصاح الخاص بالترند
 TR = g.get("trend")
