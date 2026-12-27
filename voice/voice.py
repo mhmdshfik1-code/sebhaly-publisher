@@ -139,7 +139,7 @@ def whisper_split(mp3, rows, outdir):
         if li == n: return (0.0, ()) if ci == C else (-1e9, ())
         best = (-1e9, ())
         for cj in range(ci + 1, min(C - (n - li - 1), ci + 4) + 1):
-            if odd(li, ci, cj) > .75: continue      # مستحيل بالطول: مانضيّعش عليها وقت Whisper
+            if odd(li, ci, cj) > 1.1: continue      # مستحيل بالطول: مانضيّعش عليها وقت Whisper
             r = dp(li + 1, cj)
             if r[0] < -1e8: continue
             v = sim(txt(ci, cj), lines[li]) - .5 * odd(li, ci, cj) + r[0]
@@ -153,7 +153,7 @@ def whisper_split(mp3, rows, outdir):
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", mp3, "-ss", f"{a:.3f}", "-to", f"{e:.3f}", "-af",
                         "silenceremove=start_periods=1:start_threshold=-40dB,areverse,silenceremove=start_periods=1:start_threshold=-40dB,areverse",
                         "-ar", "24000", "-ac", "1", f"{outdir}/{id_}.wav"], check=True)
-        res.append({"start": round(a, 2), "end": round(e, 2), "whisper": txt(b[k], b[k + 1]), "whisper_pct": round(sim(txt(b[k], b[k + 1]), line) * 100), "cut_ok": bool(odd(k, b[k], b[k + 1]) < .5)})
+        res.append({"start": round(a, 2), "end": round(e, 2), "whisper": txt(b[k], b[k + 1]), "whisper_pct": round(sim(txt(b[k], b[k + 1]), line) * 100), "cut_ok": bool(odd(k, b[k], b[k + 1]) < .5 and sim(txt(b[k], b[k + 1]), line) >= .55)})
     return res
 
 

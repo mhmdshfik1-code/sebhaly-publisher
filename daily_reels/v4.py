@@ -42,7 +42,7 @@ class Line:
         subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", wav, "-af", trim + ",silenceremove=stop_periods=-1:stop_duration=0.3:stop_threshold=-40dB,loudnorm=I=-15:TP=-2:LRA=7,aresample=44100", "-ac", "2", "-b:a", "192k", mp3], check=True)
         self.dur = W.dur(mp3); self.parts = [clean(p) for p in re.split("[،؟] ", self.script) if clean(p)]
         if "؟ " in self.script: self.parts[0] += "؟"
-        if self.script.rstrip().endswith("؟"): self.parts[-1] += "؟"
+        if self.script.rstrip().endswith("؟") and not self.parts[-1].endswith("؟"): self.parts[-1] += "؟"
         if len(self.parts) > 2: self.parts = [self.parts[0], "، ".join(self.parts[1:])]
         if len(self.parts) == 2 and len("".join(self.parts)) < 26: self.parts = ["، ".join(self.parts)]      # جملة قصيرة: مرة واحدة
         self.cut = 0.0
