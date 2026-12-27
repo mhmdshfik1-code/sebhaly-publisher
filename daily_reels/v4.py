@@ -51,6 +51,7 @@ class Line:
             log = subprocess.run(["ffmpeg", "-i", mp3, "-af", "silencedetect=n=-32dB:d=0.08", "-f", "null", "-"], capture_output=True, text=True).stderr
             ends = [float(x) for x in re.findall(r"silence_end: ([\d.]+)", log)]; near = [e for e in ends if abs(e - exp) < .7]
             self.cut = min(near, key=lambda e: abs(e - exp)) if near else exp
+            self.cut = max(self.cut, need(self.parts[0]))      # الجزء الأول يتقري الأول
 
 def fit(d, s, z, w=730): return min(z, z * w / max(1, d.textlength(s, font=F(z), direction="rtl", language="ar")))
 def still_cap(d, t, L, at):
