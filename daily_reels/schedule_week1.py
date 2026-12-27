@@ -18,14 +18,14 @@ C = {  # الاسم في الجدول، أول سطر، الطلب الواحد 
  "514": ("مظلة · فريلانسرز 3: «تعديل بسيط» (زياد صاحب عُمَر)", "«تعديل بسيط» = النسخة رقم عشرين 🫠",
   "🎁 رد جاهز على «تعديل بسيط» (احفظه واملا الفراغ):\n«تمام، التعديل ده جوه اتفاقنا وهيوصلك يوم ___. اتفقنا على ___ تعديلات، واللي بعدها بيتحسب لوحده بـ ___. أكمّل؟»", ["#فريلانسر", "#عمل_حر"], "عميلك عايز تعديل بسيط؟"),
 }
-def caption(n, p):
+def caption(n, p, C=C):
     _, first, ask, tags, _ = C[n]; T = " ".join(tags)
     if p == "تيك توك": return f"{first}\n{ask}\n{D}\n#سيبهالي {T} #كوميدي #صنع_بالذكاء_الاصطناعي"
     if p.startswith("يوتيوب"): return f"{first}\n{ask}\n{D}\n\n#سيبهالي {T} #صنع_بالذكاء_الاصطناعي #Shorts"
     if p == "إنستجرام": return f"{first}\n\n{ask}\n\n{D}\n\n#سيبهالي {T} #كوميدي_مصري #صنع_بالذكاء_الاصطناعي"
     return f"{first}\n\n{ask}\n\nأي حاجة رقمية بتتعبك، سيبهالي.\n{D}\n\n#سيبهالي {T} #صنع_بالذكاء_الاصطناعي"
-if __name__ == "__main__":
-    f = sys.argv[1]; rows = list(csv.DictReader(open(f, encoding="utf-8-sig"))); cols = list(rows[0].keys())
+def main(f, C=C):
+    rows = list(csv.DictReader(open(f, encoding="utf-8-sig"))); cols = list(rows[0].keys())
     days = [r for r in rows if r["اليوم"].isdigit()]; i1 = rows.index(days[-1]) + 1
     busy = {(r["التاريخ"], r["الساعة_القاهرة"]): r["رقم_الريل"] for r in days}; new = []
     base = next(int(r["اليوم"]) for r in days if r["التاريخ"] == "2026-12-29")
@@ -36,6 +36,7 @@ if __name__ == "__main__":
         for p in ("تيك توك", "يوتيوب Shorts", "إنستجرام", "فيسبوك"):
             new.append({"اليوم": str(base + (dt.date.fromisoformat(date) - dt.date(2026, 12, 29)).days), "التاريخ": date, "الساعة_القاهرة": hour,
                         "الساعة_الكويت": "14:00" if hour == "13:00" else "22:00", "المنصة": p, "رقم_الريل": n, "الريل": C[n][0],
-                        "عنوان_يوتيوب": f"{C[n][4]} | سيبهالي #Shorts" if p.startswith("يوتيوب") else "", "الكابشن": caption(n, p), "علامة_AI_على_البوست": "نعم"})
+                        "عنوان_يوتيوب": f"{C[n][4]} | سيبهالي #Shorts" if p.startswith("يوتيوب") else "", "الكابشن": caption(n, p, C), "علامة_AI_على_البوست": "نعم"})
     rows[i1:i1] = new      # الصفوف القديمة مابتتحركش
     w = csv.DictWriter(open(f, "w", encoding="utf-8-sig", newline=""), fieldnames=cols); w.writeheader(); w.writerows(rows); print("صفوف جديدة", len(new))
+if __name__ == "__main__": main(sys.argv[1])

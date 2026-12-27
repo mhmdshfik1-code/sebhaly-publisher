@@ -3,6 +3,7 @@ name: voice
 # والمخرجات بتترفع في voice/out/<الاسم>/ على نفس البرانش. المفتاح Secret اسمه GEMINI_API_KEY (مايتكتبش في أي ملف).
 on:
   push:
+    branches-ignore: [main]      # الدمج في main مايعيدش تسجيل سطور اتسجلت خلاص (الحد اليومي قليل)
     paths: ["voice/scripts/**.txt"]
   workflow_dispatch:
     inputs:

@@ -6,7 +6,7 @@ HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE);
 sys.path[:0] = [PF + "مظلة/ريلز", os.path.join(ROOT, "daily_reels"), os.path.join(ROOT, "winners_reels")]
 f = os.path.join(HERE, "timelines.json"); T = json.load(open(f, encoding="utf-8")) if os.path.exists(f) else {}
 import make_umbrella_reels as U
-for mod in ("make_daily_reels", "make_6xx"):
+for mod in ("make_daily_reels", "week2", "make_6xx"):
     try: __import__(mod)
     except Exception as e: print("تخطّي", mod, type(e).__name__, e)
 specs = dict(U.R)

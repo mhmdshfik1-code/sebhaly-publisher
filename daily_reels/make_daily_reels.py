@@ -155,14 +155,21 @@ CHATS[514] = dict(n=514, cat="فريلانسرز", who="العميل", bg=TEAL, 
   msgs=[(0, "تعديل بسيط بس", False), (2.6, "كبّر اللوجو", False), (3.8, "لأ صغّره", False), (5.2, "رجّعه زي الأول", False)], punch=(6.9, "النسخة رقم 20"),
   end=GIFT("رد جاهز على «تعديل بسيط»"),
   sfx=[("م:بونك", 2.6, -6, "بونك"), ("بوب", 3.8, -12, "بوب"), ("م:صفعة", 6.9, -6, "صفعة")], why=[("كبّر", "أول تعديل"), ("صغّره", "رسالة"), ("النسخة", "الضربة")])
+THUMB = "صباع"      # رسالة بترسم 👍 (الخط مافيهوش إيموجي)
+def thumb(d, cx, cy, s=1.0):
+    c = (255, 205, 90); d.rounded_rectangle((cx - 8 * s, cy - 8 * s, cx + 40 * s, cy + 36 * s), int(10 * s), fill=c, outline=INK, width=int(4 * s))
+    d.polygon([(cx - 6 * s, cy + 2 * s), (cx + 6 * s, cy - 42 * s), (cx + 24 * s, cy - 38 * s), (cx + 18 * s, cy + 2 * s)], fill=c, outline=INK); d.rounded_rectangle((cx - 34 * s, cy - 4 * s, cx - 12 * s, cy + 36 * s), int(5 * s), fill=(80, 130, 220), outline=INK, width=int(4 * s))
 def chat_frame(S, im, d, t):
     bg(im, S["bg"]); progress(d, t / 11.0)
-    for i, l in enumerate(S["hook"]): txt(d, (CX, 395 + i * 105), l, min(84, 84 * 640 / max(1, d.textlength(l, font=F(84), direction="rtl", language="ar"))), YEL if i else WHITE, INK, sw=10)
+    for i, l in enumerate(S["hook"]): txt(d, (CX, 401 + i * 105), l, min(84, 84 * 640 / max(1, d.textlength(l, font=F(84), direction="rtl", language="ar"))), YEL if i else WHITE, INK, sw=10)
     card(d, (150, 590, 840, 1250), fill=(28, 34, 52), r=44); d.rounded_rectangle((150, 590, 840, 680), 44, fill=(44, 52, 78)); txt(d, (CX, 635), S["who"], 40, WHITE, INK, sw=0)
     for i, (t0, m, me) in enumerate(S["msgs"]):
         nxt = t0 - .8 <= t < t0 and i and not me
         if nxt: pill(d, 225, 760 + i * 125, "." * (1 + int(t * 5) % 3), 44, INK, CHAT, rtl=False)
         k = 1.0 if t0 == 0 else pop(t, t0)
+        if m is THUMB:
+            if k > .02: d.rounded_rectangle((178, 700 + i * 125, 178 + 130 * k, 820 + i * 125), 30, fill=CHAT); thumb(d, 178 + 65 * k, 762 + i * 125, 1.15 * k)
+            continue
         hw = d.textlength(m, font=F(46), direction="rtl", language="ar") / 2 + 24      # الفقاعة لازقة في ناحيتها جوه الشات
         if k > .02: pill(d, 812 - hw if me else 178 + hw, 760 + i * 125, m, 46, INK, ME if me else CHAT, k=k, pad=24)
     t0, p = S["punch"]
