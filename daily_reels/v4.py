@@ -29,7 +29,7 @@ def voice_line(i):
     return hit[:2]
 
 need = lambda s: max(1.0, .3 * len(s.split()) + .1) + .08      # أقل وقت علشان النص يتقري (نفس حد الفحص)
-SHOW = {"عمر": "عُمَر", "روح": "روّح", "ردت": "ردّت", "غير": "غيّر", "نزل": "نزّل", "صور": "صوّر", "يكبر": "يكبّر", "يصغره": "يصغّره", "تلون": "تلوّن"}      # كلمات بتتقري غلط من غير الشدّة
+SHOW = {"عمر": "عُمَر", "روح": "روّح", "ردت": "ردّت", "غير": "غيّر", "نزل": "نزّل", "صور": "صوّر", "يكبر": "يكبّر", "يصغره": "يصغّره", "تلون": "تلوّن", "لونت": "لوّنت", "أجازة": "إجازة", "جدا": "جداً"}      # كلمات بتتقري غلط من غير الشدّة
 def clean(s):      # الكابشن من غير تشكيل، واسم عُمَر بس بتشكيله
     s = re.sub(r"[\u064b-\u0652]", "", s)
     for a, b in SHOW.items(): s = re.sub(rf"(?<!\w)(و?){a}(?!\w)", rf"\g<1>{b}", s)
@@ -102,8 +102,10 @@ def make_v4(n, OUT):
             else: reads.append((L.parts[0], nx - s))
         sfx += [(path(nm), at, db) for nm, at, db, _ in cardsfx] + [(MEM + "بلوب", c, -16) for c in cues[1:] if not any(abs(c - x[1]) < .2 for x in cardsfx)]
     else:
-        D = [d0] + [max(.15 + L.dur + hero_pad, .15 + L.cut + need(L.parts[-1])) for L in body]; T0 = [0, D[0], D[0] + D[1]]
-        total = e0 = sum(D); end_len = max(2.5, .18 + E.dur + .5, .7 + need(S["end"][-1][2])); TOTAL = total + end_len
+        D = [d0] + [max(.15 + L.dur + hero_pad, .15 + L.cut + need(L.parts[-1])) for L in body]
+        end_len = max(2.5, .18 + E.dur + .5, .7 + need(S["end"][-1][2]))
+        short = max(0, 10.4 - sum(D) - end_len) / 2; D[1] += short; D[2] += short      # الحد الأدنى للمدة 10 ث
+        T0 = [0, D[0], D[0] + D[1]]; total = e0 = sum(D); TOTAL = total + end_len
         voice += [(L, T0[i + 1] + .15) for i, L in enumerate(body)]
         cardsfx = []; old = [3.0, 2.9, 2.9]
         for nm, (si, at), db, c in S["sfx"]:
