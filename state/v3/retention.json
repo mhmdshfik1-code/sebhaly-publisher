@@ -1,5 +1,5 @@
 {
- "at": "2026-12-25T00:53:38.234285+02:00",
+ "at": "2026-12-27T11:24:45.889321+02:00",
  "youtube": [],
  "tiktok": [
   {
@@ -42,8 +42,8 @@
    "reel": "15",
    "when": "2026-12-15",
    "views": 297.0,
-   "avg_s": 2.44,
-   "said": "مشهد 2",
+   "avg_s": 1.74,
+   "said": "مشهد 1",
    "narrator_at": null,
    "narrator_heard": null
   },
@@ -51,7 +51,7 @@
    "reel": "20",
    "when": "2026-12-15",
    "views": 234.0,
-   "avg_s": 1.39,
+   "avg_s": 1.18,
    "said": "مشهد 1",
    "narrator_at": null,
    "narrator_heard": null
@@ -60,7 +60,7 @@
    "reel": "401",
    "when": "2026-12-16",
    "views": 185.0,
-   "avg_s": 1.21,
+   "avg_s": 0.96,
    "said": "ليه محدش بيرد على الـ CV بتاعك؟",
    "narrator_at": null,
    "narrator_heard": null
@@ -69,7 +69,7 @@
    "reel": "22",
    "when": "2026-12-16",
    "views": 349.0,
-   "avg_s": 1.8,
+   "avg_s": 1.42,
    "said": "مشهد 1",
    "narrator_at": null,
    "narrator_heard": null
@@ -77,8 +77,8 @@
   {
    "reel": "19",
    "when": "2026-12-17",
-   "views": 224.0,
-   "avg_s": 1.55,
+   "views": 225.0,
+   "avg_s": 1.31,
    "said": "مشهد 1",
    "narrator_at": null,
    "narrator_heard": null
@@ -87,7 +87,7 @@
    "reel": "402",
    "when": "2026-12-17",
    "views": 133.0,
-   "avg_s": 1.07,
+   "avg_s": 0.82,
    "said": null,
    "narrator_at": null,
    "narrator_heard": null
@@ -95,8 +95,8 @@
   {
    "reel": "21",
    "when": "2026-12-18",
-   "views": 246.0,
-   "avg_s": 1.21,
+   "views": 256.0,
+   "avg_s": 1.2,
    "said": "مشهد 1",
    "narrator_at": null,
    "narrator_heard": null
@@ -131,8 +131,8 @@
   {
    "reel": "25",
    "when": "2026-12-20",
-   "views": 126.0,
-   "avg_s": 1.48,
+   "views": 128.0,
+   "avg_s": 1.51,
    "said": "مشهد 1",
    "narrator_at": null,
    "narrator_heard": null
@@ -154,9 +154,45 @@
    "said": "مشهد 1",
    "narrator_at": null,
    "narrator_heard": null
+  },
+  {
+   "reel": "601",
+   "when": "2026-12-22",
+   "views": 130.0,
+   "avg_s": 1.24,
+   "said": "الحكم: الجملة دي تتشال من الـ CV",
+   "narrator_at": null,
+   "narrator_heard": null
+  },
+  {
+   "reel": "602",
+   "when": "2026-12-22",
+   "views": 235.0,
+   "avg_s": 1.72,
+   "said": "بتبدأ بـ «إلى من يهمه الأمر»؟ يبقى انت متهم",
+   "narrator_at": null,
+   "narrator_heard": null
+  },
+  {
+   "reel": "603",
+   "when": "2026-12-23",
+   "views": 424.0,
+   "avg_s": 1.6,
+   "said": "الاستئناف: عُمَر رجع المحكمة",
+   "narrator_at": null,
+   "narrator_heard": null
+  },
+  {
+   "reel": "505",
+   "when": "2026-12-23",
+   "views": 129.0,
+   "avg_s": 1.56,
+   "said": "عميل: ممكن تجربة ببلاش الأول؟",
+   "narrator_at": 6.1,
+   "narrator_heard": false
   }
  ],
  "youtube_error": "403 YouTube Analytics API has not been used in project 480573246727 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/y",
  "tiktok_median_avg_s": 1.56,
- "narrator_never_heard": "2 من 2"
+ "narrator_never_heard": "3 من 3"
 }
