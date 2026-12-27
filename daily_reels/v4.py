@@ -114,7 +114,7 @@ def make_v4(n, OUT):
                 if si: still_cap(d, t, body[si - 1], .15)
                 else: hook2(d, 1.0, *S["hook"])
                 for nm, s_, at, db, c in cardsfx:
-                    if c and s_ == si and at - .02 <= t <= at + .9: pill(d, CX, 1172 if si == 0 else 478, f"صوت: {c}", 28, INK, YEL, k=pop(t, at, .15), pad=14)
+                    if c and s_ == si and at - .02 <= t <= at + .9: pill(d, CX, 1172 if si == 0 else 464, f"صوت: {c}", 24, INK, YEL, k=pop(t, at, .15), pad=14)
             return fn
         SC = [(mk(i), D[i], []) for i in range(3)]
         for i, L in enumerate(body):
