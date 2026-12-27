@@ -64,6 +64,19 @@ ck("الصوت مايقطّعش (peak ≤ −0.5 dB)", mx <= -0.5, f"{mx} dB")
 sd = sh(["ffmpeg", "-v", "info", "-i", V, "-af", "silencedetect=noise=-45dB:d=1.5", "-f", "null", "-"])
 sil = re.findall(r"silence_duration: ([\d.]+)", sd)
 ck("مافيش سكوت أطول من 1.5 ث", not sil, str(sil))
+# ملاحظة محمد 2026-12-27: الراوي على طول الريل والنص يفضل لحد ما يتقري. إجباري لأي ريل بينزل من 30/12/2026.
+_dates = [r["التاريخ"] for r in csv.DictReader(open(SCHED, encoding="utf-8-sig")) if r["رقم_الريل"] == str(N) and r["التاريخ"]]
+if not _dates or max(_dates) >= "2026-12-30":
+    seg = (g.get("narrator") or {}).get("segments") or []; edges = [0.0] + [x for s_ in seg for x in s_] + [dur]
+    hole = max((b - a for a, b in zip(edges[0::2], edges[1::2])), default=dur); talk = sum(b - a for a, b in seg)
+    ck("الراوي بيتكلم على طول الريل (≥ 60٪ ومافيش فجوة > 1.3 ث)", seg and talk / dur >= .6 and hole <= 1.3, f"{talk / dur * 100:.0f}٪، أطول فجوة {hole:.1f} ث")
+    import array as _a, math as _m
+    pc = _a.array("h", subprocess.run(["ffmpeg", "-v", "error", "-i", V, "-ac", "1", "-ar", "8000", "-f", "s16le", "-"], capture_output=True).stdout)
+    lv_ = [20 * _m.log10(max(1, _m.sqrt(sum(x * x for x in pc[k:k + 4000]) / 4000)) / 32768) for k in range(0, len(pc) - 3999, 4000)]
+    loud = sum(v > -30 for v in lv_) / max(1, len(lv_))
+    ck("الصوت مسموع فعلاً في ≥ 75٪ من الريل (نص ثانية نص ثانية، > −30 dB)", loud >= .75, f"{loud * 100:.0f}٪")
+    fast = [f"{t} ({x} ث)" for t, x in g.get("reading", []) if x < max(1.0, .3 * len(t.split()) + .1)]
+    ck("كل نص ظاهر وقت كفاية يتقري (≥ 0.3 ث للكلمة)", g.get("reading") and not fast, str(fast))
 # أول ثانية: مافيش سكوت (طلب ثريد المشاهدات 2026-11-30: الاحتفاظ بيقع في أول ثانية). نوافذ 50ms، سكوت = أقل من −45 dB.
 import array, math
 raw = subprocess.run(["ffmpeg", "-v", "error", "-t", "1.0", "-i", V, "-ac", "1", "-ar", "8000", "-f", "s16le", "-"], capture_output=True).stdout
