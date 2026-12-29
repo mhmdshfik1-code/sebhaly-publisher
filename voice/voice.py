@@ -97,6 +97,20 @@ def compare(script_line, heard_line):
     return bad
 
 
+def realign(rows, heard):
+    """الودن ساعات بتقسم الجملة الطويلة على سطرين: نقسم نفس الكلام المسموع على سطور السكريبت (من غير ما نغيّر ولا كلمة)، والمقارنة بعدها بنفس الشدة."""
+    W = " ".join(heard).split(); n, H = len(rows), len(W); S = [[soft(w) for w in words(t)] for _, t in rows]
+    hw = [soft("".join(words(w))) if words(w) else "" for w in W]
+    if H < n: return heard
+    best = {(0, 0): (0.0, [])}
+    for i in range(n):
+        for j in range(i + 1, H - (n - i - 1) + 1):
+            c = [(best[(i, k)][0] + 2 * sum(b.size for b in difflib.SequenceMatcher(None, S[i], hw[k:j], autojunk=False).get_matching_blocks()) - abs(len(S[i]) - (j - k)) * .1, k)
+                 for k in range(max(i, j - len(S[i]) - 4), j) if (i, k) in best]
+            if c: v, k = max(c); best[(i + 1, j)] = (v, best[(i, k)][1] + [" ".join(W[k:j])])
+    return best[(n, H)][1] if (n, H) in best else heard
+
+
 def whisper_split(mp3, rows, outdir):
     import numpy as np, sherpa_onnx
     lines = [t for _, t in rows]; n = len(lines)
@@ -117,16 +131,21 @@ def whisper_split(mp3, rows, outdir):
         return s.result.text
 
     def sim(t, l): return difflib.SequenceMatcher(None, norm(t), norm(l)).ratio()
+    pace = sum(len(norm(l)) for l in lines) / dur      # حروف/ث في التسجيل كله
+    def odd(li, a, e): return abs(np.log(max(.05, cuts[e] - cuts[a]) * pace / max(1, len(norm(lines[li])))))      # القطعة أقصر/أطول من كلامها = قطع غلط (Whisper لوحده غلط في 513 و514)
 
     @functools.lru_cache(None)
     def dp(li, ci):
         if li == n: return (0.0, ()) if ci == C else (-1e9, ())
         best = (-1e9, ())
         for cj in range(ci + 1, min(C - (n - li - 1), ci + 4) + 1):
-            r = dp(li + 1, cj); v = sim(txt(ci, cj), lines[li]) + r[0]
+            if odd(li, ci, cj) > 1.1: continue      # مستحيل بالطول: مانضيّعش عليها وقت Whisper
+            r = dp(li + 1, cj)
+            if r[0] < -1e8: continue
+            v = sim(txt(ci, cj), lines[li]) - .5 * odd(li, ci, cj) + r[0]
             if v > best[0]: best = (v, (cj,) + r[1])
         return best
-    if C < n: return [{"error": f"السكتات {C} أقل من السطور {n}"}] * n
+    if C < n or dp(0, 0)[0] < -1e8: return [{"error": f"السكتات {C} مش راكبة على السطور {n}"}] * n
     b = [0] + list(dp(0, 0)[1]); res = []
     os.makedirs(outdir, exist_ok=True)
     for k, (id_, line) in enumerate(rows):
@@ -134,7 +153,7 @@ def whisper_split(mp3, rows, outdir):
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", mp3, "-ss", f"{a:.3f}", "-to", f"{e:.3f}", "-af",
                         "silenceremove=start_periods=1:start_threshold=-40dB,areverse,silenceremove=start_periods=1:start_threshold=-40dB,areverse",
                         "-ar", "24000", "-ac", "1", f"{outdir}/{id_}.wav"], check=True)
-        res.append({"start": round(a, 2), "end": round(e, 2), "whisper": txt(b[k], b[k + 1]), "whisper_pct": round(sim(txt(b[k], b[k + 1]), line) * 100)})
+        res.append({"start": round(a, 2), "end": round(e, 2), "whisper": txt(b[k], b[k + 1]), "whisper_pct": round(sim(txt(b[k], b[k + 1]), line) * 100), "cut_ok": bool(odd(k, b[k], b[k + 1]) < .5 and sim(txt(b[k], b[k + 1]), line) >= .55)})
     return res
 
 
@@ -150,13 +169,14 @@ def main(path):
     else: rep["tts_model"] = tts(rows, mp3)
     rep["ear_model"], heard = ear(mp3)
     heard = [h.strip() for h in heard if h.strip()]
+    if heard and len(heard) != len(rows): heard = realign(rows, heard)
     try: wh = whisper_split(mp3, rows, f"{out}/lines")
     except Exception as e: wh = [{"error": str(e)[:200]}] * len(rows)  # noqa
     ok_all = len(heard) == len(rows)
     for k, (id_, t) in enumerate(rows):
         h = heard[k] if k < len(heard) else ""
         bad = compare(t, h) if ok_all else [{"script": t, "heard": "عدد السطور المسموعة مختلف: " + " / ".join(heard)}]
-        rep["lines"].append({"id": id_, "script": t, "heard": h, "word_errors": bad, "ok": not bad, **wh[k]})
+        rep["lines"].append({"id": id_, "script": t, "heard": h, "word_errors": bad, "ok": not bad and wh[k].get("cut_ok", False), **wh[k]})
     rep["pass"] = all(l["ok"] for l in rep["lines"])
     json.dump(rep, open(f"{out}/report.json", "w"), ensure_ascii=False, indent=1)
     md = [f"# فحص صوت {name} — {'ناجح' if rep['pass'] else 'فيه سطور واقعة'}", f"الراوي {VOICE} · TTS {rep['tts_model']} · الودن {rep['ear_model']}", "",
