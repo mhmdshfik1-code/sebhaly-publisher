@@ -7,7 +7,7 @@ python3 daily_reels/v4.py <out_dir> <أرقام>
 السطور في voice/scripts/v4_*.txt: رقم الريل + 1 موقف، 2 ضربة، 3 تكملة، 9 نهاية. الهوك هو السطر القديم برقم الريل نفسه."""
 import glob, json, os, re, subprocess, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE); sys.path.insert(0, HERE)
-import make_daily_reels as M, week2
+import make_daily_reels as M, week2, cv_v4
 from make_daily_reels import *
 import make_umbrella_reels_voice as W
 K = U.K; MEM = "../ميمز/"; VS = .12; GAP = .28
