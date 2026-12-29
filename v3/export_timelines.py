@@ -5,6 +5,8 @@ import glob, json, os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE); PF = "/mnt/project-files/"
 sys.path[:0] = [PF + "مظلة/ريلز", os.path.join(ROOT, "daily_reels"), os.path.join(ROOT, "winners_reels")]
 f = os.path.join(HERE, "timelines.json"); T = json.load(open(f, encoding="utf-8")) if os.path.exists(f) else {}
+sys.path.insert(0, os.path.join(HERE, "reviewer"))
+from score_v3 import coverage
 import make_umbrella_reels as U
 for mod in ("make_daily_reels", "week2", "make_6xx"):
     try: __import__(mod)
@@ -34,7 +36,7 @@ for g in sys.argv[1:] or glob.glob(PF + "مظلة/ريلز/فيديوهات_بص
     if v: e["narrator_at"], e["narrator"] = round(v[0], 2), j["narrator"]["line"]
     if j.get("v4"):
         bare = lambda x: re.sub(r"[\u064b-\u0652]", "", x)
-        e["v4"] = e["exact"] = True; e["cues"] = [[0.0, j["hook"]]] + [[a, bare(l)] for (a, _), l in zip(j["narrator"]["segments"][1:], j["narrator"]["lines"][1:])]
+        e["v4"] = e["exact"] = True; e.update(coverage(j["narrator"]["segments"], j["duration"])); e["cues"] = [[0.0, j["hook"]]] + [[a, bare(l)] for (a, _), l in zip(j["narrator"]["segments"][1:], j["narrator"]["lines"][1:])]
     if "cues" not in e:
         hk = j.get("hook"); e["cues"] = [[round(s, 2), (hk if hk and i == 0 else f"مشهد {i + 1}")] for i, s in enumerate(j.get("starts") or [0])]; e["exact"] = False
 for n, h, dur in (("401", "ليه محدش بيرد على الـ CV بتاعك؟", None), ("403", "اترفض 47 مرة وأخيراً عرف السبب", None), ("404", "قدّم على 200 وظيفة في يوم واحد", 10.4)):

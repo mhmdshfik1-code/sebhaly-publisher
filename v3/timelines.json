@@ -811,7 +811,7 @@
 "duration": 10.4
 },
 "405": {
-"template": "قديم",
+"template": "مظلة",
 "duration": 12.5,
 "narrator_at": 0.12,
 "narrator": "كَتَبْت خِبْرَة عَشَر سِنين، وانت لِسَّه مِتْخَرَّج؟",
@@ -834,10 +834,12 @@
 10.01,
 "إيه أغرب جملة قريتها في سيرة ذاتية؟"
 ]
-]
+],
+"voice_talk": 0.78,
+"voice_gap": 0.8
 },
 "406": {
-"template": "قديم",
+"template": "مظلة",
 "duration": 12.8,
 "narrator_at": 0.12,
 "narrator": "نِسيت تِغَيَّر اسْم الشِّرْكَة في خِطاب التَّقْديم؟",
@@ -860,7 +862,9 @@
 9.98,
 "إيه أغرب غلطة بعتها في إيميل رسمي؟"
 ]
-]
+],
+"voice_talk": 0.76,
+"voice_gap": 0.8
 },
 "501": {
 "cues": [
@@ -1216,7 +1220,9 @@
 "exact": true,
 "narrator_at": 0.12,
 "narrator": "الامْتِحان بُكْرَه وانت تايِه؟",
-"v4": true
+"v4": true,
+"voice_talk": 0.79,
+"voice_gap": 0.8
 },
 "512": {
 "cues": [
@@ -1242,7 +1248,9 @@
 "exact": true,
 "narrator_at": 0.12,
 "narrator": "زُبونَك بِيِسْأَل بِكام وبْيِمْشي؟",
-"v4": true
+"v4": true,
+"voice_talk": 0.76,
+"voice_gap": 0.8
 },
 "513": {
 "cues": [
@@ -1268,7 +1276,9 @@
 "exact": true,
 "narrator_at": 0.12,
 "narrator": "دَرَجات فَصْلَك في وَرَقَة واحْدَة.",
-"v4": true
+"v4": true,
+"voice_talk": 0.8,
+"voice_gap": 0.8
 },
 "514": {
 "template": "شات",
@@ -1298,7 +1308,9 @@
 ]
 ],
 "exact": true,
-"v4": true
+"v4": true,
+"voice_talk": 0.79,
+"voice_gap": 0.8
 },
 "515": {
 "cues": [
@@ -1324,7 +1336,9 @@
 "exact": true,
 "narrator_at": 0.12,
 "narrator": "ضَيَّعوا يومَك في اجْتِماع؟",
-"v4": true
+"v4": true,
+"voice_talk": 0.71,
+"voice_gap": 0.9
 },
 "516": {
 "cues": [
@@ -1350,7 +1364,9 @@
 "exact": true,
 "narrator_at": 0.12,
 "narrator": "الجَدْوَل خَد مِنَّك اليوم كُلُّه؟",
-"v4": true
+"v4": true,
+"voice_talk": 0.77,
+"voice_gap": 0.8
 },
 "517": {
 "cues": [
@@ -1376,7 +1392,9 @@
 "exact": true,
 "narrator_at": 0.12,
 "narrator": "البُن خِلِص وانت مِش عارِف؟",
-"v4": true
+"v4": true,
+"voice_talk": 0.78,
+"voice_gap": 0.8
 },
 "518": {
 "cues": [
@@ -1402,7 +1420,9 @@
 "exact": true,
 "narrator_at": 0.12,
 "narrator": "شُغْلَك كُلُّه في دِماغ واحِد؟",
-"v4": true
+"v4": true,
+"voice_talk": 0.78,
+"voice_gap": 0.8
 },
 "520": {
 "cues": [
@@ -1428,7 +1448,9 @@
 "exact": true,
 "narrator_at": 0.12,
 "narrator": "بِتْعيد نَفْس الشَّرْح خَمَس مَرَّات؟",
-"v4": true
+"v4": true,
+"voice_talk": 0.8,
+"voice_gap": 0.8
 },
 "601": {
 "cues": [
@@ -1522,6 +1544,70 @@
 "duration": 11.0,
 "template": "مظلة",
 "exact": true
+},
+"611": {
+"cues": [
+[
+0.0,
+"رسالتك للجروب محدش بيقراها؟"
+]
+],
+"duration": 12.066666666666666,
+"template": "مظلة",
+"exact": false,
+"narrator_at": 0.12,
+"narrator": "رِسالْتَك لِلْجروب مَحَدِّش بِيِقْراها؟",
+"v4": true,
+"voice_talk": 0.71,
+"voice_gap": 1.0
+},
+"612": {
+"cues": [
+[
+0.0,
+"بتنزل السوبرماركت ترجع بإيه؟"
+]
+],
+"duration": 12.8,
+"template": "مظلة",
+"exact": false,
+"narrator_at": 0.12,
+"narrator": "بِتِنْزِل السّوبَرْماركِت تِرْجَع بِإيه؟",
+"v4": true,
+"voice_talk": 0.75,
+"voice_gap": 1.0
+},
+"613": {
+"cues": [
+[
+0.0,
+"الأكل بيتحرق منك وانت على الموبايل؟"
+]
+],
+"duration": 13.133333333333333,
+"template": "شات",
+"exact": false,
+"narrator_at": 0.12,
+"narrator": "الأَكْل بِيِتْحِرِق مِنَّك وانْت عَلى المُوبايِل؟",
+"v4": true,
+"voice_talk": 0.8,
+"voice_gap": 0.8
+},
+"614": {
+"cues": [
+[
+0.0,
+"النت بيفصل عندك كل يوم الساعة 9؟"
+]
+],
+"duration": 13.7,
+"template": "شات",
+"exact": false,
+"narrator_at": 0.12,
+"narrator": "النِّت بِيِفْصِل كُل يوم السّاعَة تِسْعَة؟",
+"v4": true,
+"voice_talk": 0.78,
+"voice_gap": 1.0
 },
 "701": {
 "cues": [
@@ -1675,7 +1761,9 @@
 ]
 ],
 "exact": true,
-"v4": true
+"v4": true,
+"voice_talk": 0.82,
+"voice_gap": 0.8
 },
 "706": {
 "cues": [
@@ -1701,7 +1789,9 @@
 "exact": true,
 "narrator_at": 0.12,
 "narrator": "أَهْدافَك هي هي كُل سَنة.",
-"v4": true
+"v4": true,
+"voice_talk": 0.76,
+"voice_gap": 0.9
 },
 "707": {
 "cues": [
@@ -1727,7 +1817,9 @@
 "exact": true,
 "narrator_at": 0.12,
 "narrator": "بِتِصْحى بَعْد كام مِنَبِّه؟",
-"v4": true
+"v4": true,
+"voice_talk": 0.68,
+"voice_gap": 1.2
 },
 "708": {
 "cues": [
@@ -1757,7 +1849,9 @@
 "exact": true,
 "narrator_at": 0.12,
 "narrator": "بِتْدَوَّر على صورَة مِن ساعَة؟",
-"v4": true
+"v4": true,
+"voice_talk": 0.71,
+"voice_gap": 1.3
 },
 "709": {
 "cues": [
@@ -1783,7 +1877,9 @@
 "exact": true,
 "narrator_at": 0.12,
 "narrator": "بِتِفْتَح التَّلاجَة كُل شْوَيَّة؟",
-"v4": true
+"v4": true,
+"voice_talk": 0.68,
+"voice_gap": 1.0
 },
 "710": {
 "cues": [
@@ -1809,7 +1905,9 @@
 "exact": true,
 "narrator_at": 0.12,
 "narrator": "دورَك في الجَمْعِيَّة ضاع؟",
-"v4": true
+"v4": true,
+"voice_talk": 0.64,
+"voice_gap": 1.1
 },
 "801": {
 "cues": [
@@ -1835,7 +1933,9 @@
 "exact": true,
 "narrator_at": 0.12,
 "narrator": "صَوَّرْت تِسْعين صورَة، ونَزِّلْت المَهْزوزَة؟",
-"v4": true
+"v4": true,
+"voice_talk": 0.82,
+"voice_gap": 0.8
 },
 "802": {
 "cues": [
@@ -1865,7 +1965,9 @@
 "exact": true,
 "narrator_at": 0.12,
 "narrator": "كَتَبْت صَفْحَة، ورَد عليك بِصُباع؟",
-"v4": true
+"v4": true,
+"voice_talk": 0.76,
+"voice_gap": 1.0
 },
 "803": {
 "cues": [
@@ -1891,6 +1993,8 @@
 "exact": true,
 "narrator_at": 0.12,
 "narrator": "كِسِبْت الخِناقَة وانت لِوَحْدَك؟",
-"v4": true
+"v4": true,
+"voice_talk": 0.71,
+"voice_gap": 1.0
 }
 }
