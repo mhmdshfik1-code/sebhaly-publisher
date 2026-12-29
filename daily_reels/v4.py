@@ -7,7 +7,7 @@ python3 daily_reels/v4.py <out_dir> <أرقام>
 السطور في voice/scripts/v4_*.txt: رقم الريل + 1 موقف، 2 ضربة، 3 تكملة، 9 نهاية. الهوك هو السطر القديم برقم الريل نفسه."""
 import glob, json, os, re, subprocess, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE); sys.path.insert(0, HERE)
-import make_daily_reels as M, week2
+import make_daily_reels as M, week2, cv_v4
 from make_daily_reels import *
 import make_umbrella_reels_voice as W
 K = U.K; MEM = "../ميمز/"; VS = .12; GAP = .28
@@ -29,7 +29,7 @@ def voice_line(i):
     return hit[:2]
 
 need = lambda s: max(1.0, .3 * len(s.split()) + .1) + .08      # أقل وقت علشان النص يتقري (نفس حد الفحص)
-SHOW = {"عمر": "عُمَر", "روح": "روّح", "ردت": "ردّت", "غير": "غيّر", "نزل": "نزّل", "صور": "صوّر", "يكبر": "يكبّر", "يصغره": "يصغّره", "تلون": "تلوّن", "لونت": "لوّنت", "أجازة": "إجازة", "جدا": "جداً"}      # كلمات بتتقري غلط من غير الشدّة
+SHOW = {"عمر": "عُمَر", "روح": "روّح", "ردت": "ردّت", "غير": "غيّر", "نزل": "نزّل", "صور": "صوّر", "يكبر": "يكبّر", "يصغره": "يصغّره", "تلون": "تلوّن", "لونت": "لوّنت", "كمل": "كمّل", "أجازة": "إجازة", "جدا": "جداً"}      # كلمات بتتقري غلط من غير الشدّة
 def clean(s):      # الكابشن من غير تشكيل، واسم عُمَر بس بتشكيله
     s = re.sub(r"[\u064b-\u0652]", "", s)
     for a, b in SHOW.items(): s = re.sub(rf"(?<!\w)(و?){a}(?!\w)", rf"\g<1>{b}", s)
