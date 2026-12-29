@@ -2,6 +2,8 @@
 python3 winners_reels/specs_61x.py <فولدر الريلز اللي فيه gen.json> content/schedule.csv [أرقام]"""
 import csv, json, os, subprocess, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE); sys.path.insert(0, HERE); sys.path.insert(0, os.path.join(ROOT, "daily_reels"))
+sys.path.insert(0, os.path.join(ROOT, "v3", "reviewer"))
+from score_v3 import coverage
 import v4_61x, schedule_61x as S6
 import make_daily_reels as M
 from schedule_week1 import caption
@@ -16,7 +18,7 @@ bad = 0
 for n in sys.argv[3:] or ["611", "612", "613", "614"]:
     g = json.load(open(os.path.join(sys.argv[1], f"{n}.mp4.gen.json"), encoding="utf-8")); Sp = M.CHATS.get(int(n)) or M.R[int(n)]; i = order.index(n)
     spec = dict(reel=int(n), hook=" ".join(Sp["hook"]), narrator=g["narrator"]["line"], template=TPL.get(n, "مظلة"), title=S6.W.C[n][4], cover=COVER[n], ask="سؤال",
-                narrator_at=g["narrator"]["start"], narrator_end=g["narrator"]["end"], duration=g["duration"], captions={k: caption(n, v, S6.W.C) for k, v in P.items()},
+                narrator_at=g["narrator"]["start"], narrator_end=g["narrator"]["end"], **coverage(g["narrator"].get("segments"), g["duration"]), duration=g["duration"], captions={k: caption(n, v, S6.W.C) for k, v in P.items()},
                 previous_templates=[TPL.get(x, "مظلة") for x in order[max(0, i - 4):i]])
     f = os.path.join(ROOT, "v3", "specs", f"{n}.json"); json.dump(spec, open(f, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     r = json.loads(subprocess.run([sys.executable, os.path.join(ROOT, "v3", "reviewer", "score_v3.py"), "reel", f], capture_output=True, text=True).stdout)

@@ -20,4 +20,12 @@ assert "أكل مصري" in tags("x #سيبهالي #أكل_مصري") and "CV" 
 from v3.reviewer.score_v3 import speaks_to_viewer as sv
 for h in ("أهدافك هي هي كل سنة", "بتصحى بعد كام منبّه؟", "زبونك بيسأل بكام وبيمشي؟", "درجات فصلك في ورقة واحدة", "ضيّعوا يومك في اجتماع؟", "صوّرت المنتج 90 صورة؟"): assert sv(h), h
 for h in ("عُمَر فتح البنك الصبح", "المدير طلب اجتماع", "ماما بتسأل على الأكل", "كريم نزّل الصورة على الفيسبوك", "الشيك ضاع", "زياد ضحك", "", None): assert not sv(h), h
+from v3.reviewer.score_v3 import coverage, review
+import glob
+v4 = [[.12, 2.3], [2.7, 7.2], [7.8, 11.6], [12.1, 14.6]]; one = [[.12, 2.4]]
+assert coverage(v4, 15.1) == dict(voice_talk=.86, voice_gap=.6) and coverage(one, 11.0) == dict(voice_talk=.21, voice_gap=8.6) and coverage([], 11)["voice_talk"] == 0
+sp = json.load(open(os.path.join(ROOT, "v3", "specs", "705.json"), encoding="utf-8"))
+assert review({**sp, **coverage(v4, 15.1)})["ok"] and not review({**sp, **coverage(one, 11.0)})["ok"]       # راوي للهوك بس = مرفوض
+assert not review({k: v for k, v in sp.items() if k != "voice_talk"})["ok"]                                   # من غير قياس = مرفوض
+assert all(review(json.load(open(f, encoding="utf-8")))["ok"] for f in glob.glob(os.path.join(ROOT, "v3", "specs", "*.json")))
 print("OK")
