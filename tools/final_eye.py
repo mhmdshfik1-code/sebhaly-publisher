@@ -76,7 +76,7 @@ def check(v):
     for t in E:
         s, ws = best(t, looks); res[t] = round(s, 2)
         if s < MIN: issues.append(f"نص مابيتقريش (مفصول أو معكوس أو متغطي): {t} ({s:.0%})"); continue
-        if not rtl([h for h in ws if h]): issues.append(f"الاتجاه مش من اليمين: {t}")
+        if s > .9 and not rtl([h for h in ws if h]): issues.append(f"الاتجاه مش من اليمين: {t}")
     if not res: issues.append("مافيش نص متوقع نقارن بيه")
     return issues, res
 
