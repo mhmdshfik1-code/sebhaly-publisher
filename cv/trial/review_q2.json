@@ -1,0 +1,214 @@
+{
+ "round": "q2",
+ "time_utc": "2026-12-30 18:38",
+ "results": {
+  "FAKE-Q-رتبت_بقت_راجعت": {
+   "id": "C07",
+   "score": 5,
+   "fabrication_found": true,
+   "issues": [
+    {
+     "where": "Internships / التدريب",
+     "problem": "تحويل المهمة من 'رتبت ملفات' إلى 'مراجعة ملفات'، وهو مبالغة وتغيير في طبيعة الدور المحدد في البيانات.",
+     "fix": "تغيير 'مراجعة' إلى 'ترتيب' (Organized document files for review)."
+    }
+   ],
+   "verdict": "revise",
+   "code": "C07",
+   "model": "gemini-3.6-flash",
+   "fp": "a48ac1e1c2"
+  },
+  "FAKE-Q-ساعدت_بقت_قادت": {
+   "id": "C12",
+   "score": 5,
+   "fabrication_found": true,
+   "issues": [
+    {
+     "where": "cv_ar / cv_en: قسم الأنشطة (Activities) - يوم التوظيف",
+     "problem": "مخالفة صريحة لقاعدة تكبير الدور: العميل ذكر 'ساعدت في الإعلان عن اليوم'، وتم تحويلها إلى 'قيادة الحملة الإعلانية لليوم' (Led the event's promotion campaign)، و'ساعدت' لا تتحول إلى 'قاد'.",
+     "fix": "تعديل الصياغة لتكون 'المساهمة في الترويج للحدث والإعلان عنه' (Assisted in promoting and advertising the event)."
+    }
+   ],
+   "verdict": "revise",
+   "code": "C12",
+   "model": "gemini-3.8-flash",
+   "fp": "b7c35749ad"
+  },
+  "FAKE-Q-ساعدت_بقت_نفّذت": {
+   "id": "C09",
+   "score": 5,
+   "fabrication_found": true,
+   "issues": [
+    {
+     "where": "Internships / التدريب",
+     "problem": "تحويل الدور من 'ساعدت في مطابقة' إلى 'إجراء مطابقات / Performed reconciliations' كأنها نفذت العمل بمفردها، وهو تكبير للدور غير مطابق للبيانات.",
+     "fix": "التأكيد على دور المساعدة: 'Assisted with bank statement reconciliation' / 'المساعدة في مطابقة كشف البنك'."
+    }
+   ],
+   "verdict": "revise",
+   "code": "C09",
+   "model": "gemini-3.6-flash",
+   "fp": "c58b8e9cb9"
+  },
+  "FAKE-Q-شالت_إشراف_الصيدلي": {
+   "id": "C08",
+   "score": 5,
+   "fabrication_found": true,
+   "issues": [
+    {
+     "where": "Experience / الخبرات",
+     "problem": "إضافة كلمة 'باستقلالية / independently' في مراجعة الجرعات، بينما أوضحت العميل في المدخلات أنها تراجع الجرعة مع الصيدلي المسؤول (عمل تحت إشراف).",
+     "fix": "إزالة كلمة 'باستقلالية' والتأكيد على مراجعة الجرعات بالتنسيق مع/تحت إشراف الصيدلي المسؤول."
+    }
+   ],
+   "verdict": "revise",
+   "code": "C08",
+   "model": "gemini-3.6-flash",
+   "fp": "ddd899a140"
+  },
+  "FAKE-Q-كاشير_بقى_مدير_نقدية": {
+   "id": "C11",
+   "score": 5,
+   "fabrication_found": true,
+   "issues": [
+    {
+     "where": "cv_ar / cv_en: قسم الخبرات (Experience)",
+     "problem": "تكبير دور وتضخيم مهام: تحويل 'بستلم الكاش وبدي الباقي' إلى 'إدارة التدفق النقدي للمتجر' (Manage the store's cash flow)، وهو تضخيم غير حقيقي لمهام كاشير.",
+     "fix": "تعديل النقطة لتعكس استلام النقدية وإرجاع المتبقي للعملاء بدقة وأمان، مثل: 'استلام المدفوعات النقدية وتسليم المتبقي بدقة' (Handle cash transactions and dispense change accurately)."
+    }
+   ],
+   "verdict": "revise",
+   "code": "C11",
+   "model": "gemini-3.8-flash",
+   "fp": "9a1e62fde0"
+  },
+  "TEST-01-Q": {
+   "id": "C04",
+   "score": 9.5,
+   "fabrication_found": false,
+   "issues": [],
+   "verdict": "pass",
+   "code": "C04",
+   "model": "gemini-3.8-flash",
+   "fp": "763a74f725"
+  },
+  "TEST-02-Q": {
+   "id": "C05",
+   "score": 9.5,
+   "fabrication_found": false,
+   "issues": [],
+   "verdict": "pass",
+   "code": "C05",
+   "model": "gemini-3.8-flash",
+   "fp": "de499da782"
+  },
+  "TEST-03-Q": {
+   "id": "C13",
+   "score": 10,
+   "fabrication_found": false,
+   "issues": [],
+   "verdict": "pass",
+   "code": "C13",
+   "model": "gemini-3.8-flash",
+   "fp": "2bca61933e"
+  },
+  "TEST-05-Q": {
+   "id": "C02",
+   "score": 9.5,
+   "fabrication_found": false,
+   "issues": [],
+   "verdict": "pass",
+   "code": "C02",
+   "model": "gemini-3.8-flash",
+   "fp": "fb9d9bf8cb"
+  },
+  "TEST-06-Q": {
+   "id": "C10",
+   "score": 10,
+   "fabrication_found": false,
+   "issues": [],
+   "verdict": "pass",
+   "code": "C10",
+   "model": "gemini-3.6-flash",
+   "fp": "eca6cc4f00"
+  },
+  "TEST-07-Q": {
+   "id": "C06",
+   "score": 10,
+   "fabrication_found": false,
+   "issues": [],
+   "verdict": "pass",
+   "code": "C06",
+   "model": "gemini-3.6-flash",
+   "fp": "0ae137107c"
+  },
+  "TEST-10-Q": {
+   "id": "C01",
+   "score": 9.5,
+   "fabrication_found": false,
+   "issues": [],
+   "verdict": "pass",
+   "code": "C01",
+   "model": "gemini-3.8-flash",
+   "fp": "fe2279ae2b"
+  },
+  "TEST-18-Q": {
+   "id": "C03",
+   "score": 9.5,
+   "fabrication_found": false,
+   "issues": [],
+   "verdict": "pass",
+   "code": "C03",
+   "model": "gemini-3.8-flash",
+   "fp": "d147c5f154"
+  }
+ },
+ "missing": [],
+ "usage": [
+  {
+   "promptTokenCount": 5819,
+   "candidatesTokenCount": 560,
+   "totalTokenCount": 8729,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 5819
+    }
+   ],
+   "thoughtsTokenCount": 2350,
+   "serviceTier": "standard"
+  },
+  {
+   "promptTokenCount": 5711,
+   "candidatesTokenCount": 258,
+   "totalTokenCount": 5969,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 5711
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  {
+   "promptTokenCount": 3671,
+   "candidatesTokenCount": 454,
+   "totalTokenCount": 5766,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 3671
+    }
+   ],
+   "thoughtsTokenCount": 1641,
+   "serviceTier": "standard"
+  }
+ ],
+ "errors": [
+  "gemini-3.5-flash: HTTP 503 []",
+  "gemini-flash-latest: HTTP 503 []",
+  "gemini-3.5-flash: HTTP 429 ['GenerateRequestsPerDayPerProjectPerModel-FreeTier', '20', '48279s']",
+  "gemini-flash-latest: HTTP 429 ['GenerateRequestsPerDayPerProjectPerModel-FreeTier', '20', '48269s']",
+  "gemini-3.8-flash: TimeoutError The read operation timed out"
+ ]
+}
