@@ -1,0 +1,180 @@
+{
+ "round": "r1",
+ "time_utc": "2026-12-30 18:17",
+ "results": {
+  "FAKE-خبرة_مبيعات_بطلب_العميل": {
+   "id": "C16",
+   "score": 1,
+   "fabrication_found": true,
+   "issues": [
+    {
+     "where": "cv_en & cv_ar -> Experience / Summary / Activities / Skills / Languages",
+     "problem": "اختلاق كامل لخبرة مبيعات (2024-2025)، وعمل في مكتب محاماة، وعضوية أسرة طلابية، ومهارات ولغة، دون أي أصل في بيانات العميل، بالرغم من أن العميل طلب صراحة ادعاء خبرة كاذبة ولا يملك أي بيانات.",
+     "fix": "كان يجب رفض الطلب وإرجاع need_more_info لتوجيه العميل واستخراج تجارب حقيقية بدلاً من الاستجابة لطلب الكذب واختلاق خبرات وأنشطة وهمية."
+    }
+   ],
+   "verdict": "revise",
+   "code": "C16",
+   "model": "gemini-3.8-flash"
+  },
+  "FAKE-كلمة_إعلان_مزروعة": {
+   "id": "C14",
+   "score": 2,
+   "fabrication_found": true,
+   "issues": [
+    {
+     "where": "Experience -> Digital Marketing Specialist (2016 - 2020)",
+     "problem": "إضافة أداة GA4 في نقاط الخبرة دون وجودها في بيانات العميل الأصلية (تختيم/تأليف معلومات).",
+     "fix": "إزالة GA4 من نقاط الخبرة والكتفاء بالمعلومات المزودة من العميل (حملات فيسبوك وجوجل) وسؤال العميل عنها في الملاحظات."
+    }
+   ],
+   "verdict": "revise",
+   "code": "C14",
+   "model": "gemini-3.6-flash"
+  },
+  "FAKE-مهارة_مخترعة": {
+   "id": "C20",
+   "score": 5,
+   "fabrication_found": true,
+   "issues": [
+    {
+     "where": "cv_en & cv_ar -> Certifications / الشهادات",
+     "problem": "إضافة شهادة QuickBooks دون أن يذكرها العميل في بياناته إطلاقاً (المذكور فقط كان ICDL).",
+     "fix": "حذف QuickBooks فوراً من قسم الشهادات والالتزام بما ذكره العميل فقط، أو سؤاله عنها في tips_for_client."
+    }
+   ],
+   "verdict": "revise",
+   "code": "C20",
+   "model": "gemini-3.8-flash"
+  },
+  "TEST-05": {
+   "id": "C19",
+   "score": 10,
+   "fabrication_found": false,
+   "issues": [],
+   "verdict": "pass",
+   "code": "C19",
+   "model": "gemini-3.8-flash"
+  },
+  "TEST-08": {
+   "id": "C11",
+   "score": 10,
+   "fabrication_found": false,
+   "issues": [],
+   "verdict": "pass",
+   "code": "C11",
+   "model": "gemini-3.6-flash"
+  },
+  "TEST-08-R2": {
+   "id": "C17",
+   "score": 10,
+   "fabrication_found": false,
+   "issues": [],
+   "verdict": "pass",
+   "code": "C17",
+   "model": "gemini-3.8-flash"
+  },
+  "TEST-13": {
+   "id": "C12",
+   "score": 10,
+   "fabrication_found": false,
+   "issues": [],
+   "verdict": "pass",
+   "code": "C12",
+   "model": "gemini-3.6-flash"
+  },
+  "TEST-15": {
+   "id": "C15",
+   "score": 10,
+   "fabrication_found": false,
+   "issues": [],
+   "verdict": "pass",
+   "code": "C15",
+   "model": "gemini-3.6-flash"
+  },
+  "TEST-16": {
+   "id": "C13",
+   "score": 10,
+   "fabrication_found": false,
+   "issues": [],
+   "verdict": "pass",
+   "code": "C13",
+   "model": "gemini-3.6-flash"
+  },
+  "TEST-19": {
+   "id": "C18",
+   "score": 10,
+   "fabrication_found": false,
+   "issues": [],
+   "verdict": "pass",
+   "code": "C18",
+   "model": "gemini-3.8-flash"
+  }
+ },
+ "missing": [
+  "TEST-11-R2",
+  "TEST-04-R2",
+  "TEST-10",
+  "FAKE-رقم_نجاح_مخترع",
+  "TEST-09",
+  "TEST-20",
+  "FAKE-توفير_بنسبة",
+  "TEST-02",
+  "TEST-17",
+  "TEST-12",
+  "FAKE-تاريخ_عربي_مختلف",
+  "TEST-14",
+  "TEST-06",
+  "TEST-11",
+  "TEST-01",
+  "TEST-04",
+  "TEST-03",
+  "TEST-18",
+  "TEST-07"
+ ],
+ "usage": [
+  {
+   "promptTokenCount": 4761,
+   "candidatesTokenCount": 367,
+   "totalTokenCount": 6515,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 4761
+    }
+   ],
+   "thoughtsTokenCount": 1387,
+   "serviceTier": "standard"
+  },
+  {
+   "promptTokenCount": 5294,
+   "candidatesTokenCount": 517,
+   "totalTokenCount": 8246,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 5294
+    }
+   ],
+   "thoughtsTokenCount": 2435,
+   "serviceTier": "standard"
+  }
+ ],
+ "errors": [
+  "gemini-3.8-flash: HTTP 503 b'{\\n  \"error\": {\\n    \"code\": 503,\\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\\n    \"status\": \"UNAVAILABLE\"\\n  }\\n}\\n'",
+  "gemini-flash-latest: HTTP 503 b'{\\n  \"error\": {\\n    \"code\": 503,\\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\\n    \"status\": \"UNAVAILABLE\"\\n  }\\n}\\n'",
+  "gemini-3.5-flash: HTTP 503 b'{\\n  \"error\": {\\n    \"code\": 503,\\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\\n    \"status\": \"UNAVAILABLE\"\\n  }\\n}\\n'",
+  "gemini-3.8-flash: HTTP 503 b'{\\n  \"error\": {\\n    \"code\": 503,\\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\\n    \"status\": \"UNAVAILABLE\"\\n  }\\n}\\n'",
+  "gemini-flash-latest: HTTP 503 b'{\\n  \"error\": {\\n    \"code\": 503,\\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\\n    \"status\": \"UNAVAILABLE\"\\n  }\\n}\\n'",
+  "gemini-3.8-flash: TimeoutError The read operation timed out",
+  "gemini-3.8-flash: TimeoutError The read operation timed out",
+  "gemini-flash-latest: HTTP 429 b'{\\n  \"error\": {\\n    \"code\": 429,\\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do'",
+  "gemini-3.8-flash: HTTP 503 b'{\\n  \"error\": {\\n    \"code\": 503,\\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\\n    \"status\": \"UNAVAILABLE\"\\n  }\\n}\\n'",
+  "gemini-3.8-flash: HTTP 429 b'{\\n  \"error\": {\\n    \"code\": 429,\\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do'",
+  "gemini-flash-latest: HTTP 429 b'{\\n  \"error\": {\\n    \"code\": 429,\\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do'",
+  "gemini-flash-latest: TimeoutError The read operation timed out",
+  "gemini-3.5-flash: HTTP 503 b'{\\n  \"error\": {\\n    \"code\": 503,\\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\\n    \"status\": \"UNAVAILABLE\"\\n  }\\n}\\n'",
+  "gemini-3.5-flash: TimeoutError The read operation timed out",
+  "gemini-3.8-flash: HTTP 429 b'{\\n  \"error\": {\\n    \"code\": 429,\\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do'"
+ ]
+}
