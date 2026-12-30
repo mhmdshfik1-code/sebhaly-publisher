@@ -1,0 +1,26 @@
+name: cv_review
+# مراجعة مستقلة لتجربة الـ CV (بيانات مصطنعة بس) بـ Gemini المجاني. بيشتغل لما cv/trial/round.txt يتغير على برانش، ومش على main.
+# round.txt: اسم الجولة، وبعده أكواد السير اللي تتعاد (فاضي = الكل + السير المغشوشة).
+on:
+  push:
+    branches-ignore: [main]
+    paths: ["cv/trial/round.txt"]
+permissions:
+  contents: write
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q python-docx
+      - env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python cv/review.py cv/trial/round.txt
+      - if: always()
+        run: |
+          git config user.name "sebhaly-bot"; git config user.email "actions@users.noreply.github.com"
+          git add cv/trial/review_*.json && git commit -m "cv review ${GITHUB_SHA::7}" || exit 0
+          git pull --rebase -q && git push

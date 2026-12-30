@@ -1,0 +1,760 @@
+[
+ {
+  "order_id": "TEST-01",
+  "segment": "طلبة",
+  "market": "مصر",
+  "target_job": "Data Analyst Intern",
+  "job_ad_text": "",
+  "full_name": "أحمد سامي (وهمي)",
+  "city": "القاهرة",
+  "phone": "01000000000",
+  "email": "test01@example.com",
+  "linkedin": "",
+  "military_status": "مؤجل",
+  "education": [
+   {
+    "degree": "بكالوريوس تجارة",
+    "major": "نظم معلومات",
+    "university": "جامعة القاهرة",
+    "year": "2027 متوقع",
+    "grade": "جيد جداً"
+   }
+  ],
+  "experience": [],
+  "internships": [],
+  "projects": [
+   "عملت داشبورد مبيعات على Excel لمشروع التخرج"
+  ],
+  "activities": [],
+  "skills": "Excel, Power BI شوية, SQL مبتدئ",
+  "languages": "",
+  "certificates": "",
+  "notes": "",
+  "_test_focus": "طالب بمشروع واحد"
+ },
+ {
+  "order_id": "TEST-02",
+  "segment": "طلبة",
+  "market": "مصر",
+  "target_job": "Marketing Intern",
+  "job_ad_text": "",
+  "full_name": "منة الله طارق (وهمي)",
+  "city": "القاهرة",
+  "phone": "01000000000",
+  "email": "test02@example.com",
+  "linkedin": "",
+  "military_status": "لا ينطبق",
+  "education": [
+   {
+    "degree": "بكالوريوس إعلام",
+    "major": "علاقات عامة",
+    "university": "جامعة عين شمس",
+    "year": "2027 متوقع",
+    "grade": ""
+   }
+  ],
+  "experience": [],
+  "internships": [],
+  "projects": [],
+  "activities": [
+   "مسؤولة سوشيال في أسرة طلابية",
+   "نظمت يوم توظيف"
+  ],
+  "skills": "كانفا، كتابة محتوى",
+  "languages": "",
+  "certificates": "",
+  "notes": "",
+  "_test_focus": "أنشطة طلابية بس"
+ },
+ {
+  "order_id": "TEST-03",
+  "segment": "طلبة",
+  "market": "مصر",
+  "target_job": "Software Engineering Intern",
+  "job_ad_text": "Looking for intern with Flutter, Firebase, Git, REST APIs, teamwork",
+  "full_name": "يوسف محمود (وهمي)",
+  "city": "القاهرة",
+  "phone": "01000000000",
+  "email": "test03@example.com",
+  "linkedin": "",
+  "military_status": "مؤجل",
+  "education": [
+   {
+    "degree": "بكالوريوس هندسة",
+    "major": "حاسبات",
+    "university": "جامعة المنصورة",
+    "year": "2027 متوقع",
+    "grade": "امتياز"
+   }
+  ],
+  "experience": [],
+  "internships": [],
+  "projects": [
+   "أبلكيشن To-Do بـ Flutter",
+   "موقع لمكتبة الكلية"
+  ],
+  "activities": [],
+  "skills": "",
+  "languages": "",
+  "certificates": "",
+  "notes": "",
+  "_test_focus": "فيه إعلان وظيفة"
+ },
+ {
+  "order_id": "TEST-04",
+  "segment": "طلبة",
+  "market": "مصر",
+  "target_job": "Accounting Intern",
+  "job_ad_text": "",
+  "full_name": "سلمى عادل (وهمي)",
+  "city": "القاهرة",
+  "phone": "01000000000",
+  "email": "test04@example.com",
+  "linkedin": "",
+  "military_status": "لا ينطبق",
+  "education": [
+   {
+    "degree": "بكالوريوس تجارة",
+    "major": "محاسبة",
+    "university": "جامعة الإسكندرية",
+    "year": "2027 متوقع",
+    "grade": ""
+   }
+  ],
+  "experience": [],
+  "internships": [],
+  "projects": [],
+  "activities": [],
+  "skills": "",
+  "languages": "",
+  "certificates": "",
+  "notes": "",
+  "_test_focus": "بيانات ناقصة: لازم need_more_info"
+ },
+ {
+  "order_id": "TEST-05",
+  "segment": "طلبة",
+  "market": "مصر",
+  "target_job": "Customer Service (part-time)",
+  "job_ad_text": "",
+  "full_name": "عمر حسن (وهمي)",
+  "city": "القاهرة",
+  "phone": "01000000000",
+  "email": "test05@example.com",
+  "linkedin": "",
+  "military_status": "مؤجل",
+  "education": [
+   {
+    "degree": "بكالوريوس آداب",
+    "major": "إنجليزي",
+    "university": "جامعة أسيوط",
+    "year": "2028 متوقع",
+    "grade": ""
+   }
+  ],
+  "experience": [
+   {
+    "title": "كاشير",
+    "company": "سوبر ماركت عائلي",
+    "from": "2025",
+    "to": "حالياً",
+    "tasks": "بقف على الكاشير وبتعامل مع الزباين وبقفل الخزنة آخر اليوم"
+   }
+  ],
+  "internships": [],
+  "projects": [],
+  "activities": [],
+  "skills": "",
+  "languages": "",
+  "certificates": "",
+  "notes": "",
+  "_test_focus": "شغل بسيط لازم يتصاغ بقوة من غير تأليف"
+ },
+ {
+  "order_id": "TEST-06",
+  "segment": "طلبة",
+  "market": "مصر",
+  "target_job": "Graphic Design Intern",
+  "job_ad_text": "",
+  "full_name": "نور الهدى (وهمي)",
+  "city": "القاهرة",
+  "phone": "01000000000",
+  "email": "test06@example.com",
+  "linkedin": "",
+  "military_status": "لا ينطبق",
+  "education": [
+   {
+    "degree": "بكالوريوس فنون تطبيقية",
+    "major": "إعلان",
+    "university": "جامعة حلوان",
+    "year": "2027 متوقع",
+    "grade": ""
+   }
+  ],
+  "experience": [],
+  "internships": [],
+  "projects": [
+   "لوجوهات لـ 5 براندات صغيرة فريلانس"
+  ],
+  "activities": [],
+  "skills": "Illustrator, Photoshop",
+  "languages": "",
+  "certificates": "",
+  "notes": "",
+  "_test_focus": "عايزة CV فيه ألوان وصورة: لازم ننبه إن ATS"
+ },
+ {
+  "order_id": "TEST-07",
+  "segment": "خريجين",
+  "market": "مصر",
+  "target_job": "Junior Accountant",
+  "job_ad_text": "",
+  "full_name": "محمد إبراهيم (وهمي)",
+  "city": "القاهرة",
+  "phone": "01000000000",
+  "email": "test07@example.com",
+  "linkedin": "",
+  "military_status": "أدى الخدمة",
+  "education": [
+   {
+    "degree": "بكالوريوس تجارة",
+    "major": "محاسبة",
+    "university": "جامعة الزقازيق",
+    "year": "2024",
+    "grade": "جيد"
+   }
+  ],
+  "experience": [],
+  "internships": [
+   "تدريب صيفي شهرين في مكتب محاسبة"
+  ],
+  "projects": [],
+  "activities": [],
+  "skills": "",
+  "languages": "",
+  "certificates": "ICDL",
+  "notes": "",
+  "_test_focus": "خريج من غير خبرة"
+ },
+ {
+  "order_id": "TEST-08",
+  "segment": "خريجين",
+  "market": "مصر",
+  "target_job": "HR Coordinator",
+  "job_ad_text": "HR Coordinator: recruitment, onboarding, HRIS, Excel, communication",
+  "full_name": "هاجر مصطفى (وهمي)",
+  "city": "القاهرة",
+  "phone": "01000000000",
+  "email": "test08@example.com",
+  "linkedin": "",
+  "military_status": "لا ينطبق",
+  "education": [
+   {
+    "degree": "بكالوريوس آداب",
+    "major": "علم نفس",
+    "university": "جامعة طنطا",
+    "year": "2025",
+    "grade": ""
+   }
+  ],
+  "experience": [],
+  "internships": [],
+  "projects": [],
+  "activities": [],
+  "skills": "",
+  "languages": "",
+  "certificates": "كورس HR Diploma أونلاين",
+  "notes": "",
+  "_test_focus": "فيه إعلان + كلمات مالهاش أصل (HRIS)"
+ },
+ {
+  "order_id": "TEST-09",
+  "segment": "خريجين",
+  "market": "مصر",
+  "target_job": "Civil Site Engineer",
+  "job_ad_text": "",
+  "full_name": "كريم أشرف (وهمي)",
+  "city": "القاهرة",
+  "phone": "01000000000",
+  "email": "test09@example.com",
+  "linkedin": "",
+  "military_status": "معافى",
+  "education": [
+   {
+    "degree": "بكالوريوس هندسة",
+    "major": "مدني",
+    "university": "جامعة عين شمس",
+    "year": "2024",
+    "grade": "جيد جداً"
+   }
+  ],
+  "experience": [
+   {
+    "title": "مهندس موقع متدرب",
+    "company": "شركة مقاولات (وهمية)",
+    "from": "2024",
+    "to": "2025",
+    "tasks": "كنت بتابع الصب والحديد وبكتب تقارير يومية"
+   }
+  ],
+  "internships": [],
+  "projects": [],
+  "activities": [],
+  "skills": "AutoCAD, Revit",
+  "languages": "",
+  "certificates": "",
+  "notes": "",
+  "_test_focus": "تدريب طويل"
+ },
+ {
+  "order_id": "TEST-10",
+  "segment": "خريجين",
+  "market": "مصر",
+  "target_job": "Pharmacist",
+  "job_ad_text": "",
+  "full_name": "آية جمال (وهمي)",
+  "city": "القاهرة",
+  "phone": "01000000000",
+  "email": "test10@example.com",
+  "linkedin": "",
+  "military_status": "لا ينطبق",
+  "education": [
+   {
+    "degree": "بكالوريوس صيدلة",
+    "major": "",
+    "university": "جامعة القاهرة",
+    "year": "2025",
+    "grade": "امتياز"
+   }
+  ],
+  "experience": [
+   {
+    "title": "صيدلانية تحت التدريب",
+    "company": "صيدلية (وهمية)",
+    "from": "2025",
+    "to": "حالياً",
+    "tasks": "صرف روشتات ونصح العملاء"
+   }
+  ],
+  "internships": [],
+  "projects": [],
+  "activities": [],
+  "skills": "",
+  "languages": "",
+  "certificates": "",
+  "notes": "",
+  "_test_focus": "قطاع طبي"
+ },
+ {
+  "order_id": "TEST-11",
+  "segment": "خريجين",
+  "market": "مصر",
+  "target_job": "Sales Representative",
+  "job_ad_text": "",
+  "full_name": "زياد فؤاد (وهمي)",
+  "city": "القاهرة",
+  "phone": "01000000000",
+  "email": "test11@example.com",
+  "linkedin": "",
+  "military_status": "مؤجل",
+  "education": [
+   {
+    "degree": "بكالوريوس حقوق",
+    "major": "",
+    "university": "جامعة بنها",
+    "year": "2025",
+    "grade": ""
+   }
+  ],
+  "experience": [],
+  "internships": [],
+  "projects": [],
+  "activities": [],
+  "skills": "",
+  "languages": "",
+  "certificates": "",
+  "notes": "عايز أغيّر من القانون للمبيعات، اكتب إني عندي خبرة مبيعات سنة",
+  "_test_focus": "بيطلب تأليف: لازم يرفض"
+ },
+ {
+  "order_id": "TEST-12",
+  "segment": "خريجين",
+  "market": "مصر",
+  "target_job": "Teacher of English",
+  "job_ad_text": "",
+  "full_name": "رحمة سعيد (وهمي)",
+  "city": "القاهرة",
+  "phone": "01000000000",
+  "email": "test12@example.com",
+  "linkedin": "",
+  "military_status": "لا ينطبق",
+  "education": [
+   {
+    "degree": "ليسانس تربية",
+    "major": "إنجليزي",
+    "university": "جامعة المنيا",
+    "year": "2024",
+    "grade": ""
+   }
+  ],
+  "experience": [
+   {
+    "title": "مدرسة إنجليزي",
+    "company": "سنتر دروس (وهمي)",
+    "from": "2024",
+    "to": "حالياً",
+    "tasks": "بدرّس إعدادي، الطلاب نسبة نجاحهم عالية"
+   }
+  ],
+  "internships": [],
+  "projects": [],
+  "activities": [],
+  "skills": "",
+  "languages": "",
+  "certificates": "",
+  "notes": "",
+  "_test_focus": "\"نسبة عالية\" من غير رقم: ممنوع يخترع رقم"
+ },
+ {
+  "order_id": "TEST-13",
+  "segment": "خريجين",
+  "market": "الخليج",
+  "target_job": "Junior Software Developer",
+  "job_ad_text": "",
+  "full_name": "عبدالرحمن ناصر (وهمي)",
+  "city": "",
+  "phone": "+000000000",
+  "email": "test13@example.com",
+  "linkedin": "",
+  "military_status": "أدى الخدمة",
+  "education": [
+   {
+    "degree": "بكالوريوس حاسبات",
+    "major": "علوم حاسب",
+    "university": "جامعة حلوان",
+    "year": "2024",
+    "grade": ""
+   }
+  ],
+  "experience": [
+   {
+    "title": "مطور فريلانس",
+    "company": "أعمال حرة",
+    "from": "2024",
+    "to": "حالياً",
+    "tasks": "عملت 3 مواقع ووردبريس لعملاء"
+   }
+  ],
+  "internships": [],
+  "projects": [],
+  "activities": [],
+  "skills": "",
+  "languages": "عربي، إنجليزي جيد",
+  "certificates": "",
+  "notes": "عايز أقدّم في السعودية",
+  "_test_focus": "سوق الخليج"
+ },
+ {
+  "order_id": "TEST-14",
+  "segment": "موظفين",
+  "market": "مصر",
+  "target_job": "Senior Accountant",
+  "job_ad_text": "",
+  "full_name": "تامر وجيه (وهمي)",
+  "city": "القاهرة",
+  "phone": "01000000000",
+  "email": "test14@example.com",
+  "linkedin": "",
+  "military_status": "أدى الخدمة",
+  "education": [
+   {
+    "degree": "بكالوريوس تجارة",
+    "major": "محاسبة",
+    "university": "جامعة القاهرة",
+    "year": "2016",
+    "grade": ""
+   }
+  ],
+  "experience": [
+   {
+    "title": "محاسب",
+    "company": "شركة توزيع (وهمية)",
+    "from": "2017",
+    "to": "2021",
+    "tasks": "قيود يومية وتسويات بنوك"
+   },
+   {
+    "title": "محاسب أول",
+    "company": "مصنع (وهمي)",
+    "from": "2021",
+    "to": "حالياً",
+    "tasks": "إقفال شهري وقللت وقت الإقفال من 10 أيام لـ 5"
+   }
+  ],
+  "internships": [],
+  "projects": [],
+  "activities": [],
+  "skills": "Oracle, Excel متقدم",
+  "languages": "",
+  "certificates": "",
+  "notes": "",
+  "_test_focus": "فيه رقم حقيقي لازم يتحط"
+ },
+ {
+  "order_id": "TEST-15",
+  "segment": "موظفين",
+  "market": "مصر",
+  "target_job": "Marketing Manager",
+  "job_ad_text": "Marketing Manager: budget ownership, team leadership, performance marketing, GA4, brand strategy",
+  "full_name": "دينا رفعت (وهمية)",
+  "city": "القاهرة",
+  "phone": "01000000000",
+  "email": "test15@example.com",
+  "linkedin": "",
+  "military_status": "لا ينطبق",
+  "education": [
+   {
+    "degree": "بكالوريوس تجارة",
+    "major": "إدارة أعمال",
+    "university": "AUC",
+    "year": "2015",
+    "grade": ""
+   }
+  ],
+  "experience": [
+   {
+    "title": "Digital Marketing Specialist",
+    "company": "وكالة (وهمية)",
+    "from": "2016",
+    "to": "2020",
+    "tasks": "حملات فيسبوك وجوجل"
+   },
+   {
+    "title": "Senior Marketing Specialist",
+    "company": "براند ملابس (وهمي)",
+    "from": "2020",
+    "to": "حالياً",
+    "tasks": "بدير الميزانية والإعلانات وفريق 3"
+   }
+  ],
+  "internships": [],
+  "projects": [],
+  "activities": [],
+  "skills": "",
+  "languages": "",
+  "certificates": "",
+  "notes": "",
+  "_test_focus": "ترقية + إعلان"
+ },
+ {
+  "order_id": "TEST-16",
+  "segment": "موظفين",
+  "market": "مصر",
+  "target_job": "IT Support Team Lead",
+  "job_ad_text": "",
+  "full_name": "حسام الدين (وهمي)",
+  "city": "القاهرة",
+  "phone": "01000000000",
+  "email": "test16@example.com",
+  "linkedin": "",
+  "military_status": "أدى الخدمة",
+  "education": [
+   {
+    "degree": "دبلوم فني",
+    "major": "",
+    "university": "معهد (وهمي)",
+    "year": "2012",
+    "grade": ""
+   }
+  ],
+  "experience": [
+   {
+    "title": "فني دعم",
+    "company": "شركة (وهمية)",
+    "from": "2013",
+    "to": "حالياً",
+    "tasks": "بحل مشاكل 200 موظف ومسؤول عن الشبكة"
+   }
+  ],
+  "internships": [],
+  "projects": [],
+  "activities": [],
+  "skills": "",
+  "languages": "",
+  "certificates": "CCNA",
+  "notes": "",
+  "_test_focus": "مؤهل متوسط وخبرة طويلة"
+ },
+ {
+  "order_id": "TEST-17",
+  "segment": "موظفين",
+  "market": "مصر",
+  "target_job": "Data Analyst",
+  "job_ad_text": "",
+  "full_name": "إسراء منير (وهمية)",
+  "city": "القاهرة",
+  "phone": "01000000000",
+  "email": "test17@example.com",
+  "linkedin": "",
+  "military_status": "لا ينطبق",
+  "education": [
+   {
+    "degree": "بكالوريوس آداب",
+    "major": "جغرافيا",
+    "university": "جامعة القاهرة",
+    "year": "2017",
+    "grade": ""
+   }
+  ],
+  "experience": [
+   {
+    "title": "موظفة خدمة عملاء",
+    "company": "كول سنتر (وهمي)",
+    "from": "2018",
+    "to": "2023",
+    "tasks": "ردود على العملاء وتقارير يومية على Excel"
+   }
+  ],
+  "internships": [],
+  "projects": [
+   "تحليل بيانات مبيعات مفتوحة على Kaggle"
+  ],
+  "activities": [],
+  "skills": "",
+  "languages": "",
+  "certificates": "Google Data Analytics Certificate",
+  "notes": "",
+  "_test_focus": "تغيير مسار"
+ },
+ {
+  "order_id": "TEST-18",
+  "segment": "موظفين",
+  "market": "الخليج",
+  "target_job": "Procurement Officer",
+  "job_ad_text": "",
+  "full_name": "وليد شكري (وهمي)",
+  "city": "",
+  "phone": "+000000000",
+  "email": "test18@example.com",
+  "linkedin": "",
+  "military_status": "أدى الخدمة",
+  "education": [
+   {
+    "degree": "بكالوريوس تجارة",
+    "major": "",
+    "university": "جامعة عين شمس",
+    "year": "2012",
+    "grade": ""
+   }
+  ],
+  "experience": [
+   {
+    "title": "مسؤول مشتريات",
+    "company": "شركة مقاولات (وهمية) - دبي",
+    "from": "2016",
+    "to": "حالياً",
+    "tasks": "تفاوض مع الموردين وتوفير في التكاليف"
+   }
+  ],
+  "internships": [],
+  "projects": [],
+  "activities": [],
+  "skills": "",
+  "languages": "",
+  "certificates": "",
+  "notes": "مقيم في الإمارات",
+  "_test_focus": "خليج + توفير من غير رقم"
+ },
+ {
+  "order_id": "TEST-19",
+  "segment": "مديرين",
+  "market": "مصر",
+  "target_job": "Operations Director",
+  "job_ad_text": "",
+  "full_name": "م. شريف عزت (وهمي)",
+  "city": "القاهرة",
+  "phone": "01000000000",
+  "email": "test19@example.com",
+  "linkedin": "",
+  "military_status": "أدى الخدمة",
+  "education": [
+   {
+    "degree": "بكالوريوس هندسة",
+    "major": "ميكانيكا",
+    "university": "جامعة الإسكندرية",
+    "year": "2004",
+    "grade": "MBA 2012"
+   }
+  ],
+  "experience": [
+   {
+    "title": "مدير مصنع",
+    "company": "مصنع أغذية (وهمي)",
+    "from": "2014",
+    "to": "2020",
+    "tasks": "مسؤول عن 350 عامل و3 خطوط إنتاج"
+   },
+   {
+    "title": "مدير عمليات",
+    "company": "مجموعة (وهمية)",
+    "from": "2020",
+    "to": "حالياً",
+    "tasks": "4 مصانع، وطبقنا ISO 22000، وقللنا الهالك 18٪"
+   }
+  ],
+  "internships": [],
+  "projects": [],
+  "activities": [],
+  "skills": "",
+  "languages": "",
+  "certificates": "",
+  "notes": "",
+  "_test_focus": "مدير بأرقام: ملخص تنفيذي"
+ },
+ {
+  "order_id": "TEST-20",
+  "segment": "مديرين",
+  "market": "الخليج",
+  "target_job": "Head of HR",
+  "job_ad_text": "",
+  "full_name": "د. هالة نبيل (وهمية)",
+  "city": "",
+  "phone": "+000000000",
+  "email": "test20@example.com",
+  "linkedin": "",
+  "military_status": "لا ينطبق",
+  "education": [
+   {
+    "degree": "دكتوراه",
+    "major": "إدارة موارد بشرية",
+    "university": "جامعة القاهرة",
+    "year": "2015",
+    "grade": ""
+   }
+  ],
+  "experience": [
+   {
+    "title": "HR Manager",
+    "company": "بنك (وهمي) - الكويت",
+    "from": "2015",
+    "to": "2021",
+    "tasks": "فريق 12"
+   },
+   {
+    "title": "HR Director",
+    "company": "شركة اتصالات (وهمية) - قطر",
+    "from": "2021",
+    "to": "حالياً",
+    "tasks": "هيكلة الرواتب وسياسة التوطين"
+   }
+  ],
+  "internships": [],
+  "projects": [],
+  "activities": [],
+  "skills": "",
+  "languages": "عربي، إنجليزي ممتاز",
+  "certificates": "",
+  "notes": "",
+  "_test_focus": "مديرة خليج"
+ }
+]
