@@ -1,5 +1,5 @@
 {
- "at": "2026-12-30T19:51:54.335973+02:00",
+ "at": "2026-12-30T20:31:21.048347+02:00",
  "posts": {
   "14|13:00|facebook|11": {
    "error": "Meta 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
@@ -8,7 +8,7 @@
    "id": "18150376507609318",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AWoO1FRYP5v69mEruRpTPJj\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AgDs7CKT1N9-qciSf6zfBo_\"}}"
   },
   "14|13:00|tiktok|11": {
    "status": "sent",
@@ -24,7 +24,11 @@
    "averageTimeWatched": 1.65
   },
   "14|13:00|youtube|11": {
-   "error": "400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The request specifies an invalid filter parameter.\",\n    \"errors\": [\n      {\n        \"message\": \"The request specifies an invalid filter parameter.\",\n  "
+   "viewCount": "149",
+   "likeCount": "0",
+   "dislikeCount": "0",
+   "favoriteCount": "0",
+   "commentCount": "0"
   },
   "14|21:00|facebook|13": {
    "error": "Meta 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
@@ -33,7 +37,7 @@
    "id": "18122458048972209",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AUZWmtnb2pRBLQ9C3z6nOut\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AEgKZmpnQVBUMfNUSGonfbI\"}}"
   },
   "14|21:00|tiktok|13": {
    "status": "sent",
@@ -49,7 +53,11 @@
    "averageTimeWatched": 1.67
   },
   "14|21:00|youtube|13": {
-   "error": "400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The request specifies an invalid filter parameter.\",\n    \"errors\": [\n      {\n        \"message\": \"The request specifies an invalid filter parameter.\",\n  "
+   "viewCount": "11",
+   "likeCount": "0",
+   "dislikeCount": "0",
+   "favoriteCount": "0",
+   "commentCount": "0"
   },
   "15|13:00|facebook|18": {
    "error": "Meta 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
@@ -58,7 +66,7 @@
    "id": "17941841751418930",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A8EHvNPJJL0jKEwUIaeOJXC\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AJKWvny2lCMOlaWfkQAM9iq\"}}"
   },
   "15|13:00|tiktok|18": {
    "status": "sent",
@@ -74,7 +82,11 @@
    "averageTimeWatched": 9.04
   },
   "15|13:00|youtube|18": {
-   "error": "400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The request specifies an invalid filter parameter.\",\n    \"errors\": [\n      {\n        \"message\": \"The request specifies an invalid filter parameter.\",\n  "
+   "viewCount": "301",
+   "likeCount": "2",
+   "dislikeCount": "0",
+   "favoriteCount": "0",
+   "commentCount": "0"
   },
   "15|21:00|facebook|302": {
    "error": "Meta 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
@@ -83,7 +95,7 @@
    "id": "18666483535045583",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A9KAfxTtdwRgx1H3ji07oSv\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AWW4u9zWDzKEFbYjXWpCT02\"}}"
   },
   "15|21:00|tiktok|302": {
    "status": "sent",
@@ -99,7 +111,11 @@
    "averageTimeWatched": 1.35
   },
   "15|21:00|youtube|302": {
-   "error": "400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The request specifies an invalid filter parameter.\",\n    \"errors\": [\n      {\n        \"message\": \"The request specifies an invalid filter parameter.\",\n  "
+   "viewCount": "76",
+   "likeCount": "0",
+   "dislikeCount": "0",
+   "favoriteCount": "0",
+   "commentCount": "0"
   },
   "16|13:00|facebook|15": {
    "error": "Meta 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
@@ -108,7 +124,7 @@
    "id": "17878288440639527",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ARqKdMAcj8a3-NT7A1AsYO8\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AD4o0_92Z1OPqYE1FlHnSyp\"}}"
   },
   "16|13:00|tiktok|15": {
    "status": "sent",
@@ -124,7 +140,11 @@
    "averageTimeWatched": 1.74
   },
   "16|13:00|youtube|15": {
-   "error": "400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The request specifies an invalid filter parameter.\",\n    \"errors\": [\n      {\n        \"message\": \"The request specifies an invalid filter parameter.\",\n  "
+   "viewCount": "108",
+   "likeCount": "0",
+   "dislikeCount": "0",
+   "favoriteCount": "0",
+   "commentCount": "0"
   },
   "16|21:00|facebook|20": {
    "error": "Meta 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
@@ -133,7 +153,7 @@
    "id": "18105013502410633",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A0bOSohhphVNRv-sHSUF6BL\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AX5LPv1XLWkG5ZLtAgtnnc4\"}}"
   },
   "16|21:00|tiktok|20": {
    "status": "sent",
@@ -149,7 +169,11 @@
    "averageTimeWatched": 1.18
   },
   "16|21:00|youtube|20": {
-   "error": "400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The request specifies an invalid filter parameter.\",\n    \"errors\": [\n      {\n        \"message\": \"The request specifies an invalid filter parameter.\",\n  "
+   "viewCount": "88",
+   "likeCount": "0",
+   "dislikeCount": "0",
+   "favoriteCount": "0",
+   "commentCount": "0"
   },
   "17|13:00|facebook|401": {
    "error": "Meta 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
@@ -158,7 +182,7 @@
    "id": "17933701287182893",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AujsgS-xTIWh35HDuOL0xQg\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AhmTfUeJ4amXnitOSiPkp7b\"}}"
   },
   "17|13:00|tiktok|401": {
    "status": "sent",
@@ -174,7 +198,11 @@
    "averageTimeWatched": 0.96
   },
   "17|13:00|youtube|401": {
-   "error": "400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The request specifies an invalid filter parameter.\",\n    \"errors\": [\n      {\n        \"message\": \"The request specifies an invalid filter parameter.\",\n  "
+   "viewCount": "291",
+   "likeCount": "0",
+   "dislikeCount": "0",
+   "favoriteCount": "0",
+   "commentCount": "0"
   },
   "17|21:00|facebook|22": {
    "error": "Meta 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
@@ -183,7 +211,7 @@
    "id": "18076639502786513",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A6MT2g5cWtIUHRqVtZwsWz9\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ApaVWMRWD_fnaf3bYEnGZ3e\"}}"
   },
   "17|21:00|tiktok|22": {
    "status": "sent",
@@ -199,7 +227,11 @@
    "averageTimeWatched": 1.42
   },
   "17|21:00|youtube|22": {
-   "error": "400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The request specifies an invalid filter parameter.\",\n    \"errors\": [\n      {\n        \"message\": \"The request specifies an invalid filter parameter.\",\n  "
+   "viewCount": "105",
+   "likeCount": "0",
+   "dislikeCount": "0",
+   "favoriteCount": "0",
+   "commentCount": "0"
   },
   "18|13:00|facebook|19": {
    "error": "Meta 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
@@ -208,7 +240,7 @@
    "id": "17885323110543300",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AIZWfBo-lw8B1hiIc3jzpyH\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AjWZcmVNBKzRDHdsGUvwSWg\"}}"
   },
   "18|13:00|tiktok|19": {
    "status": "sent",
@@ -224,7 +256,11 @@
    "averageTimeWatched": 1.31
   },
   "18|13:00|youtube|19": {
-   "error": "400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The request specifies an invalid filter parameter.\",\n    \"errors\": [\n      {\n        \"message\": \"The request specifies an invalid filter parameter.\",\n  "
+   "viewCount": "451",
+   "likeCount": "0",
+   "dislikeCount": "0",
+   "favoriteCount": "0",
+   "commentCount": "0"
   },
   "18|21:00|facebook|402": {
    "error": "Meta 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
@@ -233,7 +269,7 @@
    "id": "18668792143012413",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A7ToXiczIDHQ1bj0HNFPBw1\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AJTLhBHhOTO-xhFPx9McPrl\"}}"
   },
   "18|21:00|tiktok|402": {
    "status": "sent",
@@ -249,7 +285,11 @@
    "averageTimeWatched": 0.84
   },
   "18|21:00|youtube|402": {
-   "error": "400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The request specifies an invalid filter parameter.\",\n    \"errors\": [\n      {\n        \"message\": \"The request specifies an invalid filter parameter.\",\n  "
+   "viewCount": "372",
+   "likeCount": "0",
+   "dislikeCount": "0",
+   "favoriteCount": "0",
+   "commentCount": "0"
   },
   "19|13:00|facebook|21": {
    "error": "Meta 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
@@ -258,7 +298,7 @@
    "id": "18478674562187051",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Ap1M4EH5kNQfAgFXIotXZ1i\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A9jR8Gx2tHqzv6qJ-hk186s\"}}"
   },
   "19|13:00|tiktok|21": {
    "status": "sent",
@@ -274,7 +314,11 @@
    "averageTimeWatched": 1.01
   },
   "19|13:00|youtube|21": {
-   "error": "400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The request specifies an invalid filter parameter.\",\n    \"errors\": [\n      {\n        \"message\": \"The request specifies an invalid filter parameter.\",\n  "
+   "viewCount": "33",
+   "likeCount": "0",
+   "dislikeCount": "0",
+   "favoriteCount": "0",
+   "commentCount": "0"
   },
   "19|21:00|facebook|501": {
    "error": "Meta 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
@@ -283,7 +327,7 @@
    "id": "18137946691666678",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A8h4PN-w_PkK2gzE-hS05XQ\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AqJDveHdYCCdPpO59YWOTap\"}}"
   },
   "19|21:00|tiktok|501": {
    "status": "sent",
@@ -299,16 +343,20 @@
    "averageTimeWatched": 1.33
   },
   "19|21:00|youtube|501": {
-   "error": "400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The request specifies an invalid filter parameter.\",\n    \"errors\": [\n      {\n        \"message\": \"The request specifies an invalid filter parameter.\",\n  "
+   "viewCount": "452",
+   "likeCount": "0",
+   "dislikeCount": "0",
+   "favoriteCount": "0",
+   "commentCount": "0"
   },
   "1|13:00|facebook|1": {
-   "error": "Meta 400: {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (video_insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A5iSgNI8eRMe9JcC7EZhBBQ\"}}"
+   "error": "Meta 400: {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (video_insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AhfVm2fWgyY5zLekjveH-i1\"}}"
   },
   "1|13:00|instagram|1": {
    "id": "18014749770002301",
    "comments_count": 0,
    "like_count": 1,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AGfHCaM0MO_2CiaQ-4efrGZ\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ANtTUJq08WG-7Y1BO_aC1SA\"}}"
   },
   "1|13:00|tiktok|1": {
    "status": "sent",
@@ -324,7 +372,11 @@
    "averageTimeWatched": 1.8
   },
   "1|13:00|youtube|1": {
-   "error": "400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The request specifies an invalid filter parameter.\",\n    \"errors\": [\n      {\n        \"message\": \"The request specifies an invalid filter parameter.\",\n  "
+   "viewCount": "192",
+   "likeCount": "2",
+   "dislikeCount": "0",
+   "favoriteCount": "0",
+   "commentCount": "0"
   },
   "1|21:00|facebook|2": {
    "error": "Meta 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
@@ -333,7 +385,7 @@
    "id": "18163576930503366",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A9NI2aovlNA_HEVVQAmjVM6\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AJxdbYRv05rwKuSfXLIYMk-\"}}"
   },
   "1|21:00|tiktok|2": {
    "status": "sent",
@@ -349,7 +401,11 @@
    "averageTimeWatched": 2.3
   },
   "1|21:00|youtube|2": {
-   "error": "400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The request specifies an invalid filter parameter.\",\n    \"errors\": [\n      {\n        \"message\": \"The request specifies an invalid filter parameter.\",\n  "
+   "viewCount": "11",
+   "likeCount": "1",
+   "dislikeCount": "0",
+   "favoriteCount": "0",
+   "commentCount": "0"
   },
   "20|13:00|facebook|403": {
    "error": "Meta 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
@@ -358,7 +414,7 @@
    "id": "18008867976010282",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AW_MG-_uGczDkOv2k_vn5_q\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AaSLk01KQa-tOlXWdWC9KBv\"}}"
   },
   "20|13:00|tiktok|403": {
    "status": "sent",
@@ -374,7 +430,11 @@
    "averageTimeWatched": 1.51
   },
   "20|13:00|youtube|403": {
-   "error": "400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The request specifies an invalid filter parameter.\",\n    \"errors\": [\n      {\n        \"message\": \"The request specifies an invalid filter parameter.\",\n  "
+   "viewCount": "27",
+   "likeCount": "0",
+   "dislikeCount": "0",
+   "favoriteCount": "0",
+   "commentCount": "0"
   },
   "20|21:00|facebook|28": {
    "error": "Meta 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
@@ -383,7 +443,7 @@
    "id": "18046706444658492",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AgLtFuncfI0hfFkjC9hWiDk\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AOV9Wv_6M5Bvp0pZ0jvAULR\"}}"
   },
   "20|21:00|tiktok|28": {
    "status": "sent",
@@ -399,7 +459,11 @@
    "averageTimeWatched": 1.87
   },
   "20|21:00|youtube|28": {
-   "error": "400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The request specifies an invalid filter parameter.\",\n    \"errors\": [\n      {\n        \"message\": \"The request specifies an invalid filter parameter.\",\n  "
+   "viewCount": "383",
+   "likeCount": "0",
+   "dislikeCount": "0",
+   "favoriteCount": "0",
+   "commentCount": "0"
   },
   "21|13:00|facebook|25": {
    "error": "Meta 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
@@ -408,7 +472,7 @@
    "id": "18479778994142155",
    "comments_count": 0,
    "like_count": 1,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AlDFyyVPjZRQAqawBeSQqNl\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AsYnPQg9yiYwmp3QD9_n94-\"}}"
   },
   "21|13:00|tiktok|25": {
    "status": "sent",
@@ -424,7 +488,11 @@
    "averageTimeWatched": 1.29
   },
   "21|13:00|youtube|25": {
-   "error": "400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The request specifies an invalid filter parameter.\",\n    \"errors\": [\n      {\n        \"message\": \"The request specifies an invalid filter parameter.\",\n  "
+   "viewCount": "400",
+   "likeCount": "4",
+   "dislikeCount": "0",
+   "favoriteCount": "0",
+   "commentCount": "0"
   },
   "21|21:00|facebook|503": {
    "error": "Meta 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
@@ -433,7 +501,7 @@
    "id": "17971089591251376",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ApHkGnDhVh9o7qrr5im6qaJ\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Af0QHN2Gpa4wdTrXKhFc2_E\"}}"
   },
   "21|21:00|tiktok|503": {
    "status": "sent",
@@ -449,7 +517,11 @@
    "averageTimeWatched": 0.99
   },
   "21|21:00|youtube|503": {
-   "error": "400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The request specifies an invalid filter parameter.\",\n    \"errors\": [\n      {\n        \"message\": \"The request specifies an invalid filter parameter.\",\n  "
+   "viewCount": "405",
+   "likeCount": "1",
+   "dislikeCount": "0",
+   "favoriteCount": "0",
+   "commentCount": "0"
   },
   "22|13:00|facebook|29": {
    "error": "Meta 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
@@ -458,7 +530,7 @@
    "id": "18132237592917213",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ATiNkILxHizK6nEFAuLGQLb\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AusHvH7UFKcAN8Q0Xa4PXjI\"}}"
   },
   "22|13:00|tiktok|29": {
    "status": "sent",
@@ -474,7 +546,11 @@
    "averageTimeWatched": 1.77
   },
   "22|13:00|youtube|29": {
-   "error": "400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The request specifies an invalid filter parameter.\",\n    \"errors\": [\n      {\n        \"message\": \"The request specifies an invalid filter parameter.\",\n  "
+   "viewCount": "460",
+   "likeCount": "2",
+   "dislikeCount": "0",
+   "favoriteCount": "0",
+   "commentCount": "0"
   },
   "23|13:00|facebook|601": {
    "error": "Meta 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
@@ -483,7 +559,7 @@
    "id": "18037463711878219",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AElzn1CoQ0QYNcxpNAOuAiv\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"APVz-wIpMa6bg9icm9zoinf\"}}"
   },
   "23|13:00|tiktok|601": {
    "status": "sent",
@@ -499,7 +575,11 @@
    "averageTimeWatched": 1.24
   },
   "23|13:00|youtube|601": {
-   "error": "400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The request specifies an invalid filter parameter.\",\n    \"errors\": [\n      {\n        \"message\": \"The request specifies an invalid filter parameter.\",\n  "
+   "viewCount": "65",
+   "likeCount": "0",
+   "dislikeCount": "0",
+   "favoriteCount": "0",
+   "commentCount": "0"
   },
   "23|21:00|facebook|602": {
    "error": "Meta 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
@@ -508,7 +588,7 @@
    "id": "18130915252889401",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ArQhD8Fz802iJPKIJ_NVX_f\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A4Tc2vfvhfEeTpcdfLRfD31\"}}"
   },
   "23|21:00|tiktok|602": {
    "status": "sent",
@@ -524,7 +604,11 @@
    "averageTimeWatched": 1.68
   },
   "23|21:00|youtube|602": {
-   "error": "400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The request specifies an invalid filter parameter.\",\n    \"errors\": [\n      {\n        \"message\": \"The request specifies an invalid filter parameter.\",\n  "
+   "viewCount": "38",
+   "likeCount": "0",
+   "dislikeCount": "0",
+   "favoriteCount": "0",
+   "commentCount": "0"
   },
   "24|13:00|facebook|603": {
    "error": "Meta 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
@@ -533,7 +617,7 @@
    "id": "18103279535661276",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ApHKULezxlJmw2jJCXtOEvi\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Aw8OYhmH4PoVUxVYxKH9mmQ\"}}"
   },
   "24|13:00|tiktok|603": {
    "status": "sent",
@@ -549,7 +633,11 @@
    "averageTimeWatched": 1.6
   },
   "24|13:00|youtube|603": {
-   "error": "400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The request specifies an invalid filter parameter.\",\n    \"errors\": [\n      {\n        \"message\": \"The request specifies an invalid filter parameter.\",\n  "
+   "viewCount": "131",
+   "likeCount": "0",
+   "dislikeCount": "0",
+   "favoriteCount": "0",
+   "commentCount": "0"
   },
   "24|21:00|facebook|505": {
    "error": "Meta 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
@@ -558,7 +646,7 @@
    "id": "18002726610150687",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A0PMiNC--_wuztoUYcLL0Xw\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AjJAk57Z0FtdKZ6iRmajwZX\"}}"
   },
   "24|21:00|tiktok|505": {
    "status": "sent",
@@ -574,7 +662,11 @@
    "averageTimeWatched": 1.56
   },
   "24|21:00|youtube|505": {
-   "error": "400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The request specifies an invalid filter parameter.\",\n    \"errors\": [\n      {\n        \"message\": \"The request specifies an invalid filter parameter.\",\n  "
+   "viewCount": "431",
+   "likeCount": "0",
+   "dislikeCount": "0",
+   "favoriteCount": "0",
+   "commentCount": "0"
   },
   "25|13:00|facebook|404": {
    "error": "Meta 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
@@ -583,7 +675,7 @@
    "id": "18135427279797791",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AwoVtzHtXZwaKpJSuerA9-3\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A8g9rN5m5E_nufqKHF3z7fy\"}}"
   },
   "25|13:00|tiktok|404": {
    "status": "sent",
@@ -599,7 +691,11 @@
    "averageTimeWatched": 1.71
   },
   "25|13:00|youtube|404": {
-   "error": "400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The request specifies an invalid filter parameter.\",\n    \"errors\": [\n      {\n        \"message\": \"The request specifies an invalid filter parameter.\",\n  "
+   "viewCount": "409",
+   "likeCount": "1",
+   "dislikeCount": "0",
+   "favoriteCount": "0",
+   "commentCount": "0"
   },
   "25|21:00|facebook|507": {
    "error": "Meta 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
@@ -608,7 +704,7 @@
    "id": "17957772900299413",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A3p1seBm1aqy10XCIoqp1DO\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AXUDdWf63SzHPvF-ya7SHoQ\"}}"
   },
   "25|21:00|tiktok|507": {
    "status": "sent",
@@ -624,7 +720,11 @@
    "averageTimeWatched": 1.4
   },
   "25|21:00|youtube|507": {
-   "error": "400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The request specifies an invalid filter parameter.\",\n    \"errors\": [\n      {\n        \"message\": \"The request specifies an invalid filter parameter.\",\n  "
+   "viewCount": "112",
+   "likeCount": "1",
+   "dislikeCount": "0",
+   "favoriteCount": "0",
+   "commentCount": "0"
   },
   "26|13:00|facebook|509": {
    "error": "Meta 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
@@ -633,7 +733,7 @@
    "id": "18619613020068096",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ATr6YURPWuoUhTFLt8zef8d\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AmA6BYSF7ywPl0kZK4-L1-e\"}}"
   },
   "26|13:00|tiktok|509": {
    "status": "sent",
@@ -649,7 +749,11 @@
    "averageTimeWatched": 1.94
   },
   "26|13:00|youtube|509": {
-   "error": "400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The request specifies an invalid filter parameter.\",\n    \"errors\": [\n      {\n        \"message\": \"The request specifies an invalid filter parameter.\",\n  "
+   "viewCount": "56",
+   "likeCount": "1",
+   "dislikeCount": "0",
+   "favoriteCount": "0",
+   "commentCount": "0"
   },
   "26|21:00|facebook|502": {
    "error": "Meta 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
@@ -658,7 +762,7 @@
    "id": "18164226787516564",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ANPawoLz53keaSgBN2Lh3o3\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A3-DyC5BxT2Ssm0JVKNNoCA\"}}"
   },
   "26|21:00|tiktok|502": {
    "status": "sent",
@@ -674,7 +778,11 @@
    "averageTimeWatched": 2.44
   },
   "26|21:00|youtube|502": {
-   "error": "400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The request specifies an invalid filter parameter.\",\n    \"errors\": [\n      {\n        \"message\": \"The request specifies an invalid filter parameter.\",\n  "
+   "viewCount": "225",
+   "likeCount": "1",
+   "dislikeCount": "0",
+   "favoriteCount": "0",
+   "commentCount": "0"
   },
   "27|13:00|facebook|504": {
    "error": "Meta 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
@@ -683,7 +791,7 @@
    "id": "18136588807625898",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AiqDFslRJmzacYfk41nlIn1\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AV7ynhRuJUXTTeTmFaxqv7i\"}}"
   },
   "27|13:00|tiktok|504": {
    "status": "sent",
@@ -699,7 +807,11 @@
    "averageTimeWatched": 2.05
   },
   "27|13:00|youtube|504": {
-   "error": "400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The request specifies an invalid filter parameter.\",\n    \"errors\": [\n      {\n        \"message\": \"The request specifies an invalid filter parameter.\",\n  "
+   "viewCount": "82",
+   "likeCount": "0",
+   "dislikeCount": "0",
+   "favoriteCount": "0",
+   "commentCount": "0"
   },
   "27|21:00|facebook|701": {
    "error": "Meta 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
@@ -708,7 +820,7 @@
    "id": "18079668032783342",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ASVdCK-MXoX7m3v-SWLowlk\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Ac1wszioBoK0L1MjnIxSqKK\"}}"
   },
   "27|21:00|tiktok|701": {
    "status": "sent",
@@ -724,7 +836,11 @@
    "averageTimeWatched": 2.59
   },
   "27|21:00|youtube|701": {
-   "error": "400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The request specifies an invalid filter parameter.\",\n    \"errors\": [\n      {\n        \"message\": \"The request specifies an invalid filter parameter.\",\n  "
+   "viewCount": "316",
+   "likeCount": "1",
+   "dislikeCount": "0",
+   "favoriteCount": "0",
+   "commentCount": "0"
   },
   "28|13:00|facebook|506": {
    "error": "Meta 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
@@ -733,7 +849,7 @@
    "id": "18127081781515048",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ArYyfIrS233cKUSuqx9XZ26\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A8_H-AYgHulQNeT1q9fc8WO\"}}"
   },
   "28|13:00|tiktok|506": {
    "status": "sent",
@@ -749,7 +865,11 @@
    "averageTimeWatched": 2.22
   },
   "28|13:00|youtube|506": {
-   "error": "400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The request specifies an invalid filter parameter.\",\n    \"errors\": [\n      {\n        \"message\": \"The request specifies an invalid filter parameter.\",\n  "
+   "viewCount": "70",
+   "likeCount": "0",
+   "dislikeCount": "0",
+   "favoriteCount": "0",
+   "commentCount": "0"
   },
   "28|21:00|facebook|508": {
    "error": "Meta 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
@@ -758,7 +878,7 @@
    "id": "18122381225120213",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AsMU193CTf4sbxKCcJnAg4y\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Aphx2blWLm1jdqEQ8IL0he0\"}}"
   },
   "28|21:00|tiktok|508": {
    "status": "sent",
@@ -774,7 +894,11 @@
    "averageTimeWatched": 1.61
   },
   "28|21:00|youtube|508": {
-   "error": "400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The request specifies an invalid filter parameter.\",\n    \"errors\": [\n      {\n        \"message\": \"The request specifies an invalid filter parameter.\",\n  "
+   "viewCount": "69",
+   "likeCount": "0",
+   "dislikeCount": "0",
+   "favoriteCount": "0",
+   "commentCount": "0"
   },
   "29|13:00|facebook|702": {
    "error": "Meta 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
@@ -783,7 +907,7 @@
    "id": "18114926939628691",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Aw60yzCpmMZ8WaXo35weBvB\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A4RIl31ybS63FAVeVE20qtW\"}}"
   },
   "29|13:00|tiktok|702": {
    "status": "sent",
@@ -799,7 +923,11 @@
    "averageTimeWatched": 3.17
   },
   "29|13:00|youtube|702": {
-   "error": "400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The request specifies an invalid filter parameter.\",\n    \"errors\": [\n      {\n        \"message\": \"The request specifies an invalid filter parameter.\",\n  "
+   "viewCount": "487",
+   "likeCount": "0",
+   "dislikeCount": "0",
+   "favoriteCount": "0",
+   "commentCount": "0"
   },
   "29|21:00|facebook|703": {
    "error": "Meta 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
@@ -808,7 +936,7 @@
    "id": "18145194166649956",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AHxGD79GrdHWgcjR9sfdCan\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AEemAXCk67nl_o-J1xtlrHb\"}}"
   },
   "29|21:00|tiktok|703": {
    "status": "sent",
@@ -824,7 +952,11 @@
    "averageTimeWatched": 2.95
   },
   "29|21:00|youtube|703": {
-   "error": "400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The request specifies an invalid filter parameter.\",\n    \"errors\": [\n      {\n        \"message\": \"The request specifies an invalid filter parameter.\",\n  "
+   "viewCount": "176",
+   "likeCount": "0",
+   "dislikeCount": "0",
+   "favoriteCount": "0",
+   "commentCount": "0"
   },
   "2|13:00|facebook|3": {
    "error": "Meta 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
@@ -833,7 +965,7 @@
    "id": "18167197135539059",
    "comments_count": 0,
    "like_count": 1,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AoGxyTyYWE_twB20yrWFcrk\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AiFDnJw-cBDF05JEPtcyGoB\"}}"
   },
   "2|13:00|tiktok|3": {
    "status": "sent",
@@ -849,7 +981,11 @@
    "averageTimeWatched": 2.73
   },
   "2|13:00|youtube|3": {
-   "error": "400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The request specifies an invalid filter parameter.\",\n    \"errors\": [\n      {\n        \"message\": \"The request specifies an invalid filter parameter.\",\n  "
+   "viewCount": "25",
+   "likeCount": "0",
+   "dislikeCount": "0",
+   "favoriteCount": "0",
+   "commentCount": "0"
   },
   "2|21:00|facebook|4": {
    "error": "Meta 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
@@ -858,7 +994,7 @@
    "id": "18103101023663981",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AXcHNGV85GSImBVO3mdnfgj\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AWE7LGH5proksYslaXW-Ap0\"}}"
   },
   "2|21:00|tiktok|4": {
    "status": "sent",
@@ -874,7 +1010,11 @@
    "averageTimeWatched": 1.49
   },
   "2|21:00|youtube|4": {
-   "error": "400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The request specifies an invalid filter parameter.\",\n    \"errors\": [\n      {\n        \"message\": \"The request specifies an invalid filter parameter.\",\n  "
+   "viewCount": "6",
+   "likeCount": "0",
+   "dislikeCount": "0",
+   "favoriteCount": "0",
+   "commentCount": "0"
   },
   "30|13:00|facebook|510": {
    "error": "Meta 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
@@ -883,7 +1023,7 @@
    "id": "18236661901333714",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AXFSTgJu_ee5r4S49uSe9Bw\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AFq3BzAx8uLprhKe0KX82_0\"}}"
   },
   "30|13:00|tiktok|510": {
    "status": "sent",
@@ -899,7 +1039,11 @@
    "averageTimeWatched": 3.11
   },
   "30|13:00|youtube|510": {
-   "error": "400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The request specifies an invalid filter parameter.\",\n    \"errors\": [\n      {\n        \"message\": \"The request specifies an invalid filter parameter.\",\n  "
+   "viewCount": "804",
+   "likeCount": "4",
+   "dislikeCount": "0",
+   "favoriteCount": "0",
+   "commentCount": "0"
   },
   "30|21:00|facebook|704": {
    "error": "Meta 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
@@ -908,7 +1052,7 @@
    "id": "18090475634584814",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AHkA1aCmP009EPIXs1QHUqn\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ALfe08eJF9pkx6VXEy3aUET\"}}"
   },
   "30|21:00|tiktok|704": {
    "status": "sent",
@@ -924,7 +1068,11 @@
    "averageTimeWatched": 1.94
   },
   "30|21:00|youtube|704": {
-   "error": "400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The request specifies an invalid filter parameter.\",\n    \"errors\": [\n      {\n        \"message\": \"The request specifies an invalid filter parameter.\",\n  "
+   "viewCount": "38",
+   "likeCount": "0",
+   "dislikeCount": "0",
+   "favoriteCount": "0",
+   "commentCount": "0"
   },
   "31|13:00|facebook|705": {
    "error": "Meta 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
@@ -933,7 +1081,7 @@
    "id": "18124660193605292",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A-QL8OkcukGMNKQkRXbYZbk\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AmkIZ7BVtlWsGhpNfAQxdkk\"}}"
   },
   "31|13:00|tiktok|705": {
    "status": "sent",
@@ -949,7 +1097,11 @@
    "averageTimeWatched": 0
   },
   "31|13:00|youtube|705": {
-   "error": "400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The request specifies an invalid filter parameter.\",\n    \"errors\": [\n      {\n        \"message\": \"The request specifies an invalid filter parameter.\",\n  "
+   "viewCount": "5",
+   "likeCount": "0",
+   "dislikeCount": "0",
+   "favoriteCount": "0",
+   "commentCount": "0"
   },
   "31|21:00|facebook|511": {
    "error": "Meta 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
@@ -968,7 +1120,11 @@
    "averageTimeWatched": 0
   },
   "31|21:00|youtube|511": {
-   "error": "400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The request specifies an invalid filter parameter.\",\n    \"errors\": [\n      {\n        \"message\": \"The request specifies an invalid filter parameter.\",\n  "
+   "viewCount": "0",
+   "likeCount": "0",
+   "dislikeCount": "0",
+   "favoriteCount": "0",
+   "commentCount": "0"
   },
   "32|13:00|facebook|611": {
    "error": "Meta 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
@@ -987,7 +1143,11 @@
    "averageTimeWatched": 0
   },
   "32|13:00|youtube|611": {
-   "error": "400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The request specifies an invalid filter parameter.\",\n    \"errors\": [\n      {\n        \"message\": \"The request specifies an invalid filter parameter.\",\n  "
+   "viewCount": "0",
+   "likeCount": "0",
+   "dislikeCount": "0",
+   "favoriteCount": "0",
+   "commentCount": "0"
   },
   "32|21:00|facebook|706": {
    "error": "Meta 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
@@ -1006,7 +1166,11 @@
    "averageTimeWatched": 0
   },
   "32|21:00|youtube|706": {
-   "error": "400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The request specifies an invalid filter parameter.\",\n    \"errors\": [\n      {\n        \"message\": \"The request specifies an invalid filter parameter.\",\n  "
+   "viewCount": "0",
+   "likeCount": "0",
+   "dislikeCount": "0",
+   "favoriteCount": "0",
+   "commentCount": "0"
   },
   "3|13:00|facebook|5": {
    "error": "Meta 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
@@ -1015,7 +1179,7 @@
    "id": "18391147903237428",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Axs8VgD8-YI1ECTspzhrG0v\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AcE_BADNRAN9IHTOPYBvp7k\"}}"
   },
   "3|13:00|tiktok|5": {
    "status": "sent",
@@ -1031,7 +1195,11 @@
    "averageTimeWatched": 2.93
   },
   "3|13:00|youtube|5": {
-   "error": "400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The request specifies an invalid filter parameter.\",\n    \"errors\": [\n      {\n        \"message\": \"The request specifies an invalid filter parameter.\",\n  "
+   "viewCount": "785",
+   "likeCount": "2",
+   "dislikeCount": "0",
+   "favoriteCount": "0",
+   "commentCount": "0"
   },
   "3|21:00|facebook|6": {
    "error": "Meta 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
@@ -1040,7 +1208,7 @@
    "id": "18095086553699300",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AlDEiOx18iltJsmHisomyCJ\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A9RCZbWlLNiuMA_gh0EXIGY\"}}"
   },
   "3|21:00|tiktok|6": {
    "status": "sent",
@@ -1056,7 +1224,11 @@
    "averageTimeWatched": 1.38
   },
   "3|21:00|youtube|6": {
-   "error": "400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The request specifies an invalid filter parameter.\",\n    \"errors\": [\n      {\n        \"message\": \"The request specifies an invalid filter parameter.\",\n  "
+   "viewCount": "22",
+   "likeCount": "0",
+   "dislikeCount": "0",
+   "favoriteCount": "0",
+   "commentCount": "0"
   },
   "3|22:30|facebook|201": {
    "error": "Meta 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
@@ -1065,7 +1237,7 @@
    "id": "18113139967908665",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Ab_3Epqw7EbjBdYPUhTj_6v\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A3GkTIqZ57aVnyIKsgvzZA2\"}}"
   },
   "3|22:30|tiktok|201": {
    "status": "sent",
@@ -1081,7 +1253,11 @@
    "averageTimeWatched": 1.95
   },
   "3|22:30|youtube|201": {
-   "error": "400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The request specifies an invalid filter parameter.\",\n    \"errors\": [\n      {\n        \"message\": \"The request specifies an invalid filter parameter.\",\n  "
+   "viewCount": "212",
+   "likeCount": "0",
+   "dislikeCount": "0",
+   "favoriteCount": "0",
+   "commentCount": "0"
   },
   "4|13:00|facebook|102": {
    "error": "Meta 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
@@ -1090,7 +1266,7 @@
    "id": "18102916406545117",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AQNfCHY-StG12xx9bSmKrD4\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AFeoS8J83Z8EP6qDNlYcnre\"}}"
   },
   "4|13:00|tiktok|102": {
    "status": "sent",
@@ -1106,19 +1282,23 @@
    "averageTimeWatched": 1.06
   },
   "4|13:00|youtube|102": {
-   "error": "400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The request specifies an invalid filter parameter.\",\n    \"errors\": [\n      {\n        \"message\": \"The request specifies an invalid filter parameter.\",\n  "
+   "viewCount": "107",
+   "likeCount": "2",
+   "dislikeCount": "0",
+   "favoriteCount": "0",
+   "commentCount": "0"
   },
   "4|21:00|facebook|1": {
    "error": "Meta 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
   },
   "4|21:00|facebook|8": {
-   "error": "Meta 400: {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (video_insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AuCzWrgUHpaRjZDvee3ct7E\"}}"
+   "error": "Meta 400: {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (video_insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AJxj4ZLKChOvDa8sbVxvccy\"}}"
   },
   "4|21:00|instagram|1": {
    "id": "18122098763601873",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Ayllg1Humj1a5kG3zHdOIeq\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ALI5BNzcyF1fn6WU8_vaXNW\"}}"
   },
   "4|21:00|tiktok|1": {
    "status": "sent",
@@ -1137,10 +1317,18 @@
    "error": "Buffer: [{'message': 'Post not found', 'path': ['post'], 'extensions': {'code': 'NOT_FOUND'}}]"
   },
   "4|21:00|youtube|1": {
-   "error": "400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The request specifies an invalid filter parameter.\",\n    \"errors\": [\n      {\n        \"message\": \"The request specifies an invalid filter parameter.\",\n  "
+   "viewCount": "1259",
+   "likeCount": "6",
+   "dislikeCount": "0",
+   "favoriteCount": "0",
+   "commentCount": "0"
   },
   "4|21:00|youtube|8": {
-   "error": "400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The request specifies an invalid filter parameter.\",\n    \"errors\": [\n      {\n        \"message\": \"The request specifies an invalid filter parameter.\",\n  "
+   "viewCount": "29",
+   "likeCount": "0",
+   "dislikeCount": "0",
+   "favoriteCount": "0",
+   "commentCount": "0"
   },
   "5|13:00|facebook|104": {
    "error": "Meta 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
@@ -1149,7 +1337,7 @@
    "id": "18120570062613719",
    "comments_count": 0,
    "like_count": 3,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A99QZR7mOIRybV2EdOi19V-\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AavPRr2dvX3zif3rF7hT-hb\"}}"
   },
   "5|13:00|tiktok|104": {
    "status": "sent",
@@ -1165,7 +1353,11 @@
    "averageTimeWatched": 1.49
   },
   "5|13:00|youtube|104": {
-   "error": "400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The request specifies an invalid filter parameter.\",\n    \"errors\": [\n      {\n        \"message\": \"The request specifies an invalid filter parameter.\",\n  "
+   "viewCount": "170",
+   "likeCount": "1",
+   "dislikeCount": "0",
+   "favoriteCount": "0",
+   "commentCount": "0"
   },
   "5|21:00|facebook|8": {
    "error": "Meta 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
@@ -1174,7 +1366,7 @@
    "id": "18361974487270959",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Afg2-_DjoMD743Rfpw1j1wY\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A7WXJVjo5MuQyzt4ghFXJ4T\"}}"
   },
   "5|21:00|tiktok|8": {
    "status": "sent",
@@ -1190,7 +1382,11 @@
    "averageTimeWatched": 2.01
   },
   "5|21:00|youtube|8": {
-   "error": "400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The request specifies an invalid filter parameter.\",\n    \"errors\": [\n      {\n        \"message\": \"The request specifies an invalid filter parameter.\",\n  "
+   "viewCount": "29",
+   "likeCount": "0",
+   "dislikeCount": "0",
+   "favoriteCount": "0",
+   "commentCount": "0"
   },
   "6|13:00|facebook|7": {
    "error": "Meta 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
@@ -1209,7 +1405,11 @@
    "averageTimeWatched": 2.65
   },
   "6|13:00|youtube|7": {
-   "error": "400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The request specifies an invalid filter parameter.\",\n    \"errors\": [\n      {\n        \"message\": \"The request specifies an invalid filter parameter.\",\n  "
+   "viewCount": "489",
+   "likeCount": "3",
+   "dislikeCount": "0",
+   "favoriteCount": "0",
+   "commentCount": "0"
   },
   "6|21:00|facebook|12": {
    "error": "Meta 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
@@ -1218,7 +1418,7 @@
    "id": "18023609888738756",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"APzI3OjziVY3W5HpNtyhURr\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AhfY4RBFV9RWTSeExhp1U5S\"}}"
   },
   "6|21:00|tiktok|12": {
    "status": "sent",
@@ -1234,7 +1434,11 @@
    "averageTimeWatched": 1.44
   },
   "6|21:00|youtube|12": {
-   "error": "400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The request specifies an invalid filter parameter.\",\n    \"errors\": [\n      {\n        \"message\": \"The request specifies an invalid filter parameter.\",\n  "
+   "viewCount": "46",
+   "likeCount": "0",
+   "dislikeCount": "0",
+   "favoriteCount": "0",
+   "commentCount": "0"
   },
   "7|13:00|facebook|9": {
    "error": "Meta 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
@@ -1243,7 +1447,7 @@
    "id": "18007091270808079",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AWo84N1OwOb40GCvyZiH3wu\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AYrszkg3NYkXjvXFHCbk-GL\"}}"
   },
   "7|13:00|tiktok|9": {
    "status": "sent",
@@ -1259,7 +1463,11 @@
    "averageTimeWatched": 1.87
   },
   "7|13:00|youtube|9": {
-   "error": "400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The request specifies an invalid filter parameter.\",\n    \"errors\": [\n      {\n        \"message\": \"The request specifies an invalid filter parameter.\",\n  "
+   "viewCount": "403",
+   "likeCount": "0",
+   "dislikeCount": "0",
+   "favoriteCount": "0",
+   "commentCount": "0"
   },
   "7|21:00|facebook|14": {
    "error": "Meta 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
@@ -1268,7 +1476,7 @@
    "id": "18121991878797410",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AGToDgk4q7s5ii2KxJvdI68\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AmoYQB8YuBO1tnRRyAWMNk7\"}}"
   },
   "7|21:00|tiktok|14": {
    "status": "sent",
@@ -1284,7 +1492,11 @@
    "averageTimeWatched": 1.81
   },
   "7|21:00|youtube|14": {
-   "error": "400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The request specifies an invalid filter parameter.\",\n    \"errors\": [\n      {\n        \"message\": \"The request specifies an invalid filter parameter.\",\n  "
+   "viewCount": "295",
+   "likeCount": "1",
+   "dislikeCount": "0",
+   "favoriteCount": "0",
+   "commentCount": "0"
   },
   "8|21:00|facebook|301": {
    "error": "Meta 403: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\""
@@ -1293,7 +1505,7 @@
    "id": "18130656691926369",
    "comments_count": 0,
    "like_count": 0,
-   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AMwFj-bvo6u0igY-WnOkrKW\"}}"
+   "insights_error": "Meta 400: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AJNJZrKEdPLxAlgRriZS8O5\"}}"
   },
   "8|21:00|tiktok|301": {
    "status": "sent",
@@ -1309,7 +1521,11 @@
    "averageTimeWatched": 1.79
   },
   "8|21:00|youtube|301": {
-   "error": "400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The request specifies an invalid filter parameter.\",\n    \"errors\": [\n      {\n        \"message\": \"The request specifies an invalid filter parameter.\",\n  "
+   "viewCount": "87",
+   "likeCount": "0",
+   "dislikeCount": "0",
+   "favoriteCount": "0",
+   "commentCount": "0"
   }
  }
 }
