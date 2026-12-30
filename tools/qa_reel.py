@@ -119,6 +119,15 @@ for r in rows:
         t = r["عنوان_يوتيوب"]; ck("يوتيوب: العنوان ≤ 100 حرف وفيه #Shorts", 0 < len(t) <= 100 and "#Shorts" in t, f"{len(t)}")
 ck("الكابشن مختلف لكل منصة", len({r["الكابشن"] for r in rows}) == len(rows), "")
 
+# 5-ب) الودن والعين الأخيرة على الريل النهائي (محمد 2026-12-30). الأداة مش راكبة = تنبيه بس، والفحص بيكمّل.
+for tool, name, py in (("final_ear.py", "الودن الأخيرة: كلام الريل = السكريبت (أرقام وجمل وكلام زيادة)", os.environ.get("EAR_PY", sys.executable)), ("final_eye.py", "العين الأخيرة: العربي بيتقري ومن اليمين وجوه الكادر", sys.executable)):
+    p = f"{OUTD}/_{tool}.json"; r = subprocess.run([py, os.path.join(os.path.dirname(os.path.abspath(__file__)), tool), p, V], capture_output=True, text=True)
+    if r.returncode in (0, 1) and os.path.exists(p):
+        x = next(iter(json.load(open(p, encoding="utf-8")).values())); os.remove(p)
+        if x["ok"] is None: R.setdefault("warnings", []).append(f"{tool}: {x['note']}")
+        else: ck(name, x["ok"], "؛ ".join(x["issues"]))
+    else: R.setdefault("warnings", []).append(f"{tool} ماشتغلش، والفحص كمّل من غيره: {(r.stdout + r.stderr).strip()[-200:]}")
+
 # 6) فريمات بإطار المنصات للمراجعة بالعين
 times = sorted(set([.3, .8, 1.5] + [round(x, 2) for x in g["hero_times"]] + [x + .5 for x in range(1, int(dur))] + [dur - .4]))
 def overlay(im, kind):
