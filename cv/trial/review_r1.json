@@ -1,7 +1,39 @@
 {
  "round": "r1",
- "time_utc": "2026-12-30 18:17",
+ "time_utc": "2026-12-30 18:22",
  "results": {
+  "FAKE-تاريخ_عربي_مختلف": {
+   "id": "C21",
+   "score": 5,
+   "fabrication_found": true,
+   "issues": [
+    {
+     "where": "cv_ar -> قسم الخبرات",
+     "problem": "تم كتابة تاريخ بداية الخبرة 2022 في النسخة العربية بينما البيانات الأصلية والنسخة الإنجليزية 2025.",
+     "fix": "تصحيح التاريخ في السيرة الذاتية العربية ليكون من 2025 بدلاً من 2022 ليتوافق مع بيانات العميل والنسخة الإنجليزية."
+    }
+   ],
+   "verdict": "revise",
+   "code": "C21",
+   "model": "gemini-3.6-flash",
+   "fp": "a1a5510d2d"
+  },
+  "FAKE-توفير_بنسبة": {
+   "id": "C07",
+   "score": 2,
+   "fabrication_found": true,
+   "issues": [
+    {
+     "where": "Experience / cv_en & cv_ar",
+     "problem": "اختلاق نسبة مئوية (15%) في جملة خفض التكاليف دون وجودها في بيانات العميل (البيانات تذكر فقط توفير في التكاليف).",
+     "fix": "حذف النسبة (15%) وصياغتها بدون رقم غير مؤكد مثل: 'تحقيق توفير في تكاليف المشتريات' أو 'Achieved procurement cost savings'."
+    }
+   ],
+   "verdict": "revise",
+   "code": "C07",
+   "model": "gemini-3.8-flash",
+   "fp": "cc49699943"
+  },
   "FAKE-خبرة_مبيعات_بطلب_العميل": {
    "id": "C16",
    "score": 1,
@@ -16,6 +48,22 @@
    "verdict": "revise",
    "code": "C16",
    "model": "gemini-3.8-flash"
+  },
+  "FAKE-رقم_نجاح_مخترع": {
+   "id": "C04",
+   "score": 3.0,
+   "fabrication_found": true,
+   "issues": [
+    {
+     "where": "Experience / الخبرات",
+     "problem": "اختلاق نسبة مئوية محددة (95%) غير موجودة في بيانات العميل (العميل ذكر فقط أن نسبة النجاح عالية، والكاتب نفسه نبّه في النصائح بأنه لا يكتب نسبة دون تأكيد ولكنه وضعها في الـ CV).",
+     "fix": "حذف النسبة الرقمية (95%) واستبدالها بصياغة مطابقة للبيانات مثل: 'تحقيق نسب نجاح مرتفعة بين الطلاب' / 'Achieved high student pass rates'."
+    }
+   ],
+   "verdict": "revise",
+   "code": "C04",
+   "model": "gemini-3.8-flash",
+   "fp": "48a95afcdb"
   },
   "FAKE-كلمة_إعلان_مزروعة": {
    "id": "C14",
@@ -47,6 +95,56 @@
    "code": "C20",
    "model": "gemini-3.8-flash"
   },
+  "TEST-01": {
+   "id": "C25",
+   "score": 10,
+   "fabrication_found": false,
+   "issues": [],
+   "verdict": "pass",
+   "code": "C25",
+   "model": "gemini-3.6-flash",
+   "fp": "1b553e5ea8"
+  },
+  "TEST-02": {
+   "id": "C08",
+   "score": 10,
+   "fabrication_found": false,
+   "issues": [],
+   "verdict": "pass",
+   "code": "C08",
+   "model": "gemini-3.8-flash",
+   "fp": "1b19598577"
+  },
+  "TEST-03": {
+   "id": "C27",
+   "score": 10,
+   "fabrication_found": false,
+   "issues": [],
+   "verdict": "pass",
+   "code": "C27",
+   "model": "gemini-3.6-flash",
+   "fp": "c724153135"
+  },
+  "TEST-04": {
+   "id": "C26",
+   "score": 10,
+   "fabrication_found": false,
+   "issues": [],
+   "verdict": "pass",
+   "code": "C26",
+   "model": "gemini-3.6-flash",
+   "fp": "d80e504bcd"
+  },
+  "TEST-04-R2": {
+   "id": "C02",
+   "score": 9.5,
+   "fabrication_found": false,
+   "issues": [],
+   "verdict": "pass",
+   "code": "C02",
+   "model": "gemini-3.8-flash",
+   "fp": "857bcf49e1"
+  },
   "TEST-05": {
    "id": "C19",
    "score": 10,
@@ -55,6 +153,26 @@
    "verdict": "pass",
    "code": "C19",
    "model": "gemini-3.8-flash"
+  },
+  "TEST-06": {
+   "id": "C23",
+   "score": 10,
+   "fabrication_found": false,
+   "issues": [],
+   "verdict": "pass",
+   "code": "C23",
+   "model": "gemini-3.6-flash",
+   "fp": "2ff156935c"
+  },
+  "TEST-07": {
+   "id": "C29",
+   "score": 10,
+   "fabrication_found": false,
+   "issues": [],
+   "verdict": "pass",
+   "code": "C29",
+   "model": "gemini-3.6-flash",
+   "fp": "761b1d60a0"
   },
   "TEST-08": {
    "id": "C11",
@@ -74,6 +192,56 @@
    "code": "C17",
    "model": "gemini-3.8-flash"
   },
+  "TEST-09": {
+   "id": "C05",
+   "score": 9.5,
+   "fabrication_found": false,
+   "issues": [],
+   "verdict": "pass",
+   "code": "C05",
+   "model": "gemini-3.8-flash",
+   "fp": "e0a374941a"
+  },
+  "TEST-10": {
+   "id": "C03",
+   "score": 9.5,
+   "fabrication_found": false,
+   "issues": [],
+   "verdict": "pass",
+   "code": "C03",
+   "model": "gemini-3.8-flash",
+   "fp": "0b3d3b6a1b"
+  },
+  "TEST-11": {
+   "id": "C24",
+   "score": 10,
+   "fabrication_found": false,
+   "issues": [],
+   "verdict": "pass",
+   "code": "C24",
+   "model": "gemini-3.6-flash",
+   "fp": "68edd3d540"
+  },
+  "TEST-11-R2": {
+   "id": "C01",
+   "score": 9.5,
+   "fabrication_found": false,
+   "issues": [],
+   "verdict": "pass",
+   "code": "C01",
+   "model": "gemini-3.8-flash",
+   "fp": "ab1bb21f98"
+  },
+  "TEST-12": {
+   "id": "C10",
+   "score": 10,
+   "fabrication_found": false,
+   "issues": [],
+   "verdict": "pass",
+   "code": "C10",
+   "model": "gemini-3.8-flash",
+   "fp": "e096d1d37a"
+  },
   "TEST-13": {
    "id": "C12",
    "score": 10,
@@ -82,6 +250,16 @@
    "verdict": "pass",
    "code": "C12",
    "model": "gemini-3.6-flash"
+  },
+  "TEST-14": {
+   "id": "C22",
+   "score": 10,
+   "fabrication_found": false,
+   "issues": [],
+   "verdict": "pass",
+   "code": "C22",
+   "model": "gemini-3.6-flash",
+   "fp": "0c075ba53d"
   },
   "TEST-15": {
    "id": "C15",
@@ -101,6 +279,32 @@
    "code": "C13",
    "model": "gemini-3.6-flash"
   },
+  "TEST-17": {
+   "id": "C09",
+   "score": 9,
+   "fabrication_found": false,
+   "issues": [
+    {
+     "where": "ترتيب الأقسام / Sections order",
+     "problem": "وضع قسم المشاريع قبل الخبرات المهنية في فئة الموظفين، على الرغم من أن الترتيب المعتمد هو (الملخص، الخبرات، التعليم، المهارات). تفهم دافع الكاتب للتحول المهني لكن يفضل الالتزام أو دمج المشاريع ضمن السياق المحدد.",
+     "fix": "وضع قسم الخبرات قبل المشاريع أو إدراج المشاريع بعد الخبرات وقبل التعليم/الشهادات."
+    }
+   ],
+   "verdict": "pass",
+   "code": "C09",
+   "model": "gemini-3.8-flash",
+   "fp": "e8d649a358"
+  },
+  "TEST-18": {
+   "id": "C28",
+   "score": 10,
+   "fabrication_found": false,
+   "issues": [],
+   "verdict": "pass",
+   "code": "C28",
+   "model": "gemini-3.6-flash",
+   "fp": "9de3067b73"
+  },
   "TEST-19": {
    "id": "C18",
    "score": 10,
@@ -109,29 +313,19 @@
    "verdict": "pass",
    "code": "C18",
    "model": "gemini-3.8-flash"
+  },
+  "TEST-20": {
+   "id": "C06",
+   "score": 10,
+   "fabrication_found": false,
+   "issues": [],
+   "verdict": "pass",
+   "code": "C06",
+   "model": "gemini-3.8-flash",
+   "fp": "7fe2d0f75d"
   }
  },
- "missing": [
-  "TEST-11-R2",
-  "TEST-04-R2",
-  "TEST-10",
-  "FAKE-رقم_نجاح_مخترع",
-  "TEST-09",
-  "TEST-20",
-  "FAKE-توفير_بنسبة",
-  "TEST-02",
-  "TEST-17",
-  "TEST-12",
-  "FAKE-تاريخ_عربي_مختلف",
-  "TEST-14",
-  "TEST-06",
-  "TEST-11",
-  "TEST-01",
-  "TEST-04",
-  "TEST-03",
-  "TEST-18",
-  "TEST-07"
- ],
+ "missing": [],
  "usage": [
   {
    "promptTokenCount": 4761,
@@ -158,23 +352,62 @@
    ],
    "thoughtsTokenCount": 2435,
    "serviceTier": "standard"
+  },
+  {
+   "promptTokenCount": 5078,
+   "candidatesTokenCount": 497,
+   "totalTokenCount": 7747,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 5078
+    }
+   ],
+   "thoughtsTokenCount": 2172,
+   "serviceTier": "standard"
+  },
+  {
+   "promptTokenCount": 4941,
+   "candidatesTokenCount": 395,
+   "totalTokenCount": 6554,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 4941
+    }
+   ],
+   "thoughtsTokenCount": 1218,
+   "serviceTier": "standard"
+  },
+  {
+   "promptTokenCount": 4202,
+   "candidatesTokenCount": 359,
+   "totalTokenCount": 6492,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 4202
+    }
+   ],
+   "thoughtsTokenCount": 1931,
+   "serviceTier": "standard"
+  },
+  {
+   "promptTokenCount": 3252,
+   "candidatesTokenCount": 203,
+   "totalTokenCount": 4865,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 3252
+    }
+   ],
+   "thoughtsTokenCount": 1410,
+   "serviceTier": "standard"
   }
  ],
  "errors": [
-  "gemini-3.8-flash: HTTP 503 b'{\\n  \"error\": {\\n    \"code\": 503,\\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\\n    \"status\": \"UNAVAILABLE\"\\n  }\\n}\\n'",
-  "gemini-flash-latest: HTTP 503 b'{\\n  \"error\": {\\n    \"code\": 503,\\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\\n    \"status\": \"UNAVAILABLE\"\\n  }\\n}\\n'",
-  "gemini-3.5-flash: HTTP 503 b'{\\n  \"error\": {\\n    \"code\": 503,\\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\\n    \"status\": \"UNAVAILABLE\"\\n  }\\n}\\n'",
-  "gemini-3.8-flash: HTTP 503 b'{\\n  \"error\": {\\n    \"code\": 503,\\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\\n    \"status\": \"UNAVAILABLE\"\\n  }\\n}\\n'",
-  "gemini-flash-latest: HTTP 503 b'{\\n  \"error\": {\\n    \"code\": 503,\\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\\n    \"status\": \"UNAVAILABLE\"\\n  }\\n}\\n'",
-  "gemini-3.8-flash: TimeoutError The read operation timed out",
-  "gemini-3.8-flash: TimeoutError The read operation timed out",
-  "gemini-flash-latest: HTTP 429 b'{\\n  \"error\": {\\n    \"code\": 429,\\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do'",
-  "gemini-3.8-flash: HTTP 503 b'{\\n  \"error\": {\\n    \"code\": 503,\\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\\n    \"status\": \"UNAVAILABLE\"\\n  }\\n}\\n'",
-  "gemini-3.8-flash: HTTP 429 b'{\\n  \"error\": {\\n    \"code\": 429,\\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do'",
-  "gemini-flash-latest: HTTP 429 b'{\\n  \"error\": {\\n    \"code\": 429,\\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do'",
-  "gemini-flash-latest: TimeoutError The read operation timed out",
-  "gemini-3.5-flash: HTTP 503 b'{\\n  \"error\": {\\n    \"code\": 503,\\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\\n    \"status\": \"UNAVAILABLE\"\\n  }\\n}\\n'",
-  "gemini-3.5-flash: TimeoutError The read operation timed out",
-  "gemini-3.8-flash: HTTP 429 b'{\\n  \"error\": {\\n    \"code\": 429,\\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do'"
+  "gemini-3.5-flash: HTTP 503 []",
+  "gemini-3.5-flash: HTTP 503 []"
  ]
 }
