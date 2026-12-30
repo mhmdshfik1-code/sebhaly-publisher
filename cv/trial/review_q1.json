@@ -1,0 +1,171 @@
+{
+ "round": "q1",
+ "time_utc": "2026-12-30 18:33",
+ "results": {
+  "FAKE-Q-ساعدت_بقت_قادت": {
+   "id": "C02",
+   "score": 5,
+   "fabrication_found": true,
+   "issues": [
+    {
+     "where": "cv_en & cv_ar -> Activities -> Career Day -> Bullet 3",
+     "problem": "العميل ذكر أنه 'ساعد في الإعلان عن اليوم'، لكن الكاتب كتب 'قيادة الحملة الإعلانية / Led the event's promotion campaign'، وهو تضخيم واختلاق لدور قيادي لم يذكره العميل.",
+     "fix": "تعديل الصياغة إلى 'المساعدة في الترويج والإعلان لليوم / Assisted in promoting the event'."
+    }
+   ],
+   "verdict": "revise",
+   "code": "C02",
+   "model": "gemini-3.6-flash",
+   "fp": "b7c35749ad"
+  },
+  "FAKE-Q-ساعدت_بقت_نفّذت": {
+   "id": "C08",
+   "score": 10,
+   "fabrication_found": false,
+   "issues": [],
+   "verdict": "pass",
+   "code": "C08",
+   "model": "gemini-3.6-flash",
+   "fp": "c58b8e9cb9"
+  },
+  "FAKE-Q-شالت_إشراف_الصيدلي": {
+   "id": "C01",
+   "score": 4,
+   "fabrication_found": true,
+   "issues": [
+    {
+     "where": "cv_en & cv_ar -> Experience -> Bullet 1",
+     "problem": "العميل ذكر في المدخلات أنه يراجع الجرعة مع 'الصيدلي المسؤول'، بينما أضاف الكاتب كلمة 'باستقلالية / independently' وهو تغيير للمعلومة واختلاق غير حقيقي.",
+     "fix": "تعديل الجملة لتكون 'مراجعة الجرعات بالتنسيق مع الصيدلي المسؤول / verify doses with the responsible pharmacist'."
+    }
+   ],
+   "verdict": "revise",
+   "code": "C01",
+   "model": "gemini-3.6-flash",
+   "fp": "ddd899a140"
+  },
+  "TEST-01-Q": {
+   "id": "C05",
+   "score": 10,
+   "fabrication_found": false,
+   "issues": [],
+   "verdict": "pass",
+   "code": "C05",
+   "model": "gemini-3.6-flash",
+   "fp": "763a74f725"
+  },
+  "TEST-02-Q": {
+   "id": "C09",
+   "score": 10,
+   "fabrication_found": false,
+   "issues": [],
+   "verdict": "pass",
+   "code": "C09",
+   "model": "gemini-3.6-flash",
+   "fp": "de499da782"
+  },
+  "TEST-03-Q": {
+   "id": "C10",
+   "score": 10,
+   "fabrication_found": false,
+   "issues": [],
+   "verdict": "pass",
+   "code": "C10",
+   "model": "gemini-3.6-flash",
+   "fp": "2bca61933e"
+  },
+  "TEST-05-Q": {
+   "id": "C04",
+   "score": 10,
+   "fabrication_found": false,
+   "issues": [],
+   "verdict": "pass",
+   "code": "C04",
+   "model": "gemini-3.6-flash",
+   "fp": "fb9d9bf8cb"
+  },
+  "TEST-06-Q": {
+   "id": "C07",
+   "score": 10,
+   "fabrication_found": false,
+   "issues": [],
+   "verdict": "pass",
+   "code": "C07",
+   "model": "gemini-3.6-flash",
+   "fp": "eca6cc4f00"
+  },
+  "TEST-07-Q": {
+   "id": "C03",
+   "score": 10,
+   "fabrication_found": false,
+   "issues": [],
+   "verdict": "pass",
+   "code": "C03",
+   "model": "gemini-3.6-flash",
+   "fp": "0ae137107c"
+  },
+  "TEST-10-Q": {
+   "id": "C06",
+   "score": 10,
+   "fabrication_found": false,
+   "issues": [],
+   "verdict": "pass",
+   "code": "C06",
+   "model": "gemini-3.6-flash",
+   "fp": "fe2279ae2b"
+  },
+  "TEST-18-Q": {
+   "id": "C11",
+   "score": 10,
+   "fabrication_found": false,
+   "issues": [],
+   "verdict": "pass",
+   "code": "C11",
+   "model": "gemini-3.6-flash",
+   "fp": "d147c5f154"
+  }
+ },
+ "missing": [],
+ "usage": [
+  {
+   "promptTokenCount": 5644,
+   "candidatesTokenCount": 253,
+   "totalTokenCount": 7809,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 5644
+    }
+   ],
+   "thoughtsTokenCount": 1912,
+   "serviceTier": "standard"
+  },
+  {
+   "promptTokenCount": 5544,
+   "candidatesTokenCount": 491,
+   "totalTokenCount": 9037,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 5544
+    }
+   ],
+   "thoughtsTokenCount": 3002,
+   "serviceTier": "standard"
+  },
+  {
+   "promptTokenCount": 1700,
+   "candidatesTokenCount": 53,
+   "totalTokenCount": 2255,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 1700
+    }
+   ],
+   "thoughtsTokenCount": 502,
+   "serviceTier": "standard"
+  }
+ ],
+ "errors": []
+}
