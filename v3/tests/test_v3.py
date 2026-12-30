@@ -28,4 +28,11 @@ sp = json.load(open(os.path.join(ROOT, "v3", "specs", "705.json"), encoding="utf
 assert review({**sp, **coverage(v4, 15.1)})["ok"] and not review({**sp, **coverage(one, 11.0)})["ok"]       # راوي للهوك بس = مرفوض
 assert not review({k: v for k, v in sp.items() if k != "voice_talk"})["ok"]                                   # من غير قياس = مرفوض
 assert all(review(json.load(open(f, encoding="utf-8")))["ok"] for f in glob.glob(os.path.join(ROOT, "v3", "specs", "*.json")))
+sys.path.insert(0, os.path.join(ROOT, "tools"))
+from final_ear import compare
+L = ["صَوَّرْت تِسْعين صورَة", "كَريم صَوَّر البُرْجَر مِن كُل حِتَّة"]
+assert compare(L, ["صورت 90 صورة كريم صور البرجر من كل حتة"])[0] == []                                   # رقم بالحروف أو بالأرقام واحد
+assert compare(L, ["صورت 70 صورة كريم صور البرجر من كل حتة"])[0][0][0] == "رقم مختلف"
+assert compare(L, ["صورت 90 صورة"])[0][0][0] == "جملة ناقصة أو متغيرة"
+assert compare(L, ["صورت 90 صورة ساركاستيك كريم صور البرجر من كل حته"])[0] == [("كلمة زيادة", "ساركاستيك")]
 print("OK")

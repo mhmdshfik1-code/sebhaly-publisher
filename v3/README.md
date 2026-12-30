@@ -8,7 +8,7 @@
 | 3. الكاتب | 5 هوكات لكل فكرة، والمراجع يختار | `v3/صوت_سيبهالي.md`، ملفات 10 و11 و8 و9، بريف `montage/templates/brief_template.md`، `قناتك_جاهزة/prompts/niche+script`، `voice/scripts/`، كاتب الـ CV (ملف 14)، `umbrella/catalog.py` و`trial/` | مع كل دفعة |
 | 4. مسؤول الواجهة | عنوان + غلاف + أول فريم + وصف | عناوين وكابشنات `*/schedule_*.py` و`swap_6xx.py`، `tags()` في `publisher/youtube.py`، `umbrella/build_page.py`، `هوية/` | مع كل ريل |
 | 5. المونتير | الريندر والصوت والتوقيت | reelkit2 وkit_v2، كل `make_*.py`، `montage/studio.py`، `voice/voice.py`، مكتبة المؤثرات (21)، `umbrella/render.py` | مع كل ريل |
-| 6. المراجع المستقل | حد 8.5 وحق الرفض | `tools/qa_reel.py` ← `v2/reviewer/score.py` ← `v3/reviewer/score_v3.py`، فحص النطق بودنين، `umbrella/review.py`، مراجع الـ CV (14)، `قناتك_جاهزة/prompts/reviewer` | قبل كل نشر |
+| 6. المراجع المستقل | حد 8.5 وحق الرفض | `tools/qa_reel.py` (وجواه `final_ear.py` و`final_eye.py`) ← `v2/reviewer/score.py` ← `v3/reviewer/score_v3.py`، فحص النطق بودنين، `umbrella/review.py`، مراجع الـ CV (14)، `قناتك_جاهزة/prompts/reviewer` | قبل كل نشر |
 | 7. الناشر | زي ما هو | `publisher/main,youtube,meta,buffer,common`، `publish.yml`، الاحتياطي 12:57 و20:57 | يومي |
 | 8. محلل الاحتفاظ والجمهور | الوقعة بالثانية + الكومنتات + «النجاح يتعاد» | `publisher/retention.py`، `winners.py`، `audit.py`، `caps.py`، `v3/export_timelines.py`، `v2/analysis/inventory.py`، ملفات 13 و16 | الأحد والجمعة |
 
@@ -19,7 +19,8 @@
 2. طلب واحد: نص الريلز سؤال مفتوح، والنص «الهدية في الكابشن، احفظها» من `v3/هدايا.md`.
 3. الغلاف 3 كلمات بالكتير ومابيكررش العنوان. 10 عناوين يفضل منهم 2.
 4. مافيش 5 ورا بعض بنفس القالب، ولا شخصية AI بتقول إنها خبير: https://support.google.com/youtube/answer/1311392
-5. الدرجة بتمسك الوحش بس. الحكم للأرقام بعد 72 ساعة.
+5. الريل النهائي بيعدّي على الودن الأخيرة (faster-whisper) والعين الأخيرة (tesseract)، طلب محمد 2026-12-30. التركيب: `pip install faster-whisper` و`apt-get install tesseract-ocr-ara`. لو الأداة ماركبتش: تنبيه والنشر يكمّل.
+6. الدرجة بتمسك الوحش بس. الحكم للأرقام بعد 72 ساعة.
 
 ## الكومنتات: 4 أكوام (الرد أقل من 30 كلمة)
 | الكوم | الرد |
