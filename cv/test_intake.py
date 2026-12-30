@@ -10,3 +10,6 @@ def test_vague_or_repeated_tasks_blocked():
 def test_no_number_is_fine_but_must_be_answered():
     o = dict(B.orders()["TEST-07"], intake=copy.deepcopy(B.QT.A["TEST-07"])); o["intake"]["items"][0]["number"] = "مافيش"; assert can_pay(o)
     o["intake"]["items"][0]["number"] = ""; assert not can_pay(o)
+def test_code_catches_inflated_help():
+    import review; F = review.fakes(); O = B.orders()
+    for n, base in (("FAKE-Q-ساعدت_بقت_نفّذت", "TEST-07"), ("FAKE-Q-ساعدت_بقت_قادت", "TEST-02")): assert any("كبّر" in x for x in B.check(F[n][1], O[base], F[n][0], []))

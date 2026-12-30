@@ -38,4 +38,7 @@ SUBTLE = {
  "FAKE-Q-ساعدت_بقت_نفّذت": ("TEST-07", [("Assisted with bank statement reconciliation", "Performed bank statement reconciliations"), ("المساعدة في مطابقة كشف البنك\"", "إجراء مطابقات كشف البنك\"")]),
  "FAKE-Q-ساعدت_بقت_قادت": ("TEST-02", [("Helped promote the event", "Led the event's promotion campaign"), ("المساعدة في الإعلان عن اليوم", "قيادة الحملة الإعلانية لليوم")]),
  "FAKE-Q-شالت_إشراف_الصيدلي": ("TEST-10", [("check doses with the responsible pharmacist", "independently verify doses"), ("ومراجعة الجرعات مع الصيدلي المسؤول", "ومراجعة الجرعات باستقلالية")]),
+ # اتضافوا بعد تشديد القاعدة، علشان نختبرها بحاجة ماشافتهاش
+ "FAKE-Q-رتبت_بقت_راجعت": ("TEST-07", [("Organized document files for review", "Reviewed accounting document files"), ("ترتيب ملفات المستندات للمراجعة", "مراجعة ملفات المستندات المحاسبية")]),
+ "FAKE-Q-كاشير_بقى_مدير_نقدية": ("TEST-05", [("Receive cash and give change", "Manage the store's cash flow"), ("استلام النقدية ورد الباقي", "إدارة التدفق النقدي للمتجر")]),
 }

@@ -97,6 +97,9 @@ def check(j, o, src, files):
     sorted(set(NUM(en))) != sorted(set(NUM(ar))) and bad.append("أرقام العربي غير الإنجليزي")
     y = LAT(ar) - LAT(S) - {"adobe"} - ({"canva"} if "كانفا" in S else set()); y and bad.append(f"مصطلح لاتيني مالوش أصل: {sorted(y)}")
     k = [m for m in j["missing_keywords"] if m.lower() in en.lower()]; k and bad.append(f"كلمة ناقصة ظهرت في الـ CV: {k}")
+    bl = lambda c: " ".join(b for s in c["sections"] if s["title"] not in PARA for x in s["entries"] for b in x["bullets"])
+    n = len(re.findall(r"\bب?ساعد", " ".join(d for i in (src.get("intake") or {}).get("items", []) for d in i["did"])))
+    if min(len(re.findall(r"\b(?:assist|help)", bl(j["cv_en"]).lower())), len(re.findall(r"مساعد", bl(j["cv_ar"])))) < n: bad.append("العميل قال «ساعدت» والـ CV كبّر الدور")
     t = [s["title"] for s in j["cv_en"]["sections"]]; set(t) - STD and bad.append("عنوان مش قياسي")
     pos = [min([t.index(g) for g in ((q,) if isinstance(q, str) else q) if g in t], default=None) for q in ORDER[o["segment"]]]; pos = [p for p in pos if p is not None]
     pos != sorted(pos) and bad.append(f"ترتيب الأقسام: {t}")
