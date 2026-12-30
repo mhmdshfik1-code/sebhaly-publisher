@@ -18,11 +18,14 @@ def tags(description):
 
 def stats(ids):
     """views/likes/comments for our own videos (videos.list; needs a read scope on the token — best effort)."""
-    tok = access_token()
-    r = requests.get("https://www.googleapis.com/youtube/v3/videos", params=dict(part="statistics", id=",".join(ids)),
-                     headers={"Authorization": f"Bearer {tok}"}, timeout=30)
-    if r.status_code >= 400: return {"error": f"{r.status_code} {r.text[:200]}"}
-    return {i["id"]: i["statistics"] for i in r.json().get("items", [])}
+    # videos.list بياخد 50 id بالكتير؛ 51+ بيرجع 400 «invalid filter parameter» (حصل 2026-12-29 عند 52 فيديو)
+    tok, out, ids = access_token(), {}, list(ids)
+    for n in range(0, len(ids), 50):
+        r = requests.get("https://www.googleapis.com/youtube/v3/videos", params=dict(part="statistics", id=",".join(ids[n:n+50])),
+                         headers={"Authorization": f"Bearer {tok}"}, timeout=30)
+        if r.status_code >= 400: return {"error": f"{r.status_code} {r.text[:200]}"}
+        out.update({i["id"]: i["statistics"] for i in r.json().get("items", [])})
+    return out
 
 def followers(handle="@sebhalyeg"):
     """subscriberCount of our channel (channels.list forHandle); None + reason if hidden or refused."""
