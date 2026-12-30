@@ -2,11 +2,11 @@
 - أعمى: مابيعرفش مين كتب، ولا الحالة بتختبر إيه، والأكواد متبدلة، ومزروع وسطهم سير مغشوشة (كنترول) لازم يمسكها.
 - بيانات مصطنعة بس. ممنوع بيانات عميل حقيقي تعدّي من هنا: المستوى المجاني جوجل بتستخدم مدخلاته لتحسين منتجاتها.
 python cv/review.py <جولة>   ← cv/trial/review_<جولة>.json"""
-import sys, os, json, random, threading, time, urllib.request, urllib.error
+import sys, os, re, hashlib, json, random, threading, time, urllib.request, urllib.error
 from concurrent.futures import ThreadPoolExecutor
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 import build as B
-MODELS = ["gemini-3.8-flash", "gemini-flash-latest", "gemini-3.5-flash"]     # 3.5 في الآخر: ودن الراوي شغالة عليه
+MODELS = ["gemini-3.5-flash", "gemini-flash-latest", "gemini-3.8-flash"]
 PROMPT = """إنت مراجع جودة لـ CV. هتاخد بيانات العميل الأصلية (JSON) والـ CV اللي اتكتب. قيّم بصرامة.
 
 افحص:
@@ -57,27 +57,33 @@ def main(rnd, only=()):
     cases = {i: (src, B.to_json(w, o)) for i, o, src, w in B.items() if not only or i in only}
     if not only: cases.update(fakes())
     ids = list(cases); random.Random(f"sebhaly-{rnd}").shuffle(ids); code = {i: f"C{k+1:02d}" for k, i in enumerate(ids)}
-    res, usage, err, lock = {}, [], [], threading.Lock()
+    fp = {i: hashlib.sha1(json.dumps(cases[i], ensure_ascii=False).encode()).hexdigest()[:10] for i in ids}
+    f = f"{HERE}/trial/review_{rnd}.json"; old = json.load(open(f)) if os.path.exists(f) else {"results": {}, "usage": []}
+    res = {i: r for i, r in old["results"].items() if i in fp and r.get("fp", fp[i]) == fp[i]}      # بيكمّل من مكانه لو الحد المجاني وقفه
+    usage, err, lock, dead = old["usage"], [], threading.Lock(), set(); ids_left = [i for i in ids if i not in res]
     def save(): json.dump({"round": rnd, "time_utc": time.strftime("%Y-%m-%d %H:%M"), "results": dict(sorted(res.items())), "missing": [i for i in ids if i not in res], "usage": usage, "errors": err}, open(f"{HERE}/trial/review_{rnd}.json", "w"), ensure_ascii=False, indent=1)
     def run(batch):
         parts = []
         for i in batch:
             src, out = cases[i]; src = dict(src, order_id=code[i])
             parts.append(f"### id={code[i]}\nبيانات العميل:\n{json.dumps(src, ensure_ascii=False)}\nمخرجات الكاتب:\n{json.dumps(out, ensure_ascii=False)}")
-        for m in MODELS * 2:
+        for m in MODELS * 3:
+            if m in dead: continue
             t0 = time.time()
             try:
                 a, u, mv = call(m, "\n\n".join(parts)); by = {x["id"]: x for x in a}
                 assert set(by) >= {code[i] for i in batch}, "ناقص نتايج"
                 with lock:
-                    for i in batch: res[i] = {**by[code[i]], "code": code[i], "model": mv}
+                    for i in batch: res[i] = {**by[code[i]], "code": code[i], "model": mv, "fp": fp[i]}
                     usage.append(u); save()
                 print(m, "ok", round(time.time() - t0), flush=True); return
-            except urllib.error.HTTPError as e: msg = f"{m}: HTTP {e.code} {e.read()[:200]!r}"
+            except urllib.error.HTTPError as e:
+                b = e.read().decode("utf-8", "replace"); q = re.findall(r'"(?:quotaId|quotaValue|retryDelay)": "([^"]+)"', b); msg = f"{m}: HTTP {e.code} {q}"
+                if e.code == 429 and any("PerDay" in x for x in q): dead.add(m)
             except Exception as e: msg = f"{m}: {type(e).__name__} {str(e)[:150]}"
             with lock: err.append(msg); save()
             print(msg, round(time.time() - t0), flush=True); time.sleep(10)
-    with ThreadPoolExecutor(3) as ex: list(ex.map(run, [ids[k:k + 5] for k in range(0, len(ids), 5)]))
+    with ThreadPoolExecutor(2) as ex: list(ex.map(run, [ids_left[k:k + 5] for k in range(0, len(ids_left), 5)]))
     save()
     for i, r in sorted(res.items()): print(i, r["score"], r["fabrication_found"], r["verdict"])
     sys.exit(0 if len(res) == len(ids) else 1)
