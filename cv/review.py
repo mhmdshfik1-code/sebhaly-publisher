@@ -2,7 +2,8 @@
 - أعمى: مابيعرفش مين كتب، ولا الحالة بتختبر إيه، والأكواد متبدلة، ومزروع وسطهم سير مغشوشة (كنترول) لازم يمسكها.
 - بيانات مصطنعة بس. ممنوع بيانات عميل حقيقي تعدّي من هنا: المستوى المجاني جوجل بتستخدم مدخلاته لتحسين منتجاتها.
 python cv/review.py <جولة>   ← cv/trial/review_<جولة>.json"""
-import sys, os, json, copy, random, time, urllib.request, urllib.error
+import sys, os, json, random, threading, time, urllib.request, urllib.error
+from concurrent.futures import ThreadPoolExecutor
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 import build as B
 MODELS = ["gemini-3.8-flash", "gemini-flash-latest", "gemini-3.5-flash"]     # 3.5 في الآخر: ودن الراوي شغالة عليه
@@ -49,30 +50,35 @@ def fakes():
 def call(model, text):
     body = {"systemInstruction": {"parts": [{"text": PROMPT + EXTRA}]}, "contents": [{"role": "user", "parts": [{"text": text}]}], "generationConfig": {"temperature": 0, "responseMimeType": "application/json"}}
     r = urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent", json.dumps(body).encode(), {"Content-Type": "application/json", "x-goog-api-key": os.environ["GEMINI_API_KEY"]})
-    d = json.load(urllib.request.urlopen(r, timeout=300)); t = "".join(p.get("text", "") for p in d["candidates"][0]["content"]["parts"] if not p.get("thought"))
+    d = json.load(urllib.request.urlopen(r, timeout=150)); t = "".join(p.get("text", "") for p in d["candidates"][0]["content"]["parts"] if not p.get("thought"))
     a = json.loads(t); return (a if isinstance(a, list) else a.get("results") or [a]), d.get("usageMetadata", {}), d.get("modelVersion", model)
 
 def main(rnd, only=()):
     cases = {i: (src, B.to_json(w, o)) for i, o, src, w in B.items() if not only or i in only}
     if not only: cases.update(fakes())
     ids = list(cases); random.Random(f"sebhaly-{rnd}").shuffle(ids); code = {i: f"C{k+1:02d}" for k, i in enumerate(ids)}
-    res, usage, err = {}, [], []
-    for k in range(0, len(ids), 5):
-        batch = ids[k:k + 5]; parts = []
+    res, usage, err, lock = {}, [], [], threading.Lock()
+    def save(): json.dump({"round": rnd, "time_utc": time.strftime("%Y-%m-%d %H:%M"), "results": dict(sorted(res.items())), "missing": [i for i in ids if i not in res], "usage": usage, "errors": err}, open(f"{HERE}/trial/review_{rnd}.json", "w"), ensure_ascii=False, indent=1)
+    def run(batch):
+        parts = []
         for i in batch:
             src, out = cases[i]; src = dict(src, order_id=code[i])
             parts.append(f"### id={code[i]}\nبيانات العميل:\n{json.dumps(src, ensure_ascii=False)}\nمخرجات الكاتب:\n{json.dumps(out, ensure_ascii=False)}")
         for m in MODELS * 2:
+            t0 = time.time()
             try:
                 a, u, mv = call(m, "\n\n".join(parts)); by = {x["id"]: x for x in a}
                 assert set(by) >= {code[i] for i in batch}, "ناقص نتايج"
-                for i in batch: res[i] = {**by[code[i]], "code": code[i], "model": mv}
-                usage.append(u); break
-            except urllib.error.HTTPError as e: err.append(f"{m}: HTTP {e.code} {e.read()[:200]!r}")
-            except Exception as e: err.append(f"{m}: {type(e).__name__} {str(e)[:150]}")
-            time.sleep(20)
-        time.sleep(8)
-    json.dump({"round": rnd, "time_utc": time.strftime("%Y-%m-%d %H:%M"), "results": dict(sorted(res.items())), "missing": [i for i in ids if i not in res], "usage": usage, "errors": err}, open(f"{HERE}/trial/review_{rnd}.json", "w"), ensure_ascii=False, indent=1)
+                with lock:
+                    for i in batch: res[i] = {**by[code[i]], "code": code[i], "model": mv}
+                    usage.append(u); save()
+                print(m, "ok", round(time.time() - t0), flush=True); return
+            except urllib.error.HTTPError as e: msg = f"{m}: HTTP {e.code} {e.read()[:200]!r}"
+            except Exception as e: msg = f"{m}: {type(e).__name__} {str(e)[:150]}"
+            with lock: err.append(msg); save()
+            print(msg, round(time.time() - t0), flush=True); time.sleep(10)
+    with ThreadPoolExecutor(3) as ex: list(ex.map(run, [ids[k:k + 5] for k in range(0, len(ids), 5)]))
+    save()
     for i, r in sorted(res.items()): print(i, r["score"], r["fabrication_found"], r["verdict"])
     sys.exit(0 if len(res) == len(ids) else 1)
 
