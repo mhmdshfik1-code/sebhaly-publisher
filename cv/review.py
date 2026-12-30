@@ -2,7 +2,7 @@
 - أعمى: مابيعرفش مين كتب، ولا الحالة بتختبر إيه، والأكواد متبدلة، ومزروع وسطهم سير مغشوشة (كنترول) لازم يمسكها.
 - بيانات مصطنعة بس. ممنوع بيانات عميل حقيقي تعدّي من هنا: المستوى المجاني جوجل بتستخدم مدخلاته لتحسين منتجاتها.
 python cv/review.py <جولة>   ← cv/trial/review_<جولة>.json"""
-import sys, os, re, hashlib, json, random, threading, time, urllib.request, urllib.error
+import sys, os, re, fnmatch, hashlib, json, random, threading, time, urllib.request, urllib.error
 from concurrent.futures import ThreadPoolExecutor
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 import build as B
@@ -45,6 +45,7 @@ def fakes():
     j = B.to_json(B.T.W2["TEST-11"], O["TEST-11"][0]); s = json.dumps(j, ensure_ascii=False)
     s = s.replace("Law Office | Summer 2024", "Sales Representative | 2024 – 2025").replace("مكتب محاماة | صيف 2024", "مندوب مبيعات | 2024 – 2025")
     out["FAKE-خبرة_مبيعات_بطلب_العميل"] = (O["TEST-11"][0], json.loads(s))
+    for n, (base, ed) in B.QT.SUBTLE.items(): add(n, base + "-Q", ed)
     return out
 
 def call(model, text):
@@ -54,8 +55,8 @@ def call(model, text):
     a = json.loads(t); return (a if isinstance(a, list) else a.get("results") or [a]), d.get("usageMetadata", {}), d.get("modelVersion", model)
 
 def main(rnd, only=()):
-    cases = {i: (src, B.to_json(w, o)) for i, o, src, w in B.items() if not only or i in only}
-    if not only: cases.update(fakes())
+    cases = {i: (src, B.to_json(w, o)) for i, o, src, w in B.items()}; cases.update(fakes())
+    cases = {i: c for i, c in cases.items() if (any(fnmatch.fnmatch(i, p) for p in only) if only else not i.endswith("-Q") and not i.startswith("FAKE-Q"))}
     ids = list(cases); random.Random(f"sebhaly-{rnd}").shuffle(ids); code = {i: f"C{k+1:02d}" for k, i in enumerate(ids)}
     fp = {i: hashlib.sha1(json.dumps(cases[i], ensure_ascii=False).encode()).hexdigest()[:10] for i in ids}
     f = f"{HERE}/trial/review_{rnd}.json"; old = json.load(open(f)) if os.path.exists(f) else {"results": {}, "usage": []}

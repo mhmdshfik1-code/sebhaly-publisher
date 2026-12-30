@@ -2,7 +2,7 @@
 python cv/build.py <فولدر المخرجات>"""
 import sys, os, re, json, subprocess, html
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path[:0] = [HERE, os.path.join(HERE, "trial"), os.path.join(HERE, "..", "umbrella")]
-import written as T
+import written as T, intake_trial as QT, intake
 from docx import Document
 from docx.shared import Pt, Cm
 from docx.oxml.ns import qn
@@ -120,6 +120,7 @@ def items():
     O = orders()
     for i, o in O.items(): yield i, o, o, T.W[i]
     for i, w in T.W2.items(): yield i + "-R2", O[i], dict(O[i], client_answers=T.ANS[i], questions_we_asked=T.W[i]["questions"]), w
+    for i, w in QT.C.items(): yield i + "-Q", O[i], dict(O[i], intake=QT.A[i]), w
 
 if __name__ == "__main__":
     out = sys.argv[1]; os.makedirs(out + "/json", exist_ok=True); allj = {}; rep = {}; jobs = []
