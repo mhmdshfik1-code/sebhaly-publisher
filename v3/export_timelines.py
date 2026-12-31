@@ -8,7 +8,7 @@ f = os.path.join(HERE, "timelines.json"); T = json.load(open(f, encoding="utf-8"
 sys.path.insert(0, os.path.join(HERE, "reviewer"))
 from score_v3 import coverage
 import make_umbrella_reels as U
-for mod in ("make_daily_reels", "week2", "make_6xx"):
+for mod in ("make_daily_reels", "week2", "week3", "make_6xx"):
     try: __import__(mod)
     except Exception as e: print("تخطّي", mod, type(e).__name__, e)
 specs = dict(U.R)
