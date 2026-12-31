@@ -1,0 +1,105 @@
+{
+ "script": "voice/scripts/v4_2027-01-13_e.txt",
+ "voice": "Charon",
+ "time_utc": "2026-12-31 09:58",
+ "lines": [
+  {
+   "id": "8040",
+   "script": "طَب اسْمَع دي كِدَه.",
+   "heard": "طب اسمع دي كده.",
+   "word_errors": [],
+   "ok": true,
+   "start": 0.0,
+   "end": 1.75,
+   "whisper": "طبعا اسمعديك",
+   "whisper_pct": 84,
+   "cut_ok": true,
+   "mean_db": -20.4,
+   "longest_pause_s": 0.47,
+   "sound_ok": true
+  },
+  {
+   "id": "804",
+   "script": "مَشْروعَك جَماعي، وانْت لِوَحْدَك؟",
+   "heard": "مشروع جماعي وانت لوحدك.",
+   "word_errors": [
+    {
+     "script": "مشروعك",
+     "heard": "مشروع"
+    }
+   ],
+   "ok": false,
+   "start": 1.75,
+   "end": 4.38,
+   "whisper": "مشوعة الجميعي وانت الواحدك",
+   "whisper_pct": 86,
+   "cut_ok": true,
+   "mean_db": -19.9,
+   "longest_pause_s": 0.54,
+   "sound_ok": true
+  },
+  {
+   "id": "8041",
+   "script": "نور سَأَلِت الجروب مين هَيِعْرِض، خَمْسَة شافُوا ومَحَدِّش رَد.",
+   "heard": "نور سألت الجروب: مين هيعرض؟ خمسة شافوا ومحدش رد.",
+   "word_errors": [],
+   "ok": true,
+   "start": 4.38,
+   "end": 9.0,
+   "whisper": "نور سألت جروب من هيارض؟ خمسة شافو ومحدش رد؟",
+   "whisper_pct": 95,
+   "cut_ok": true,
+   "mean_db": -18.4,
+   "longest_pause_s": 0.49,
+   "sound_ok": true
+  },
+  {
+   "id": "8042",
+   "script": "بَعْد ساعَة واحِد بَعَت وَرْدَة.",
+   "heard": "بعد ساعة واحد بعت وردة.",
+   "word_errors": [],
+   "ok": true,
+   "start": 9.0,
+   "end": 11.26,
+   "whisper": "بعد ساعة واحد بعد وردة",
+   "whisper_pct": 94,
+   "cut_ok": true,
+   "mean_db": -18.9,
+   "longest_pause_s": 0.59,
+   "sound_ok": true
+  },
+  {
+   "id": "8043",
+   "script": "يوم العَرْض بَقى، كُلُّهُم واقْفين في أَوِّل صَف.",
+   "heard": "يوم العرض بقى كلهم واقفين في أول صف.",
+   "word_errors": [],
+   "ok": true,
+   "start": 11.26,
+   "end": 14.29,
+   "whisper": "يوم العرض بقى كلهم وقفين في أول صف",
+   "whisper_pct": 100,
+   "cut_ok": true,
+   "mean_db": -17.0,
+   "longest_pause_s": 0.57,
+   "sound_ok": true
+  },
+  {
+   "id": "8049",
+   "script": "إيه أَغْرَب عُذْر سِمِعْتُه في شُغْل جَماعي؟",
+   "heard": "إيه أغرب عذر سمعته في شغل جماعي؟",
+   "word_errors": [],
+   "ok": true,
+   "start": 14.29,
+   "end": 16.54,
+   "whisper": "اخراب اصدر اسمهاته في شغل جماعي",
+   "whisper_pct": 76,
+   "cut_ok": true,
+   "mean_db": -17.9,
+   "longest_pause_s": 0.4,
+   "sound_ok": true
+  }
+ ],
+ "tts_model": "gemini-3.8-flash-tts",
+ "ear_model": "gemini-3.5-flash",
+ "pass": false
+}
