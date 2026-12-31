@@ -1,0 +1,117 @@
+{
+ "script": "voice/scripts/v4_2027-01-13_h.txt",
+ "voice": "Charon",
+ "time_utc": "2026-12-31 10:41",
+ "lines": [
+  {
+   "id": "8040",
+   "script": "طَب اسْمَع دي كَمان.",
+   "heard": "طب اسمع دي كمان",
+   "word_errors": [],
+   "ok": false,
+   "start": 0.0,
+   "end": 2.24,
+   "whisper": "همه همه همه همه همه همه همه همه همه همه همه همه همه همه همه همه همه همه همه همه همه ه",
+   "whisper_pct": 5,
+   "cut_ok": false
+  },
+  {
+   "id": "804",
+   "script": "عَلِيك مَشْروع جَماعي، وانْت لِوَحْدَك؟",
+   "heard": "عليك مشروع جماعي وأنت لوحدك؟",
+   "word_errors": [],
+   "ok": true,
+   "start": 2.24,
+   "end": 5.63,
+   "whisper": "عليك مشروع جميعي وانت الواحدك؟",
+   "whisper_pct": 98,
+   "cut_ok": true,
+   "mean_db": -20.8,
+   "longest_pause_s": 0.63,
+   "sound_ok": true
+  },
+  {
+   "id": "7112",
+   "script": "عُمَر طَلَب صورِة المَكان، بَعَت صورِة شارِع.",
+   "heard": "عمر طلب صورة المكان بعت صورة شارع",
+   "word_errors": [],
+   "ok": true,
+   "start": 5.63,
+   "end": 9.43,
+   "whisper": "عمر طلب صرت المكان بعد صورت شارع",
+   "whisper_pct": 85,
+   "cut_ok": true,
+   "mean_db": -20.6,
+   "longest_pause_s": 0.67,
+   "sound_ok": true
+  },
+  {
+   "id": "713",
+   "script": "بِتْرُد عَلى الفُويس مِن غِير ما تِسْمَعُه؟",
+   "heard": "بترد على الفويس من غير ما تسمعه؟",
+   "word_errors": [],
+   "ok": true,
+   "start": 9.43,
+   "end": 12.22,
+   "whisper": "بتردع الويس من غير ما تسمعه",
+   "whisper_pct": 93,
+   "cut_ok": true,
+   "mean_db": -20.5,
+   "longest_pause_s": 0.67,
+   "sound_ok": true
+  },
+  {
+   "id": "7132",
+   "script": "بَعْد ساعَة البَاب خَبَّط، ولَقاها واقْفَة بِالشُّنَط.",
+   "heard": "بعد ساعة الباب خبط ولقيتها واقفة بالشنط",
+   "word_errors": [
+    {
+     "script": "ولقاها",
+     "heard": "ولقيتها"
+    }
+   ],
+   "ok": false,
+   "start": 12.22,
+   "end": 16.24,
+   "whisper": "بعد ساعة الباب خبط ولا أهواف بالشنط",
+   "whisper_pct": 94,
+   "cut_ok": true,
+   "mean_db": -21.0,
+   "longest_pause_s": 0.61,
+   "sound_ok": true
+  },
+  {
+   "id": "7139",
+   "script": "والفُويس الطَّويل، بِتِسْمَعُه ولا بِتْرُد حاضِر؟",
+   "heard": "والفويس الطويل بتسمعه؟ ولا بترد حاضر؟",
+   "word_errors": [],
+   "ok": true,
+   "start": 16.24,
+   "end": 20.38,
+   "whisper": "والويس الطويل بتسمعه والله بترد حاضر",
+   "whisper_pct": 94,
+   "cut_ok": true,
+   "mean_db": -21.3,
+   "longest_pause_s": 0.67,
+   "sound_ok": true
+  },
+  {
+   "id": "7130",
+   "script": "طَب اسْمَع دي كِدَه.",
+   "heard": "طب اسمع دي كده",
+   "word_errors": [],
+   "ok": true,
+   "start": 20.38,
+   "end": 21.53,
+   "whisper": "تبس مادكدا؟",
+   "whisper_pct": 78,
+   "cut_ok": true,
+   "mean_db": -18.9,
+   "longest_pause_s": 0,
+   "sound_ok": true
+  }
+ ],
+ "tts_model": "gemini-3.8-flash-tts",
+ "ear_model": "gemini-3.5-flash",
+ "pass": false
+}
