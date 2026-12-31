@@ -22,6 +22,7 @@ def voice_line(i):
     hit = None
     for r in glob.glob(os.path.join(ROOT, "voice", "out", "*", "report.json")):
         rep = json.load(open(r, encoding="utf-8"))
+        if rep.get("voice") != "Charon": continue      # الراوي الثابت بس (محمد 2026-12-31)
         for l in rep["lines"]:
             w = os.path.join(os.path.dirname(r), "lines", f"{i}.wav")
             if l["id"] == str(i) and l["ok"] and os.path.exists(w) and (hit is None or rep["time_utc"] > hit[2]): hit = (w, l["script"], rep["time_utc"])

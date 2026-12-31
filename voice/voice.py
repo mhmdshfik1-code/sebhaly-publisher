@@ -12,9 +12,9 @@ python -m voice.voice voice/scripts/<name>.txt   (المفتاح من GEMINI_API
 import os, sys, re, json, base64, subprocess, difflib, urllib.request, urllib.error, time, functools
 
 API = "https://generativelanguage.googleapis.com/v1beta/models/{}:generateContent"
-TTS_MODELS = ["gemini-3.8-flash-tts", "gemini-3.8-flash-lite-tts"]
+TTS_MODEL = "gemini-3.8-flash-tts"      # موديل واحد. حصته خلصت = نستنى، مافيش نزول لـ lite ولا لأي صوت تاني (قاعدة محمد 2026-12-31)
 EAR_MODELS = ["gemini-3.5-flash", "gemini-3.8-flash", "gemini-flash-latest"]
-VOICE = os.environ.get("SEBHALY_VOICE", "Charon")  # الراوي الواحد (قرار محمد 2026-12-18)
+VOICE = "Charon"      # الراوي الواحد، ثابت ومايتغيرش من بره (قرار محمد 2026-12-18 و2026-12-31)
 STYLE_TAG = "[sarcastic]"  # Charon مابيقراش التاج بصوت عالي (Puck قراه، فممنوع)
 WHISPER = os.environ.get("WHISPER_DIR", "/tmp/asr/sherpa-onnx-whisper-small/")
 
@@ -35,25 +35,52 @@ def read_script(path):
     return rows
 
 
+MARK = re.compile("[\u064b-\u0652\u0670]")
+HUNDRED = re.compile("^[وب]?(?:ال)?مَيّ?َ?[ةه]$")      # «مَيَّة» = اللي بنشربها. الرقم 100 = «مِيَّة»
+COUNT = {"جنيه", "في", "واحد", "واحده", "الف", "خمسين", "عشرين", "تلاتين", "اربعين", "ستين", "سبعين", "تمانين", "تسعين"}
+
+# كلمات ليها قراية واحدة، ومن غير تشكيل في الريلز اللي محمد اعتمد صوتها 2026-12-29. تشكيلها ماحسّنش النطق (تجربة 2026-12-31)
+PLAIN = set("أنا إيميل إيه الباقي الجار الجروب الجيران الخاص العيد اللوجو اللي اليوم تاني حاجات خاص دول راح راحوا ساعات شاي على عليه فوق فيديو فين فيه فيها قال قالوا كام كان كيس ماشي ماما مين نور هات هاتوا والجار وانت ودي وساب وفاضي وفي ولا يوم".split())
+
+
+def lint(rows):
+    """قبل ما نصرف طلب تسجيل: نص متشكّل، وأرقام حروف، ومن غير إنجليزي. بيرجّع قايمة المشاكل."""
+    bad = []
+    for i, t in rows:
+        if re.search(r"[0-9٠-٩%٪]", t): bad.append(f"{i}: رقم مكتوب بالأرقام، اكتبه حروف")
+        if re.search("[A-Za-z]", t): bad.append(f"{i}: كلمة إنجليزي، اكتبها زي ما بتتنطق")
+        W = re.findall(r"[\u0621-\u0652\u0670]+", t)
+        no = [w for w in W if len(MARK.sub("", w)) > 2 and not MARK.search(w) and w not in PLAIN]
+        if no: bad.append(f"{i}: من غير تشكيل: {'، '.join(no)}")
+        for k, w in enumerate(W):
+            u = w.replace("\u064e\u0651", "\u0651\u064e")
+            near = {re.sub("^[وب]", "", x) for x in words(" ".join(W[max(0, k - 1):k] + W[k + 1:k + 2]))} | set(words(" ".join(W[max(0, k - 1):k] + W[k + 1:k + 2])))
+            if HUNDRED.match(u) and near & COUNT: bad.append(f"{i}: «{w}» معناها مياه، والرقم 100 يتكتب «مِيَّة»")
+    return bad
+
+
+def sound(wav):
+    """مستوى السطر وأطول سكتة جواه. الحدود من 144 سطر متسجل: المتوسط −25.2 لـ −14.3 dB، وأطول سكتة 0.97 ث."""
+    s = subprocess.run(["ffmpeg", "-i", wav, "-af", "volumedetect,silencedetect=n=-40dB:d=0.3", "-f", "null", "-"], capture_output=True, text=True).stderr
+    mean = float(re.search(r"mean_volume: (\S+)", s)[1]); gap = max([float(x) for x in re.findall(r"silence_duration: (\S+)", s)] + [0])
+    return {"mean_db": mean, "longest_pause_s": round(gap, 2), "sound_ok": mean >= -28 and gap <= 1.2}
+
+
 def tts(rows, out_mp3):
     text = STYLE_TAG + " " + "\n\n".join(t for _, t in rows)
     body = {"contents": [{"parts": [{"text": text}]}],
             "generationConfig": {"responseModalities": ["AUDIO"],
                                  "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": VOICE}}}}}
-    err = ""
-    for m in TTS_MODELS:
-        try:
-            p = call(m, body)["candidates"][0]["content"]["parts"][0]["inlineData"]; break
-        except urllib.error.HTTPError as e:
-            err += f"{m}: {e.code} {e.read().decode()[:200]}\n"
-    else:
-        raise SystemExit("TTS فشل:\n" + err)
+    try: p = call(TTS_MODEL, body)["candidates"][0]["content"]["parts"][0]["inlineData"]
+    except Exception as e:  # noqa
+        why = f"{e.code} {e.read().decode()[:200]}" if isinstance(e, urllib.error.HTTPError) else f"{type(e).__name__} {str(e)[:200]}"
+        raise SystemExit(f"التسجيل ماتمّش ({why}).\nالقاعدة: نستنى ونعيد بعدين، أو نستخدم تسجيل ناجح موجود في voice/out. مافيش صوت بديل.")
     raw = base64.b64decode(p["data"])
     if "wav" in p["mimeType"]: inp = ["-f", "wav", "-i", "-"]
     else:
         rate = re.search(r"rate=(\d+)", p["mimeType"]); inp = ["-f", "s16le", "-ar", rate.group(1) if rate else "24000", "-ac", "1", "-i", "-"]
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *inp, "-ac", "1", "-b:a", "128k", out_mp3], input=raw, check=True)
-    return m
+    return TTS_MODEL
 
 
 EAR_PROMPT = ("Transcribe this Egyptian Arabic audio EXACTLY as heard, word by word, in Arabic script, one spoken phrase per line. "
@@ -163,6 +190,8 @@ def main(path):
     rep = {"script": path, "voice": VOICE, "time_utc": time.strftime("%Y-%m-%d %H:%M"), "lines": []}
     if not os.environ.get("GEMINI_API_KEY"):
         rep["error"] = "GEMINI_API_KEY مش موجود"; json.dump(rep, open(f"{out}/report.json", "w"), ensure_ascii=False, indent=1); sys.exit(1)
+    bad = lint(rows)
+    if bad: raise SystemExit("السكريبت مايتسجلش قبل ما يتصلّح:\n" + "\n".join(bad))
     old = json.load(open(f"{out}/report.json")) if os.path.exists(f"{out}/report.json") and os.path.exists(mp3) else {}
     if old.get("tts_model") and not old.get("ear_model") and [(l["id"], l["script"]) for l in old["lines"]] == [tuple(x) for x in rows]:
         rep["tts_model"] = old["tts_model"]; print("نفس التسجيل، بنعيد السمع بس")      # مايضيّعش طلب تسجيل من الحد اليومي
@@ -176,13 +205,14 @@ def main(path):
     for k, (id_, t) in enumerate(rows):
         h = heard[k] if k < len(heard) else ""
         bad = compare(t, h) if ok_all else [{"script": t, "heard": "عدد السطور المسموعة مختلف: " + " / ".join(heard)}]
-        rep["lines"].append({"id": id_, "script": t, "heard": h, "word_errors": bad, "ok": not bad and wh[k].get("cut_ok", False), **wh[k]})
+        w = f"{out}/lines/{id_}.wav"; snd = sound(w) if wh[k].get("cut_ok") and os.path.exists(w) else {}
+        rep["lines"].append({"id": id_, "script": t, "heard": h, "word_errors": bad, "ok": not bad and wh[k].get("cut_ok", False) and snd.get("sound_ok", False), **wh[k], **snd})
     rep["pass"] = all(l["ok"] for l in rep["lines"])
     json.dump(rep, open(f"{out}/report.json", "w"), ensure_ascii=False, indent=1)
     md = [f"# فحص صوت {name} — {'ناجح' if rep['pass'] else 'فيه سطور واقعة'}", f"الراوي {VOICE} · TTS {rep['tts_model']} · الودن {rep['ear_model']}", "",
           "| id | السكريبت | Gemini سمع | Whisper سمع | النتيجة |", "|---|---|---|---|---|"]
     for l in rep["lines"]:
-        md.append(f"| {l['id']} | {l['script']} | {l['heard']} | {l.get('whisper','')} ({l.get('whisper_pct','')}٪) | {'✓' if l['ok'] else '✗ ' + '؛ '.join(e['script'] + '←' + e['heard'] for e in l['word_errors'])} |")
+        md.append(f"| {l['id']} | {l['script']} | {l['heard']} | {l.get('whisper','')} ({l.get('whisper_pct','')}٪) | {'✓' if l['ok'] else '✗ ' + '؛ '.join(e['script'] + '←' + e['heard'] for e in l['word_errors']) + ('' if l.get('sound_ok', True) else f" المستوى {l['mean_db']} dB وأطول سكتة {l['longest_pause_s']} ث")} |")
     open(f"{out}/report.md", "w").write("\n".join(md) + "\n")
     print("\n".join(md)); sys.exit(0 if rep["pass"] else 2)
 

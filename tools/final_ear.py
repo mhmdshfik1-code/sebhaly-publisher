@@ -3,7 +3,7 @@
   pip install faster-whisper
   python3 tools/final_ear.py <out.json> <ريل.mp4> [...]
 السكريبت: narrator.lines من <ريل>.mp4.gen.json لو موجود، وإلا آخر تسجيل ناجح في voice/out.
-بيوقّع: رقم مختلف · جملة ناقصة · كلام زيادة مش في السكريبت. الفرق الإملائي بيعدّي (التفريغ نفسه بيغلط)،
+بيوقّع: رقم مختلف · اسم مختلف · جملة ناقصة · كلام زيادة مش في السكريبت. الفرق الإملائي بيعدّي (التفريغ نفسه بيغلط)،
 وأي شك بيتسمع تاني جملة جملة، ومايوقعش غير لو السمعتين متفقين. exit: 0 نضيف · 1 فيه مشكلة · 3 الأداة مش راكبة (كمّل بالفحص الحالي)."""
 import difflib, glob, json, os, re, subprocess, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); MODEL = os.environ.get("EAR_MODEL", "mobiuslabsgmbh/faster-whisper-large-v3-turbo")
@@ -33,6 +33,17 @@ def numbers(words):
         if v != 1: out.append(v)
         i = j
     return out
+NAMES = {"عمر", "نور", "كريم", "زياد", "سيد", "محمود", "سيبهالي"}      # الشخصيات الثابتة. اسم جديد في سكريبت = زوّده هنا
+def bare(w): return next((x for x in (w, w[1:] if w[:1] in "وبلف" else w) if x in NAMES), None)
+def names(ref, heard):
+    """أسماء السكريبت اللي ماتسمعتش (كل مرة اتقالت). فرق حرف في الإملا بيعدّي."""
+    left, out = list(heard), []
+    for w in ref:
+        if not bare(w): continue
+        hit = max(left, key=lambda h: difflib.SequenceMatcher(None, w, h).ratio(), default="")
+        if difflib.SequenceMatcher(None, w, hit).ratio() >= .66: left.remove(hit)
+        else: out.append(bare(w))
+    return out
 flat = lambda ws: "".join(ws)
 def compare(lines, heard):
     """(مشاكل، [تشابه كل جملة]) بين جمل السكريبت والكلام المسموع."""
@@ -43,6 +54,8 @@ def compare(lines, heard):
         if hit / n < LINE_MIN: issues.append(("جملة ناقصة أو متغيرة", l))
     x, y = numbers(sum(S, [])), numbers(H)
     if x != y: issues.append(("رقم مختلف", f"السكريبت {x} والمسموع {y}"))
+    miss = names(sum(S, []), H)
+    if miss: issues.append(("اسم مختلف", "، ".join(miss)))
     q = 0
     for w in H:      # كلمة مالهاش أي أثر في السكريبت (زي «ساركاستيك» اللي بتتسرب من تعليمات الـ TTS)
         got = sum(max(0, min(m.b + m.size, q + len(w)) - max(m.b, q)) for m in blocks); q += len(w)

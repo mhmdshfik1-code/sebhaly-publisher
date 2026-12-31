@@ -77,6 +77,10 @@ if not _dates or max(_dates) >= "2026-12-30":
     ck("الصوت مسموع فعلاً في ≥ 75٪ من الريل (نص ثانية نص ثانية، > −30 dB)", loud >= .75, f"{loud * 100:.0f}٪")
     fast = [f"{t} ({x} ث)" for t, x in g.get("reading", []) if x < max(1.0, .3 * len(t.split()) + .1)]
     ck("كل نص ظاهر وقت كفاية يتقري (≥ 0.3 ث للكلمة)", g.get("reading") and not fast, str(fast))
+    # قاعدة الصوت (محمد 2026-12-31): Charon بس، ومستوى ثابت. ريلز v4 المتجدولة بين −19.3 و−16.5 LUFS.
+    ck("الراوي Charon بس", "Charon" in str((g.get("narrator") or {}).get("voice")), str((g.get("narrator") or {}).get("voice")))
+    lu = float(re.findall(r"I:\s+(-?[\d.]+) LUFS", sh(["ffmpeg", "-v", "info", "-i", V, "-af", "ebur128", "-f", "null", "-"]))[-1])
+    ck("مستوى الصوت بين −21 و−14 LUFS", -21 <= lu <= -14, f"{lu} LUFS")
 # أول ثانية: مافيش سكوت (طلب ثريد المشاهدات 2026-11-30: الاحتفاظ بيقع في أول ثانية). نوافذ 50ms، سكوت = أقل من −45 dB.
 import array, math
 raw = subprocess.run(["ffmpeg", "-v", "error", "-t", "1.0", "-i", V, "-ac", "1", "-ar", "8000", "-f", "s16le", "-"], capture_output=True).stdout
