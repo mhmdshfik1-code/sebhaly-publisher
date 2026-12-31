@@ -35,4 +35,15 @@ assert compare(L, ["صورت 90 صورة كريم صور البرجر من كل 
 assert compare(L, ["صورت 70 صورة كريم صور البرجر من كل حتة"])[0][0][0] == "رقم مختلف"
 assert compare(L, ["صورت 90 صورة"])[0][0][0] == "جملة ناقصة أو متغيرة"
 assert compare(L, ["صورت 90 صورة ساركاستيك كريم صور البرجر من كل حته"])[0] == [("كلمة زيادة", "ساركاستيك")]
+assert compare(["كَريم راح الشُّغْل"], ["سليم راح الشغل"])[0][0][0] == "اسم مختلف" and compare(["عُمَر راح الشُّغْل"], ["عمار راح الشغل"])[0] == []
+# قاعدة الصوت (محمد 2026-12-31): Charon بس، ومافيش صوت بديل، والسكريبت متشكّل وأرقامه حروف
+sys.path.insert(0, ROOT); os.environ["SEBHALY_VOICE"] = "Puck"
+from voice import voice as V
+assert V.VOICE == "Charon" and V.TTS_MODEL == "gemini-3.8-flash-tts"
+assert V.lint([("1", "دَفَع مِيَّة جِنيه")]) == [] and V.lint([("1", "شِرِب مَيَّة ساقْعَة")]) == []
+assert all(V.lint([("1", t)]) for t in ("دَفَع 100 جِنيه", "دَفَع مَيَّة جِنيه", "قال كَلام", "بَعَت CV"))
+src = [f for d in ("voice", "daily_reels", "winners_reels", "umbrella", "v2", "tools", "publisher") for f in glob.glob(os.path.join(ROOT, d, "**", "*.py"), recursive=True)]
+import re
+assert not [f for f in src if re.search(r"(?i)piper|namaa|edge.?tts|gtts|espeak", open(f, encoding="utf-8").read())]
+assert all(json.load(open(f, encoding="utf-8")).get("voice") == "Charon" for f in glob.glob(os.path.join(ROOT, "voice", "out", "*", "report.json")))
 print("OK")
