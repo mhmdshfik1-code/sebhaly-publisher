@@ -27,7 +27,7 @@ for n, s in specs.items():
     T[str(n)] = {**T.get(str(n), {}), "cues": cues, "duration": round(sum(D), 2), "template": "مظلة", "exact": True}
 for n, s in CHATS.items():
     if T.get(str(n), {}).get("v4"): continue
-    cues = [[0.0, " ".join(s["hook"])]] + [[m[0], m[1]] for m in s["msgs"][1:]] + [[s["punch"][0], s["punch"][1]], [8.8, s["end"][-1][2]]]
+    cues = [[0.0, " ".join(s["hook"])]] + [[m[0], m[1]] for m in s["msgs"][1:] if isinstance(m[1], str)] + [[s["punch"][0], s["punch"][1]], [8.8, s["end"][-1][2]]]
     T[str(n)] = {**T.get(str(n), {}), "cues": cues, "duration": 11.0, "template": "شات", "exact": True}
 for g in sys.argv[1:] or glob.glob(PF + "مظلة/ريلز/فيديوهات_بصوت_الراوي/*.gen.json") + glob.glob(PF + "فيديوهات/ريل_*/*.gen.json"):
     j = json.load(open(g, encoding="utf-8")); m = re.search(r"ريل_(\d+)", os.path.basename(g)) or re.match(r"(\d+)", os.path.basename(g))
