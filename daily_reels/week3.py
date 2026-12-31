@@ -6,12 +6,12 @@ from make_daily_reels import *
 
 # ---------- رسايل بترسم حاجة بدل النص: (d، شمال الفقاعة، نص ارتفاعها، k) ----------
 def msg_street(d, x, y, k):      # صورة شارع متصورة من ورا سور بلكونة
-    w, h = 300 * k, 118 * k; y += 14; d.rounded_rectangle((x, y - 60, x + w, y - 60 + h), 18, fill=(150, 200, 235), outline=CHAT, width=8)
+    w, h = 250 * k, 118 * k; y += 14; d.rounded_rectangle((x, y - 60, x + w, y - 60 + h), 18, fill=(150, 200, 235), outline=CHAT, width=8)
     if k < .9: return
-    for i, (bx, bh) in enumerate(((22, 58), (88, 44), (150, 66), (222, 50))): d.rectangle((x + bx, y + 20 - bh, x + bx + 52, y + 20), fill=((210, 150, 90), (190, 120, 110), (170, 140, 190), (200, 170, 110))[i])
+    for i, (bx, bh) in enumerate(((14, 58), (72, 44), (130, 66), (188, 50))): d.rectangle((x + bx, y + 20 - bh, x + bx + 52, y + 20), fill=((210, 150, 90), (190, 120, 110), (170, 140, 190), (200, 170, 110))[i])
     d.rectangle((x + 9, y + 18, x + w - 9, y + h - 69), fill=(90, 95, 110))
     d.line([(x + 9, y + 12), (x + w - 9, y + 12)], fill=INK, width=8)
-    for i in range(9): d.line([(x + 24 + i * 32, y + 12), (x + 24 + i * 32, y + h - 69)], fill=INK, width=6)
+    for i in range(7): d.line([(x + 24 + i * 33, y + 12), (x + 24 + i * 33, y + h - 69)], fill=INK, width=6)
 def msg_voice(d, x, y, k):       # فويس 7 دقايق
     d.rounded_rectangle((x, y - 44, x + 430 * k, y + 44), 36, fill=CHAT)
     if k < .9: return
