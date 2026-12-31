@@ -1,0 +1,90 @@
+{
+ "script": "voice/scripts/v4_2027-01-13_j.txt",
+ "voice": "Charon",
+ "time_utc": "2026-12-31 11:23",
+ "lines": [
+  {
+   "id": "8050",
+   "script": "طَب اسْمَع دي كَمان.",
+   "heard": "سركاستك طب اسمع دي كمان",
+   "word_errors": [
+    {
+     "script": "",
+     "heard": "سركاستك"
+    }
+   ],
+   "ok": false,
+   "start": 0.0,
+   "end": 2.16,
+   "whisper": "تركستك تبس معدي كمان",
+   "whisper_pct": 77,
+   "cut_ok": true,
+   "mean_db": -21.9,
+   "longest_pause_s": 0.39,
+   "sound_ok": true
+  },
+  {
+   "id": "7132",
+   "script": "بَعْد ساعَة رَن الجَرَس، كانِت واقْفَة بِالشُّنَط.",
+   "heard": "بعد ساعة رن الجرس كانت واقفة بالشنط",
+   "word_errors": [],
+   "ok": true,
+   "start": 2.16,
+   "end": 6.31,
+   "whisper": "بعد ساعة رن الجرس كانت واقفى بالشنط",
+   "whisper_pct": 96,
+   "cut_ok": true,
+   "mean_db": -20.9,
+   "longest_pause_s": 0.52,
+   "sound_ok": true
+  },
+  {
+   "id": "8053",
+   "script": "المُدير رَد عَليه، ودي الرّابْعَة.",
+   "heard": "المدير رد عليه ودي الرابعة",
+   "word_errors": [],
+   "ok": true,
+   "start": 6.31,
+   "end": 9.73,
+   "whisper": "المدير رد عليه ودير ربع",
+   "whisper_pct": 92,
+   "cut_ok": true,
+   "mean_db": -19.1,
+   "longest_pause_s": 0.84,
+   "sound_ok": true
+  },
+  {
+   "id": "8069",
+   "script": "مَكْتوب تَحْت خَمَس حاجات تِراجِعْهُم قَبْل الطِّباعَة، احْفَظْهُم.",
+   "heard": "مكتوب تحت خمس حاجات تراجعهم قبل الطباعة احفظهم",
+   "word_errors": [],
+   "ok": true,
+   "start": 9.73,
+   "end": 14.46,
+   "whisper": "مكتب تحت خمس حاجات ترجعهم قبل الطبعة احفظهم",
+   "whisper_pct": 98,
+   "cut_ok": true,
+   "mean_db": -18.8,
+   "longest_pause_s": 0.46,
+   "sound_ok": true
+  },
+  {
+   "id": "80500",
+   "script": "طَب اسْمَع دي كِدَه.",
+   "heard": "طب اسمع دي كده",
+   "word_errors": [],
+   "ok": true,
+   "start": 14.46,
+   "end": 15.57,
+   "whisper": "طبس مع ذلك",
+   "whisper_pct": 67,
+   "cut_ok": true,
+   "mean_db": -18.9,
+   "longest_pause_s": 0.39,
+   "sound_ok": true
+  }
+ ],
+ "tts_model": "gemini-3.8-flash-tts",
+ "ear_model": "gemini-3.5-flash",
+ "pass": false
+}
