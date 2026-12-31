@@ -7,7 +7,7 @@ python3 daily_reels/v4.py <out_dir> <أرقام>
 السطور في voice/scripts/v4_*.txt: رقم الريل + 1 موقف، 2 ضربة، 3 تكملة، 9 نهاية. الهوك هو السطر القديم برقم الريل نفسه."""
 import glob, json, os, re, subprocess, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE); sys.path.insert(0, HERE)
-import make_daily_reels as M, week2, cv_v4
+import make_daily_reels as M, week2, cv_v4, week3
 from make_daily_reels import *
 import make_umbrella_reels_voice as W
 K = U.K; MEM = "../ميمز/"; VS = .12; GAP = .28
@@ -15,7 +15,7 @@ path = lambda n: MEM + n[2:] if n.startswith("م:") else n
 ALIAS = {803: 8032}      # الهوك اللي عدّى الفحص برقم تاني، فضربة 803 سطرها 8033
 
 # الشات: كل رسالة بتظهر مع أنهي جزء من الكلام (رقم الجملة، 0 أول الجملة أو 1 بعد الفاصلة)
-CHAT_CUES = {705: [None, (1, 1), (2, 0), (2, 1)], 514: [None, (1, 0), (1, 1), (2, 0)], 708: [None, (1, 1), (2, 0), (2, 1)], 802: [None, (1, 1), (2, 0), (2, 1)]}
+CHAT_CUES = {705: [None, (1, 1), (2, 0), (2, 1)], 514: [None, (1, 0), (1, 1), (2, 0)], 708: [None, (1, 1), (2, 0), (2, 1)], 802: [None, (1, 1), (2, 0), (2, 1)], **week3.CUES}
 
 def voice_line(i):
     """آخر تسجيل ناجح للسطر من voice/out (اللي وقع في فحص النطق مايدخلش أبداً)."""
@@ -88,6 +88,7 @@ def make_v4(n, OUT):
                 c = cues[i]; k = 1.0 if c == 0 else pop(t, c)
                 if i and not me and c - .8 <= t < c: pill(d, 225, 760 + i * 125, "." * (1 + int(t * 4) % 3), 44, INK, CHAT, rtl=False)
                 if k <= .02: continue
+                if callable(m): m(d, 178, 760 + i * 125, k); continue      # رسالة مرسومة (week3.py)
                 if m is M.THUMB: d.rounded_rectangle((178, 700 + i * 125, 178 + 130 * k, 820 + i * 125), 30, fill=CHAT); M.thumb(d, 178 + 65 * k, 762 + i * 125, 1.15 * k); continue
                 hw = d.textlength(m, font=F(46), direction="rtl", language="ar") / 2 + 24
                 pill(d, 812 - hw if me else 178 + hw, 760 + i * 125, m, 46, INK, ME if me else CHAT, k=k, pad=24)
