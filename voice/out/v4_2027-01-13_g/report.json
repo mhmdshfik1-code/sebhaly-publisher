@@ -1,0 +1,105 @@
+{
+ "script": "voice/scripts/v4_2027-01-13_g.txt",
+ "voice": "Charon",
+ "time_utc": "2026-12-31 10:00",
+ "lines": [
+  {
+   "id": "4070",
+   "script": "طَب اسْمَع دي كِدَه.",
+   "heard": "طب اسمع دي كده.",
+   "word_errors": [],
+   "ok": true,
+   "start": 0.0,
+   "end": 1.37,
+   "whisper": "طبس معدي كذا",
+   "whisper_pct": 80,
+   "cut_ok": true,
+   "mean_db": -18.8,
+   "longest_pause_s": 0.62,
+   "sound_ok": true
+  },
+  {
+   "id": "407",
+   "script": "سَأَلوك عَن نَفْسَك، ونِسيت كُل حاجَة؟",
+   "heard": "سألوك عن نفسك ونسيت كل حاجة؟",
+   "word_errors": [],
+   "ok": true,
+   "start": 1.37,
+   "end": 4.54,
+   "whisper": "سألوك عن نفسك ونسيت كل حاجة؟",
+   "whisper_pct": 100,
+   "cut_ok": true,
+   "mean_db": -21.7,
+   "longest_pause_s": 0.61,
+   "sound_ok": true
+  },
+  {
+   "id": "4071",
+   "script": "عُمَر بَدَأ مِن يوم ما اتْوَلَد، والمُدير بِيْهِز راسُه.",
+   "heard": "عمر بدأ من يوم ما اتولد والمدير بيهز رأسه.",
+   "word_errors": [],
+   "ok": true,
+   "start": 4.54,
+   "end": 9.39,
+   "whisper": "عمر بدأ من يومة ولد والمدير بيهزر رسوه",
+   "whisper_pct": 91,
+   "cut_ok": true,
+   "mean_db": -20.4,
+   "longest_pause_s": 0.69,
+   "sound_ok": true
+  },
+  {
+   "id": "7112",
+   "script": "عُمَر طَلَب صورِة المَكان، وِصْلِت لُه صورِة شارِع.",
+   "heard": "عمر طلب صورة المكان ووصلتله صورة شارع",
+   "word_errors": [
+    {
+     "script": "وصلت له",
+     "heard": "ووصلتله"
+    }
+   ],
+   "ok": false,
+   "start": 9.39,
+   "end": 14.16,
+   "whisper": "عمر طلب صورة المكان وصلط له صورة شارع",
+   "whisper_pct": 100,
+   "cut_ok": true,
+   "mean_db": -21.4,
+   "longest_pause_s": 0.69,
+   "sound_ok": true
+  },
+  {
+   "id": "7113",
+   "script": "طِلِعِت مِتْصَوَّرَة مِن بَلَكونِة بيتُه.",
+   "heard": "طلعت متصورة من بلكونة بيته.",
+   "word_errors": [],
+   "ok": true,
+   "start": 14.16,
+   "end": 16.96,
+   "whisper": "طلعت من صورة من بلا كوند بيتو",
+   "whisper_pct": 86,
+   "cut_ok": true,
+   "mean_db": -20.6,
+   "longest_pause_s": 0.62,
+   "sound_ok": true
+  },
+  {
+   "id": "7129",
+   "script": "تِسْتَحْمِل السّاقْعَة، ولا تِسْتَنّى تاني؟",
+   "heard": "تستحمل الساقعة ولا تستنى تاني؟",
+   "word_errors": [],
+   "ok": true,
+   "start": 16.96,
+   "end": 19.81,
+   "whisper": "تستحمل الساعة ولا تستنى تاني",
+   "whisper_pct": 98,
+   "cut_ok": true,
+   "mean_db": -21.5,
+   "longest_pause_s": 0.64,
+   "sound_ok": true
+  }
+ ],
+ "tts_model": "gemini-3.8-flash-tts",
+ "ear_model": "gemini-3.5-flash",
+ "pass": false
+}
