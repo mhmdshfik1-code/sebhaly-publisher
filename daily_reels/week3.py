@@ -88,7 +88,7 @@ R[522] = dict(n=522, cat="مدرسين", tag="الأستاذ سيد خال عُ�
   why=[("نص الليل", "الموبايل رن"), ("صحي", "اتخض"), ("تانية", "الضربة")])
 R[407] = dict(n=407, cat="CV", tag="عُمَر في الإنترفيو · عن نفسك", bg=(REDB, NAVY, TEAL),
   hook=("سألوك عن نفسك", "ونسيت كل حاجة؟"),
-  v0=lambda im, d, t: (bubble(d, CX - 60, 730, "كلّمنا عن نفسك", k=1.0), person(d, CX - 190, 970, .46, "المدير", t, talking=True), person(d, CX + 190, 970, .46, "عُمَر", t, mood="shock")),
+  v0=lambda im, d, t: (bubble(d, CX - 60, 790, "كلّمنا عن نفسك", k=1.0), person(d, CX - 190, 970, .46, "المدير", t, talking=True), person(d, CX + 190, 970, .46, "عُمَر", t, mood="shock")),
   v1=lambda im, d, t: (bubble(d, CX + 40, 570, "أنا اتولدت يوم حد…", me=True, k=pop(t, .2)), person(d, CX - 190, 900, .46, "المدير", t), person(d, CX + 190, 900, .46, "عُمَر", t, talking=True, mood="proud")),
   c1=[(0, ["من", "يوم", "ما", "اتولد"], ())],
   v2=lambda im, d, t: (clock(d, CX, 620, 100, 10, t / 2.9 * 30), bubble(d, CX + 20, 800, "وفي تالتة ابتدائي…", me=True, k=pop(t, 1.2)), person(d, CX - 200, 1010, .38, "المدير", t, mood="tired"), person(d, CX + 200, 1010, .38, "عُمَر", t, talking=True, mood="proud")),
