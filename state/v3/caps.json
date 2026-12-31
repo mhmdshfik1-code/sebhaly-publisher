@@ -1,0 +1,33 @@
+{
+ "youtube_scopes": [
+  "youtube.readonly",
+  "youtube.upload"
+ ],
+ "youtube_analytics": {
+  "ok": false,
+  "status": 403,
+  "why": "YouTube Analytics API has not been used in project 480573246727 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/youtubeanalytics.googleapis.com/overview?project=480573246727"
+ },
+ "youtube_read_comments": {
+  "ok": false,
+  "status": 403,
+  "why": "Request had insufficient authentication scopes."
+ },
+ "meta_scopes": [
+  "pages_show_list",
+  "business_management",
+  "instagram_basic",
+  "instagram_content_publish",
+  "pages_read_engagement",
+  "pages_manage_posts",
+  "public_profile"
+ ],
+ "facebook_read_comments": {
+  "ok": false,
+  "status": 400,
+  "why": "(#100) Tried accessing nonexisting field (comments)"
+ },
+ "instagram_read_comments": {
+  "ok": true
+ }
+}

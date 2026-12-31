@@ -1,0 +1,108 @@
+{
+ "script": "voice/scripts/v3_week_2026-12-30.txt",
+ "voice": "Charon",
+ "time_utc": "2026-12-24 23:17",
+ "lines": [
+  {
+   "id": "705",
+   "script": "بِتْخاف مِن تَمام بِنُقْطَة؟",
+   "heard": "بتخوفنييا تماماً بنقطة",
+   "word_errors": [
+    {
+     "script": "بتخاف من تمام",
+     "heard": "بتخوفنييا تماما"
+    }
+   ],
+   "ok": false,
+   "start": 0.0,
+   "end": 2.37,
+   "whisper": "بتخاف من تمام بنقطة؟",
+   "whisper_pct": 100
+  },
+  {
+   "id": "706",
+   "script": "أَهْدافَك هي هي كُل سَنة.",
+   "heard": "أهدافك هي هي كل سنة؟",
+   "word_errors": [],
+   "ok": true,
+   "start": 2.37,
+   "end": 5.47,
+   "whisper": "أحدافك هي هي هي كل سنة؟",
+   "whisper_pct": 86
+  },
+  {
+   "id": "707",
+   "script": "بِتِصْحى بَعْد كام مِنَبِّه؟",
+   "heard": "بتصحى بعد كام منبه؟",
+   "word_errors": [],
+   "ok": true,
+   "start": 5.47,
+   "end": 7.06,
+   "whisper": "تصحب عد كامل نبه",
+   "whisper_pct": 85
+  },
+  {
+   "id": "511",
+   "script": "الامْتِحان بُكْرَه وانت تايِه؟",
+   "heard": "الامتحان بكرة وانت تايه؟",
+   "word_errors": [],
+   "ok": true,
+   "start": 7.06,
+   "end": 9.47,
+   "whisper": "المتحان بكرى وانت تاية؟",
+   "whisper_pct": 93
+  },
+  {
+   "id": "512",
+   "script": "زُبونَك بِيِسْأَل بِكام وبْيِمْشي؟",
+   "heard": "زبونك بيسأل بكام وبيمشي؟",
+   "word_errors": [],
+   "ok": true,
+   "start": 9.47,
+   "end": 11.93,
+   "whisper": "زبونك بيسأل بكام وبيمشي؟",
+   "whisper_pct": 100
+  },
+  {
+   "id": "513",
+   "script": "دَرَجات فَصْلَك في وَرَقَة واحْدَة.",
+   "heard": "درجات فصلك في ورقة واحدة؟",
+   "word_errors": [],
+   "ok": true,
+   "start": 11.93,
+   "end": 14.27,
+   "whisper": "درجات فصلك في ورغة واحدة",
+   "whisper_pct": 94
+  },
+  {
+   "id": "514",
+   "script": "عَميلَك قالَّك تَعْديل بَسيط؟",
+   "heard": "عميلك قال لك تعديل بسيط؟",
+   "word_errors": [
+    {
+     "script": "قالك",
+     "heard": "قال لك"
+    }
+   ],
+   "ok": false,
+   "start": 14.27,
+   "end": 16.67,
+   "whisper": "عميلة قلت تعديل بسيط",
+   "whisper_pct": 88
+  },
+  {
+   "id": "515",
+   "script": "ضَيَّعوا يومَك في اجْتِماع؟",
+   "heard": "ضيعوا يومك في اجتماع؟",
+   "word_errors": [],
+   "ok": true,
+   "start": 16.67,
+   "end": 18.18,
+   "whisper": "دايعي يومك في اجتمع؟",
+   "whisper_pct": 86
+  }
+ ],
+ "tts_model": "gemini-3.8-flash-tts",
+ "ear_model": "gemini-3.5-flash",
+ "pass": false
+}

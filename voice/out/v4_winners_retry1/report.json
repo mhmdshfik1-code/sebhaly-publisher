@@ -1,0 +1,58 @@
+{
+ "script": "voice/scripts/v4_winners_retry1.txt",
+ "voice": "Charon",
+ "time_utc": "2026-12-27 17:48",
+ "lines": [
+  {
+   "id": "6122",
+   "script": "المَرَّة دي ماما كَتَبِتْلُه الطَّلَبات، وآخِر سَطْر مَفيش شيبْسي.",
+   "heard": "المرة دي ماما كتبتله الطلبات وأخر سطر مفيش شيبسي.",
+   "word_errors": [],
+   "ok": true,
+   "start": 0.0,
+   "end": 4.4,
+   "whisper": "المرادي ما ما كتبتلو الطلبات وآخر صطر ما فيش شبسي",
+   "whisper_pct": 91,
+   "cut_ok": true
+  },
+  {
+   "id": "6129",
+   "script": "وانْت بِتِرْجَع بِإيه زِيادَة؟",
+   "heard": "وانت بترجع بإيه زياده؟",
+   "word_errors": [],
+   "ok": true,
+   "start": 4.4,
+   "end": 6.8,
+   "whisper": "وانتبتر غابي ازيدة",
+   "whisper_pct": 86,
+   "cut_ok": true
+  },
+  {
+   "id": "6141",
+   "script": "النِّت عِنْد كَريم فَصَل، وزِياد سَأَلُه السّاعَة كام؟",
+   "heard": "النت عند كريم فصل وزياد سأله الساعة كام؟",
+   "word_errors": [],
+   "ok": true,
+   "start": 6.8,
+   "end": 10.56,
+   "whisper": "إن إتها عند الكريم فصل وزياد سألو الساكين",
+   "whisper_pct": 81,
+   "cut_ok": true
+  },
+  {
+   "id": "6142",
+   "script": "السّاعَة تِسْعَة كُل يوم، وبَقالُه سِتّ أيّام.",
+   "heard": "الساعة تسعة كل يوم وبقاله ست أيام.",
+   "word_errors": [],
+   "ok": true,
+   "start": 10.56,
+   "end": 13.62,
+   "whisper": "الساعة تسع كل يوم وبقى لستي يم",
+   "whisper_pct": 91,
+   "cut_ok": true
+  }
+ ],
+ "tts_model": "gemini-3.8-flash-lite-tts",
+ "ear_model": "gemini-3.5-flash",
+ "pass": true
+}

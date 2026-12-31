@@ -74,9 +74,12 @@ def youtube_status(ids):
     """وصول البوست: privacy/upload/rejection لكل فيديو."""
     from . import youtube
     try:
-        r = requests.get("https://www.googleapis.com/youtube/v3/videos", timeout=30, headers={"Authorization": f"Bearer {youtube.access_token()}"},
-                         params=dict(part="status", id=",".join(ids)))
-        return {i["id"]: i["status"] for i in r.json().get("items", [])}
+        H, ids, out = {"Authorization": f"Bearer {youtube.access_token()}"}, list(ids), {}
+        for n in range(0, len(ids), 50):  # حد videos.list = 50 id
+            r = requests.get("https://www.googleapis.com/youtube/v3/videos", timeout=30, headers=H,
+                             params=dict(part="status", id=",".join(ids[n:n+50])))
+            out.update({i["id"]: i["status"] for i in r.json().get("items", [])})
+        return out
     except Exception as e: return {"_error": str(e)[:160]}
 
 def instagram_one(mid):
