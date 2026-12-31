@@ -41,7 +41,7 @@ sys.path.insert(0, ROOT); os.environ["SEBHALY_VOICE"] = "Puck"
 from voice import voice as V
 assert V.VOICE == "Charon" and V.TTS_MODEL == "gemini-3.8-flash-tts"
 assert V.lint([("1", "دَفَع مِيَّة جِنيه")]) == [] and V.lint([("1", "شِرِب مَيَّة ساقْعَة")]) == []
-assert all(V.lint([("1", t)]) for t in ("دَفَع 100 جِنيه", "دَفَع مَيَّة جِنيه", "قال كَلام", "بَعَت CV"))
+assert all(V.lint([("1", t)]) for t in ("دَفَع 100 جِنيه", "دَفَع مَيَّة جِنيه", "بعدل كَلام", "بَعَت CV"))
 src = [f for d in ("voice", "daily_reels", "winners_reels", "umbrella", "v2", "tools", "publisher") for f in glob.glob(os.path.join(ROOT, d, "**", "*.py"), recursive=True)]
 import re
 assert not [f for f in src if re.search(r"(?i)piper|namaa|edge.?tts|gtts|espeak", open(f, encoding="utf-8").read())]
