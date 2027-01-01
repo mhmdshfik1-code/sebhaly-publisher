@@ -1,0 +1,25 @@
+{
+ "script": "voice/scripts/v4_winners_retry5.txt",
+ "voice": "Charon",
+ "time_utc": "2027-01-01 08:51",
+ "lines": [
+  {
+   "id": "6162",
+   "script": "ماما هِيَّ اللي بِتْشَغَّلْها، عَلَشان عُمَر يِصْحى.",
+   "heard": "ماما هي اللي بتشغلها علشان عمر يصحى",
+   "word_errors": [],
+   "ok": true,
+   "start": 0.0,
+   "end": 4.21,
+   "whisper": "ماما هي اللي بتشغلها علشان عمر يصحى",
+   "whisper_pct": 100,
+   "cut_ok": true,
+   "mean_db": -19.6,
+   "longest_pause_s": 0,
+   "sound_ok": true
+  }
+ ],
+ "tts_model": "gemini-3.8-flash-tts",
+ "ear_model": "gemini-3.5-flash",
+ "pass": true
+}
