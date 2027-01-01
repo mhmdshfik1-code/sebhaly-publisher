@@ -1,26 +1,26 @@
 {
  "script": "voice/scripts/v4_winners_retry2.txt",
  "voice": "Charon",
- "time_utc": "2027-01-01 08:25",
+ "time_utc": "2027-01-01 08:30",
  "lines": [
   {
    "id": "6162",
-   "script": "ماما طِلْعِت ضابْطاها مِنَبِّه، عَلَشان عُمَر يِصْحى.",
-   "heard": "ماما طلعت ظبطت المنبه علشان عمر يصحى",
+   "script": "طِلْعِت ماما ضَبَطِت الغَسّالَة، عَلَشان تْصَحّي عُمَر.",
+   "heard": "طلعت ماما ظبطت الغسالة علشان تصحي عمر",
    "word_errors": [
     {
-     "script": "ضابطاها منبه",
-     "heard": "ظبطت المنبه"
+     "script": "ضبطت",
+     "heard": "ظبطت"
     }
    ],
    "ok": false,
    "start": 0.0,
-   "end": 3.3,
-   "whisper": "ماما تلعب دبطها منبه علشان عمري اصحى",
-   "whisper_pct": 92,
+   "end": 4.12,
+   "whisper": "طلعت ماما ضطط الغسالة علشان تصحي عمر",
+   "whisper_pct": 98,
    "cut_ok": true,
-   "mean_db": -16.3,
-   "longest_pause_s": 0.35,
+   "mean_db": -16.0,
+   "longest_pause_s": 0,
    "sound_ok": true
   }
  ],
