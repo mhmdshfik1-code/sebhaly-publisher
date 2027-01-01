@@ -1,0 +1,75 @@
+{
+ "script": "voice/scripts/v4_winners_retry3.txt",
+ "voice": "Charon",
+ "time_utc": "2027-01-01 08:33",
+ "lines": [
+  {
+   "id": "6162",
+   "script": "طِلْعِت ماما مِشَغَّلاها فاضْيَة، عَلَشان تْصَحّي عُمَر.",
+   "heard": "طلعت أختي شغالة أفيظاع علشان تصحي عمر.",
+   "word_errors": [
+    {
+     "script": "ماما مشغلاها فاضيه",
+     "heard": "اختي شغاله افيظاع"
+    }
+   ],
+   "ok": false,
+   "start": 0.0,
+   "end": 3.29,
+   "whisper": "تلاعت ماما مشغلها فادي على شانت صحي عمر",
+   "whisper_pct": 92,
+   "cut_ok": true,
+   "mean_db": -15.7,
+   "longest_pause_s": 0.47,
+   "sound_ok": true
+  },
+  {
+   "id": "6201",
+   "script": "عَميل سَأَل زِياد السِّعْر كام، وزِياد رَد إنُّه مَكْتوب في البوسْت.",
+   "heard": "عميل سأل زياد السعر كام وزياد رد إنه مكتوب في البوست.",
+   "word_errors": [],
+   "ok": true,
+   "start": 3.29,
+   "end": 7.94,
+   "whisper": "أعمل سأل زياد السعر كام وزياد ردنا مكتوفة البوست",
+   "whisper_pct": 93,
+   "cut_ok": true,
+   "mean_db": -17.1,
+   "longest_pause_s": 0.53,
+   "sound_ok": true
+  },
+  {
+   "id": "6209",
+   "script": "إيه السُّؤال اللي بيِتْكَرَّر عَلَيْك كُل يوم؟",
+   "heard": "إيه السؤال اللي بيتكرر عليك كل يوم؟",
+   "word_errors": [],
+   "ok": true,
+   "start": 7.94,
+   "end": 10.91,
+   "whisper": "إه السؤال اللي بيتكرر عليك كل يوم",
+   "whisper_pct": 98,
+   "cut_ok": true,
+   "mean_db": -17.1,
+   "longest_pause_s": 0.46,
+   "sound_ok": true
+  },
+  {
+   "id": "6211",
+   "script": "الأُسْتاذ سَيِّد حَضَّر يوم الجُمْعَة كُلُّه، ورِاح المَدْرَسَة بَدْري.",
+   "heard": "الاستاذ سيد حضر يوم الجمعة كله وراح المدرسة بدري.",
+   "word_errors": [],
+   "ok": true,
+   "start": 10.91,
+   "end": 15.16,
+   "whisper": "الأساس سيد حضر يوم جمعة كله وراحي المدرسة بدري",
+   "whisper_pct": 93,
+   "cut_ok": true,
+   "mean_db": -18.7,
+   "longest_pause_s": 0.55,
+   "sound_ok": true
+  }
+ ],
+ "tts_model": "gemini-3.8-flash-tts",
+ "ear_model": "gemini-3.5-flash",
+ "pass": false
+}

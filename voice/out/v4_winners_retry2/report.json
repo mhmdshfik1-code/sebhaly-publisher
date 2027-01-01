@@ -1,0 +1,30 @@
+{
+ "script": "voice/scripts/v4_winners_retry2.txt",
+ "voice": "Charon",
+ "time_utc": "2027-01-01 08:30",
+ "lines": [
+  {
+   "id": "6162",
+   "script": "طِلْعِت ماما ضَبَطِت الغَسّالَة، عَلَشان تْصَحّي عُمَر.",
+   "heard": "طلعت ماما ظبطت الغسالة علشان تصحي عمر",
+   "word_errors": [
+    {
+     "script": "ضبطت",
+     "heard": "ظبطت"
+    }
+   ],
+   "ok": false,
+   "start": 0.0,
+   "end": 4.12,
+   "whisper": "طلعت ماما ضطط الغسالة علشان تصحي عمر",
+   "whisper_pct": 98,
+   "cut_ok": true,
+   "mean_db": -16.0,
+   "longest_pause_s": 0,
+   "sound_ok": true
+  }
+ ],
+ "tts_model": "gemini-3.8-flash-tts",
+ "ear_model": "gemini-3.5-flash",
+ "pass": false
+}
