@@ -1,26 +1,26 @@
 {
  "script": "voice/scripts/v4_winners_fix_616_620_621.txt",
  "voice": "Charon",
- "time_utc": "2027-01-01 08:59",
+ "time_utc": "2027-01-01 22:24",
  "lines": [
   {
    "id": "621",
    "script": "بِتْحَضَّر الدَّرْس والحِصَّة تِتْلِغي؟",
-   "heard": "بتحضر الدرس والحصة اتلغت؟",
+   "heard": "بتحضر الدرس و والحصة تتلغي؟",
    "word_errors": [
     {
-     "script": "تتلغي",
-     "heard": "اتلغت"
+     "script": "",
+     "heard": "و"
     }
    ],
    "ok": false,
    "start": 0.0,
-   "end": 2.3,
-   "whisper": "بتحضر الدرس والحصة تتلقي",
-   "whisper_pct": 95,
+   "end": 2.85,
+   "whisper": "بتحضر الدرس والحصة تتلغي",
+   "whisper_pct": 100,
    "cut_ok": true,
-   "mean_db": -19.3,
-   "longest_pause_s": 0,
+   "mean_db": -18.3,
+   "longest_pause_s": 0.34,
    "sound_ok": true
   },
   {
@@ -29,32 +29,32 @@
    "heard": "والغسالة بترن كل يوم الساعة سبعة الصبح؟",
    "word_errors": [],
    "ok": true,
-   "start": 2.3,
-   "end": 5.78,
-   "whisper": "والغسلة بتريني كل يوم الساعة سبعة صبح",
-   "whisper_pct": 95,
+   "start": 2.85,
+   "end": 6.36,
+   "whisper": "والغسالة بترن كل يوم الساعة سبعة صباح",
+   "whisper_pct": 98,
    "cut_ok": true,
-   "mean_db": -19.5,
-   "longest_pause_s": 0.87,
+   "mean_db": -17.7,
+   "longest_pause_s": 0.33,
    "sound_ok": true
   },
   {
    "id": "6203",
    "script": "ودَه العَميل رَقَم خَمْسَة وعِشْرين.",
-   "heard": "وده العميل رقم خمسة وعشرين",
+   "heard": "وده العميل رقم خمسة وعشرين؟",
    "word_errors": [],
    "ok": true,
-   "start": 5.78,
-   "end": 9.01,
-   "whisper": "ودى العميل رقم 25",
-   "whisper_pct": 59,
+   "start": 6.36,
+   "end": 8.61,
+   "whisper": "ودل عميل رقم 25",
+   "whisper_pct": 61,
    "cut_ok": true,
-   "mean_db": -19.8,
-   "longest_pause_s": 0.88,
+   "mean_db": -17.9,
+   "longest_pause_s": 0.33,
    "sound_ok": true
   }
  ],
  "tts_model": "gemini-3.8-flash-tts",
- "ear_model": "gemini-3.5-flash",
+ "ear_model": "gemini-3.8-flash",
  "pass": false
 }

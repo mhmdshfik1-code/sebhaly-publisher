@@ -1,7 +1,7 @@
 {
  "script": "voice/scripts/v4_winners_retry2.txt",
  "voice": "Charon",
- "time_utc": "2027-01-01 08:30",
+ "time_utc": "2027-01-01 22:26",
  "lines": [
   {
    "id": "6162",
@@ -15,16 +15,16 @@
    ],
    "ok": false,
    "start": 0.0,
-   "end": 4.12,
-   "whisper": "طلعت ماما ضطط الغسالة علشان تصحي عمر",
+   "end": 3.55,
+   "whisper": "طلعت ماما ضبطت الغسالة علشان صحي عمر",
    "whisper_pct": 98,
    "cut_ok": true,
-   "mean_db": -16.0,
+   "mean_db": -16.2,
    "longest_pause_s": 0,
    "sound_ok": true
   }
  ],
  "tts_model": "gemini-3.8-flash-tts",
- "ear_model": "gemini-3.5-flash",
+ "ear_model": "gemini-3.8-flash",
  "pass": false
 }
