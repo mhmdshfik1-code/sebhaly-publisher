@@ -1,0 +1,55 @@
+{
+ "script": "voice/scripts/v4_2027-01-13_l.txt",
+ "voice": "Charon",
+ "time_utc": "2027-01-01 15:08",
+ "lines": [
+  {
+   "id": "8050",
+   "script": "طَب اسْمَع دي كَمان.",
+   "heard": "طب اسمع دي كمان",
+   "word_errors": [],
+   "ok": true,
+   "start": 0.0,
+   "end": 2.03,
+   "whisper": "طب اسم عدي كمان",
+   "whisper_pct": 100,
+   "cut_ok": true,
+   "mean_db": -21.6,
+   "longest_pause_s": 0.46,
+   "sound_ok": true
+  },
+  {
+   "id": "806",
+   "script": "إعْلانَك اتْطَبَع، والرَّقَم غَلَط؟",
+   "heard": "إعلانك اتطبع والرقم غلط",
+   "word_errors": [],
+   "ok": true,
+   "start": 2.03,
+   "end": 5.36,
+   "whisper": "اعلانك الطبع والرقم غلط",
+   "whisper_pct": 94,
+   "cut_ok": true,
+   "mean_db": -20.0,
+   "longest_pause_s": 0.65,
+   "sound_ok": true
+  },
+  {
+   "id": "80500",
+   "script": "طَب اسْمَع دي كِدَه.",
+   "heard": "طب اسمع دي كده",
+   "word_errors": [],
+   "ok": true,
+   "start": 5.36,
+   "end": 6.73,
+   "whisper": "طب اسمع ديكد",
+   "whisper_pct": 95,
+   "cut_ok": true,
+   "mean_db": -21.8,
+   "longest_pause_s": 0.59,
+   "sound_ok": true
+  }
+ ],
+ "tts_model": "gemini-3.8-flash-tts",
+ "ear_model": "gemini-3.5-flash",
+ "pass": true
+}
