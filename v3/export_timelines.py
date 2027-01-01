@@ -8,7 +8,7 @@ f = os.path.join(HERE, "timelines.json"); T = json.load(open(f, encoding="utf-8"
 sys.path.insert(0, os.path.join(HERE, "reviewer"))
 from score_v3 import coverage
 import make_umbrella_reels as U
-for mod in ("make_daily_reels", "week2", "make_6xx"):
+for mod in ("make_daily_reels", "week2", "week3", "make_6xx"):
     try: __import__(mod)
     except Exception as e: print("تخطّي", mod, type(e).__name__, e)
 specs = dict(U.R)
@@ -27,7 +27,7 @@ for n, s in specs.items():
     T[str(n)] = {**T.get(str(n), {}), "cues": cues, "duration": round(sum(D), 2), "template": "مظلة", "exact": True}
 for n, s in CHATS.items():
     if T.get(str(n), {}).get("v4"): continue
-    cues = [[0.0, " ".join(s["hook"])]] + [[m[0], m[1]] for m in s["msgs"][1:]] + [[s["punch"][0], s["punch"][1]], [8.8, s["end"][-1][2]]]
+    cues = [[0.0, " ".join(s["hook"])]] + [[m[0], m[1]] for m in s["msgs"][1:] if isinstance(m[1], str)] + [[s["punch"][0], s["punch"][1]], [8.8, s["end"][-1][2]]]
     T[str(n)] = {**T.get(str(n), {}), "cues": cues, "duration": 11.0, "template": "شات", "exact": True}
 for g in sys.argv[1:] or glob.glob(PF + "مظلة/ريلز/فيديوهات_بصوت_الراوي/*.gen.json") + glob.glob(PF + "فيديوهات/ريل_*/*.gen.json"):
     j = json.load(open(g, encoding="utf-8")); m = re.search(r"ريل_(\d+)", os.path.basename(g)) or re.match(r"(\d+)", os.path.basename(g))

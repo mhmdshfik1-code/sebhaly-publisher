@@ -1,0 +1,179 @@
+{
+ "script": "voice/scripts/v4_2027-01-13_a.txt",
+ "voice": "Charon",
+ "time_utc": "2026-12-31 09:32",
+ "lines": [
+  {
+   "id": "7110",
+   "script": "طَب اسْمَع دي كِدَه.",
+   "heard": "طب اسمع دي كده.",
+   "word_errors": [],
+   "ok": true,
+   "start": 0.0,
+   "end": 1.95,
+   "whisper": "تاو اسمعدي كده",
+   "whisper_pct": 90,
+   "cut_ok": true,
+   "mean_db": -20.4,
+   "longest_pause_s": 0.54,
+   "sound_ok": true
+  },
+  {
+   "id": "711",
+   "script": "صاحْبَك دايْماً في السِّكَّة؟",
+   "heard": "صاحبك دايماً في السكة؟",
+   "word_errors": [],
+   "ok": true,
+   "start": 1.95,
+   "end": 3.94,
+   "whisper": "صاحبك دايما في السكة",
+   "whisper_pct": 100,
+   "cut_ok": true,
+   "mean_db": -18.8,
+   "longest_pause_s": 0.53,
+   "sound_ok": true
+  },
+  {
+   "id": "7111",
+   "script": "عُمَر واقِف مِن ساعَة، وزِياد قال دِقيقْتين وأَكون عَنْدَك.",
+   "heard": "عمر واقف من ساعة، وزياد قال دقيقتين وأكون عندك.",
+   "word_errors": [],
+   "ok": true,
+   "start": 3.94,
+   "end": 7.69,
+   "whisper": "عمر ويف من ساعة وزياد قلدي تين وكن عندك",
+   "whisper_pct": 92,
+   "cut_ok": true,
+   "mean_db": -17.3,
+   "longest_pause_s": 0.48,
+   "sound_ok": true
+  },
+  {
+   "id": "7112",
+   "script": "قالُّه وَرّيني انْت فين، بَعَت صورِة الشّارِع.",
+   "heard": "قال له وريني أنت فين؟",
+   "word_errors": [
+    {
+     "script": "قاله",
+     "heard": "قال له"
+    },
+    {
+     "script": "بعت صوره الشارع",
+     "heard": ""
+    }
+   ],
+   "ok": false,
+   "start": 7.69,
+   "end": 10.67,
+   "whisper": "قالوا أريني تفين بعد صرت الشارع",
+   "whisper_pct": 84,
+   "cut_ok": true,
+   "mean_db": -19.1,
+   "longest_pause_s": 0.61,
+   "sound_ok": true
+  },
+  {
+   "id": "7113",
+   "script": "والصّورَة مِن بَلَكونِة بيتُه.",
+   "heard": "بعت صورة الشارع، والصورة من بلكونة بيته!",
+   "word_errors": [
+    {
+     "script": "",
+     "heard": "بعت صوره الشارع"
+    }
+   ],
+   "ok": false,
+   "start": 10.67,
+   "end": 12.54,
+   "whisper": "و الصورة من بلا كوني دبيتو",
+   "whisper_pct": 86,
+   "cut_ok": true,
+   "mean_db": -19.4,
+   "longest_pause_s": 0.44,
+   "sound_ok": true
+  },
+  {
+   "id": "7119",
+   "script": "أَطْوَل مَرَّة اسْتَنّيت فيها حَد كانِت قَد إيه؟",
+   "heard": "أطول مرة استنيت فيها حد كانت قد إيه؟",
+   "word_errors": [],
+   "ok": true,
+   "start": 12.54,
+   "end": 14.91,
+   "whisper": "أطول مرة أستانت فيها حد كانت أدي",
+   "whisper_pct": 93,
+   "cut_ok": true,
+   "mean_db": -19.0,
+   "longest_pause_s": 0.44,
+   "sound_ok": true
+  },
+  {
+   "id": "712",
+   "script": "السَّخّان بِيِخْلَص قَبْل دورَك؟",
+   "heard": "السخان بيخلص قبل دورك؟",
+   "word_errors": [],
+   "ok": true,
+   "start": 14.91,
+   "end": 16.87,
+   "whisper": "السخم بيخلص قبل دورك؟",
+   "whisper_pct": 94,
+   "cut_ok": true,
+   "mean_db": -18.9,
+   "longest_pause_s": 0.44,
+   "sound_ok": true
+  },
+  {
+   "id": "7121",
+   "script": "عُمَر شَغَّل السَّخّان، واسْتَنّى نُص ساعَة كامْلَة.",
+   "heard": "عمر شغل السخان، واستنى نص ساعة كاملة،",
+   "word_errors": [],
+   "ok": true,
+   "start": 16.87,
+   "end": 20.2,
+   "whisper": "أمر شغل السخين وستنى نصس ساعة كاملة",
+   "whisper_pct": 94,
+   "cut_ok": true,
+   "mean_db": -19.7,
+   "longest_pause_s": 0.4,
+   "sound_ok": true
+  },
+  {
+   "id": "7122",
+   "script": "ولَمّا دَخَل، كانِت ماما خَلَّصِتُه عَلى المَواعين.",
+   "heard": "ولما دخل، كانت ماما خلصته على المواعين.",
+   "word_errors": [],
+   "ok": true,
+   "start": 20.2,
+   "end": 23.18,
+   "whisper": "و لما دخل كانت ممّا خلصتوة الموعين",
+   "whisper_pct": 92,
+   "cut_ok": true,
+   "mean_db": -17.8,
+   "longest_pause_s": 0.41,
+   "sound_ok": true
+  },
+  {
+   "id": "7129",
+   "script": "بِتِسْتَحْمِل السّاقْعَة، ولا بِتِسْتَنّى تاني؟",
+   "heard": "تستحمل الساقعة، ولا بتستنى تاني؟",
+   "word_errors": [
+    {
+     "script": "بتستحمل",
+     "heard": "تستحمل"
+    }
+   ],
+   "ok": false,
+   "start": 23.18,
+   "end": 25.65,
+   "whisper": "تستحمل السعى وإلا بتستنى تاني",
+   "whisper_pct": 91,
+   "cut_ok": true,
+   "mean_db": -17.6,
+   "longest_pause_s": 0.32,
+   "sound_ok": true
+  }
+ ],
+ "tts_model": "gemini-3.8-flash-tts",
+ "ear_model": "gemini-3.5-flash",
+ "pass": false
+}

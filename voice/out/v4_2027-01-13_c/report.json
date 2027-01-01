@@ -1,0 +1,164 @@
+{
+ "script": "voice/scripts/v4_2027-01-13_c.txt",
+ "voice": "Charon",
+ "time_utc": "2026-12-31 09:41",
+ "lines": [
+  {
+   "id": "4070",
+   "script": "طَب اسْمَع دي كِدَه.",
+   "heard": "طب اسمع دي كده قالوا",
+   "word_errors": [
+    {
+     "script": "",
+     "heard": "قالوا"
+    }
+   ],
+   "ok": false,
+   "start": 0.0,
+   "end": 1.67,
+   "whisper": "تابس ماديكد",
+   "whisper_pct": 89,
+   "cut_ok": true,
+   "mean_db": -22.1,
+   "longest_pause_s": 0.66,
+   "sound_ok": true
+  },
+  {
+   "id": "407",
+   "script": "قالولَك كَلِّمْنا عَن نَفْسَك، وتُهْت؟",
+   "heard": "لك كلمنا عن نفسك وتوهت؟",
+   "word_errors": [
+    {
+     "script": "قالولك",
+     "heard": "لك"
+    },
+    {
+     "script": "وتهت",
+     "heard": "وتوهت"
+    }
+   ],
+   "ok": false,
+   "start": 1.67,
+   "end": 4.41,
+   "whisper": "قلولك كلامنا عن نفسك وتهت؟",
+   "whisper_pct": 100,
+   "cut_ok": true,
+   "mean_db": -18.1,
+   "longest_pause_s": 0.68,
+   "sound_ok": true
+  },
+  {
+   "id": "4071",
+   "script": "عُمَر ابْتَدا مِن يوم ما اتْوَلَد، والمُدير بِيْهِز راسُه.",
+   "heard": "عمر ابتدى من يوم ما اتولد والمدير بيهز راسه",
+   "word_errors": [
+    {
+     "script": "ابتدا",
+     "heard": "ابتدي"
+    }
+   ],
+   "ok": false,
+   "start": 4.41,
+   "end": 8.06,
+   "whisper": "عمر ابتد من يومة والد والمدير به this رأسه",
+   "whisper_pct": 85,
+   "cut_ok": true,
+   "mean_db": -17.2,
+   "longest_pause_s": 0.69,
+   "sound_ok": true
+  },
+  {
+   "id": "4072",
+   "script": "بَعْد نُص ساعَة، كان لِسَّه في تالْتَة ابْتِدائي.",
+   "heard": "بعد نص ساعة كان لسه في تالتة ابتدائي",
+   "word_errors": [],
+   "ok": true,
+   "start": 8.06,
+   "end": 11.54,
+   "whisper": "بعد نصة ساعر، كان لسة فتالتبتي داي",
+   "whisper_pct": 87,
+   "cut_ok": true,
+   "mean_db": -18.4,
+   "longest_pause_s": 0.69,
+   "sound_ok": true
+  },
+  {
+   "id": "4079",
+   "script": "رَد مِن تَلات جُمَل مَكْتوب تَحْت، احْفَظُه.",
+   "heard": "رد من تلات جمل مكتوب تحت احفظه",
+   "word_errors": [],
+   "ok": true,
+   "start": 11.54,
+   "end": 14.74,
+   "whisper": "رد من ثلاث جمال مكتوب تحت احفظوا",
+   "whisper_pct": 93,
+   "cut_ok": true,
+   "mean_db": -19.3,
+   "longest_pause_s": 0.8,
+   "sound_ok": true
+  },
+  {
+   "id": "714",
+   "script": "طَلَبْت مِن النِّت، وجالَك حاجَة تانْيَة؟",
+   "heard": "طلبت من النت وجالك حاجة تانية؟",
+   "word_errors": [],
+   "ok": true,
+   "start": 14.74,
+   "end": 17.15,
+   "whisper": "طلبت من النات وقال لك حاجة تانية",
+   "whisper_pct": 93,
+   "cut_ok": true,
+   "mean_db": -20.8,
+   "longest_pause_s": 0.75,
+   "sound_ok": true
+  },
+  {
+   "id": "7141",
+   "script": "عُمَر طَلَب سِجّادَة لِلصّالَة بِنُص السِّعْر، وفِضِل مِسْتَنّيها أُسْبوع.",
+   "heard": "عمر طلب سجادة للصالة بنص السعر وفضل مستنيها أسبوع",
+   "word_errors": [],
+   "ok": true,
+   "start": 17.15,
+   "end": 21.62,
+   "whisper": "أمر طلب سجاده للصلاب نص السعر وفضل مستنها وسبوع",
+   "whisper_pct": 94,
+   "cut_ok": true,
+   "mean_db": -18.7,
+   "longest_pause_s": 0.84,
+   "sound_ok": true
+  },
+  {
+   "id": "7142",
+   "script": "وِصْلِت قَد كَف الإيدْ، ومَاما حَطِّت عَليها الشّاي.",
+   "heard": "وصلت قد كف الإيد وماما حطت عليها الشاي",
+   "word_errors": [],
+   "ok": true,
+   "start": 21.62,
+   "end": 24.97,
+   "whisper": "وصلت أدكاف الإيد وما محاطت عليها الشاي",
+   "whisper_pct": 98,
+   "cut_ok": true,
+   "mean_db": -24.3,
+   "longest_pause_s": 0.75,
+   "sound_ok": true
+  },
+  {
+   "id": "7149",
+   "script": "خَمَس حاجات تُبُص عَليهُم قَبْل ما تُطْلُب تَحْت، احْفَظْهُم.",
+   "heard": "خمس حاجات تبص عليهم قبل ما تطلب تحت احفظهم",
+   "word_errors": [],
+   "ok": true,
+   "start": 24.97,
+   "end": 28.71,
+   "whisper": "خمس حاجات تبص صعريهم قبل ما تطلب تحت احفظهم",
+   "whisper_pct": 95,
+   "cut_ok": true,
+   "mean_db": -19.4,
+   "longest_pause_s": 0.66,
+   "sound_ok": true
+  }
+ ],
+ "tts_model": "gemini-3.8-flash-tts",
+ "ear_model": "gemini-flash-latest",
+ "pass": false
+}
