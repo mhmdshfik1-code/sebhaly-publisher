@@ -1,26 +1,44 @@
 {
- "at": "2027-01-01T10:14:08.642409+02:00",
+ "at": "2027-01-01T15:31:37.718337+02:00",
  "window_days": 14,
  "min_age_h": 72,
  "posts_in_window": 84,
- "publish_days": 11,
- "ranked": 60,
+ "publish_days": 12,
+ "ranked": 59,
  "baseline_only": false,
  "first_real_comparison": null,
  "platform_avg_views": {
-  "facebook": 220.6,
-  "tiktok": 292.6,
-  "youtube": 229.9
+  "facebook": 221.2,
+  "tiktok": 296.2,
+  "youtube": 275.8
  },
  "access_steps": {
-  "facebook": "read_insights: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"A0ZLRyap",
-  "instagram": "instagram_manage_insights: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A5DqOyKcYUCJ7BN-8siQmrq\"}}"
+  "facebook": "read_insights: {\"error\":{\"message\":\"(#200) read_insights permission missing (https:\\/\\/developers.facebook.com\\/docs\\/permissions\\/reference\\/read_insights)\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AFzZcX_V",
+  "instagram": "instagram_manage_insights: {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ARKRx9jugwRLbjlSvbhtIm2\"}}"
  },
  "notes": [
   "YouTube Analytics API وقع (403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"YouTube Analytics API has not been used in project 480573246727 before or it is disabled. Enable it by visit) ← البديل: الأرقام العامة من Data API"
  ],
  "reach_checks": [],
  "top3": [
+  {
+   "key": "20|13:00|facebook|403",
+   "platform": "facebook",
+   "reel": "403",
+   "id": "1512189217652003",
+   "when": "2026-12-19T13:00:00+02:00",
+   "name": "v2: عُمَر اترفض 47 مرة وأخيراً عرف السبب",
+   "pattern": "v2",
+   "views": 299.0,
+   "reach": null,
+   "saves": null,
+   "shares": null,
+   "likes": 2.0,
+   "comments": 0.0,
+   "source": "Facebook عام",
+   "score": 3.34,
+   "rel": 8.21
+  },
   {
    "key": "26|13:00|youtube|509",
    "platform": "youtube",
@@ -40,43 +58,25 @@
    "yt_privacy": "public",
    "yt_upload": "processed",
    "score": 8.93,
-   "rel": 6.99
-  },
-  {
-   "key": "20|13:00|facebook|403",
-   "platform": "facebook",
-   "reel": "403",
-   "id": "1512189217652003",
-   "when": "2026-12-19T13:00:00+02:00",
-   "name": "v2: عُمَر اترفض 47 مرة وأخيراً عرف السبب",
-   "pattern": "v2",
-   "views": 299.0,
-   "reach": null,
-   "saves": null,
-   "shares": null,
-   "likes": 2.0,
-   "comments": 0.0,
-   "source": "Facebook عام",
-   "score": 3.34,
    "rel": 6.2
   },
   {
-   "key": "19|13:00|facebook|21",
+   "key": "23|13:00|facebook|601",
    "platform": "facebook",
-   "reel": "21",
-   "id": "2957817567925437",
-   "when": "2026-12-18T13:00:00+02:00",
-   "name": "لعبة: «كمّل الجملة: أنا شخص…»",
-   "pattern": "لعبة",
-   "views": 210.0,
+   "reel": "601",
+   "id": "1845883999946977",
+   "when": "2026-12-22T13:00:00+02:00",
+   "name": "النجاح يتعاد 601 (من ريل 5): الحكم: الجملة دي تتشال من الـ CV",
+   "pattern": "النجاح يتعاد",
+   "views": 232.0,
    "reach": null,
    "saves": null,
    "shares": null,
    "likes": 1.0,
    "comments": 0.0,
    "source": "Facebook عام",
-   "score": 2.38,
-   "rel": 4.42
+   "score": 2.16,
+   "rel": 5.31
   }
  ],
  "bottom3": [
@@ -89,27 +89,6 @@
    "name": "النجاح يتعاد 602 (من ريل 5): محكمة خطاب التقديم: إلى من يهمه الأمر",
    "pattern": "النجاح يتعاد",
    "views": 38.0,
-   "likes": 0.0,
-   "comments": 0.0,
-   "shares": null,
-   "saves": null,
-   "reach": null,
-   "completion": null,
-   "source": "YouTube Data API (عام)",
-   "yt_privacy": "public",
-   "yt_upload": "processed",
-   "score": 0.0,
-   "rel": 0.0
-  },
-  {
-   "key": "23|13:00|youtube|601",
-   "platform": "youtube",
-   "reel": "601",
-   "id": "vnC0VDjU0Zw",
-   "when": "2026-12-22T13:00:00+02:00",
-   "name": "النجاح يتعاد 601 (من ريل 5): الحكم: الجملة دي تتشال من الـ CV",
-   "pattern": "النجاح يتعاد",
-   "views": 65.0,
    "likes": 0.0,
    "comments": 0.0,
    "shares": null,
@@ -142,9 +121,35 @@
    "yt_upload": "processed",
    "score": 0.0,
    "rel": 0.0
+  },
+  {
+   "key": "28|13:00|youtube|506",
+   "platform": "youtube",
+   "reel": "506",
+   "id": "Jwusr5o2JEc",
+   "when": "2026-12-27T13:00:00+02:00",
+   "name": "مظلة · فريلانسرز 2: «بعمل كل حاجة» (زياد صاحب عُمَر)",
+   "pattern": "مظلة",
+   "views": 70.0,
+   "likes": 0.0,
+   "comments": 0.0,
+   "shares": null,
+   "saves": null,
+   "reach": null,
+   "completion": null,
+   "source": "YouTube Data API (عام)",
+   "yt_privacy": "public",
+   "yt_upload": "processed",
+   "score": 0.0,
+   "rel": 0.0
   }
  ],
  "dropped": [
+  {
+   "key": "20|13:00|youtube|403",
+   "views": 27.0,
+   "why": "أقل من 10٪ من متوسط youtube (276)"
+  },
   {
    "key": "24|13:00|facebook|603",
    "views": 3.0,
@@ -155,6 +160,24 @@
   "عُمَر بيتعلم AI"
  ],
  "all": [
+  {
+   "key": "20|13:00|facebook|403",
+   "platform": "facebook",
+   "reel": "403",
+   "id": "1512189217652003",
+   "when": "2026-12-19T13:00:00+02:00",
+   "name": "v2: عُمَر اترفض 47 مرة وأخيراً عرف السبب",
+   "pattern": "v2",
+   "views": 299.0,
+   "reach": null,
+   "saves": null,
+   "shares": null,
+   "likes": 2.0,
+   "comments": 0.0,
+   "source": "Facebook عام",
+   "score": 3.34,
+   "rel": 8.21
+  },
   {
    "key": "26|13:00|youtube|509",
    "platform": "youtube",
@@ -174,43 +197,7 @@
    "yt_privacy": "public",
    "yt_upload": "processed",
    "score": 8.93,
-   "rel": 6.99
-  },
-  {
-   "key": "20|13:00|facebook|403",
-   "platform": "facebook",
-   "reel": "403",
-   "id": "1512189217652003",
-   "when": "2026-12-19T13:00:00+02:00",
-   "name": "v2: عُمَر اترفض 47 مرة وأخيراً عرف السبب",
-   "pattern": "v2",
-   "views": 299.0,
-   "reach": null,
-   "saves": null,
-   "shares": null,
-   "likes": 2.0,
-   "comments": 0.0,
-   "source": "Facebook عام",
-   "score": 3.34,
    "rel": 6.2
-  },
-  {
-   "key": "19|13:00|facebook|21",
-   "platform": "facebook",
-   "reel": "21",
-   "id": "2957817567925437",
-   "when": "2026-12-18T13:00:00+02:00",
-   "name": "لعبة: «كمّل الجملة: أنا شخص…»",
-   "pattern": "لعبة",
-   "views": 210.0,
-   "reach": null,
-   "saves": null,
-   "shares": null,
-   "likes": 1.0,
-   "comments": 0.0,
-   "source": "Facebook عام",
-   "score": 2.38,
-   "rel": 4.42
   },
   {
    "key": "23|13:00|facebook|601",
@@ -228,7 +215,25 @@
    "comments": 0.0,
    "source": "Facebook عام",
    "score": 2.16,
-   "rel": 4.01
+   "rel": 5.31
+  },
+  {
+   "key": "24|21:00|facebook|505",
+   "platform": "facebook",
+   "reel": "505",
+   "id": "2024822675570101",
+   "when": "2026-12-23T21:00:00+02:00",
+   "name": "مظلة · فريلانسرز 1: «تجربة ببلاش» (زياد صاحب عُمَر)",
+   "pattern": "مظلة",
+   "views": 275.0,
+   "reach": null,
+   "saves": null,
+   "shares": null,
+   "likes": 1.0,
+   "comments": 0.0,
+   "source": "Facebook عام",
+   "score": 1.82,
+   "rel": 4.48
   },
   {
    "key": "21|13:00|youtube|25",
@@ -249,7 +254,7 @@
    "yt_privacy": "public",
    "yt_upload": "processed",
    "score": 5.0,
-   "rel": 3.92
+   "rel": 3.47
   },
   {
    "key": "26|13:00|tiktok|509",
@@ -271,7 +276,7 @@
    "source": "Buffer (TikTok)",
    "completion": 0.176,
    "score": 8.01,
-   "rel": 3.56
+   "rel": 3.18
   },
   {
    "key": "25|21:00|youtube|507",
@@ -292,25 +297,29 @@
    "yt_privacy": "public",
    "yt_upload": "processed",
    "score": 4.46,
-   "rel": 3.49
+   "rel": 3.1
   },
   {
-   "key": "24|21:00|facebook|505",
-   "platform": "facebook",
-   "reel": "505",
-   "id": "2024822675570101",
-   "when": "2026-12-23T21:00:00+02:00",
-   "name": "مظلة · فريلانسرز 1: «تجربة ببلاش» (زياد صاحب عُمَر)",
+   "key": "30|13:00|tiktok|510",
+   "platform": "tiktok",
+   "reel": "510",
+   "id": "6b3217861ba997d5163276b6",
+   "when": "2026-12-29T13:00:00+02:00",
+   "name": "مظلة · مدرسين 2: «السؤال بتاع كل سنة» (الأستاذ سيد خال عُمَر)",
    "pattern": "مظلة",
-   "views": 275.0,
-   "reach": null,
-   "saves": null,
-   "shares": null,
-   "likes": 1.0,
+   "views": 332.0,
+   "reach": 175.0,
+   "likes": 6.0,
    "comments": 0.0,
-   "source": "Facebook عام",
-   "score": 1.82,
-   "rel": 3.38
+   "shares": 0.0,
+   "saves": null,
+   "avg_watch_s": 2.9,
+   "status": "sent",
+   "link": "https://www.tiktok.com/@sebhalyeg/video/7724680074137488647?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+   "source": "Buffer (TikTok)",
+   "completion": 0.264,
+   "score": 6.9,
+   "rel": 2.74
   },
   {
    "key": "27|21:00|tiktok|701",
@@ -332,7 +341,7 @@
    "source": "Buffer (TikTok)",
    "completion": 0.235,
    "score": 4.25,
-   "rel": 1.89
+   "rel": 1.68
   },
   {
    "key": "22|13:00|tiktok|29",
@@ -354,7 +363,7 @@
    "source": "Buffer (TikTok)",
    "completion": 0.099,
    "score": 3.91,
-   "rel": 1.74
+   "rel": 1.55
   },
   {
    "key": "26|21:00|youtube|502",
@@ -375,28 +384,7 @@
    "yt_privacy": "public",
    "yt_upload": "processed",
    "score": 2.22,
-   "rel": 1.74
-  },
-  {
-   "key": "22|13:00|youtube|29",
-   "platform": "youtube",
-   "reel": "29",
-   "id": "TwNXQt7F9G0",
-   "when": "2026-12-21T13:00:00+02:00",
-   "name": "مسلسل، حلقة 5: «عُمَر بيعمل دايت»",
-   "pattern": "مسلسل",
-   "views": 460.0,
-   "likes": 2.0,
-   "comments": 0.0,
-   "shares": null,
-   "saves": null,
-   "reach": null,
-   "completion": null,
-   "source": "YouTube Data API (عام)",
-   "yt_privacy": "public",
-   "yt_upload": "processed",
-   "score": 2.17,
-   "rel": 1.7
+   "rel": 1.54
   },
   {
    "key": "24|13:00|tiktok|603",
@@ -418,7 +406,28 @@
    "source": "Buffer (TikTok)",
    "completion": 0.145,
    "score": 3.8,
-   "rel": 1.69
+   "rel": 1.51
+  },
+  {
+   "key": "22|13:00|youtube|29",
+   "platform": "youtube",
+   "reel": "29",
+   "id": "TwNXQt7F9G0",
+   "when": "2026-12-21T13:00:00+02:00",
+   "name": "مسلسل، حلقة 5: «عُمَر بيعمل دايت»",
+   "pattern": "مسلسل",
+   "views": 460.0,
+   "likes": 2.0,
+   "comments": 0.0,
+   "shares": null,
+   "saves": null,
+   "reach": null,
+   "completion": null,
+   "source": "YouTube Data API (عام)",
+   "yt_privacy": "public",
+   "yt_upload": "processed",
+   "score": 2.17,
+   "rel": 1.51
   },
   {
    "key": "26|21:00|tiktok|502",
@@ -440,7 +449,28 @@
    "source": "Buffer (TikTok)",
    "completion": 0.222,
    "score": 3.58,
-   "rel": 1.59
+   "rel": 1.42
+  },
+  {
+   "key": "30|13:00|youtube|510",
+   "platform": "youtube",
+   "reel": "510",
+   "id": "tlC3Ua7UyE4",
+   "when": "2026-12-29T13:00:00+02:00",
+   "name": "مظلة · مدرسين 2: «السؤال بتاع كل سنة» (الأستاذ سيد خال عُمَر)",
+   "pattern": "مظلة",
+   "views": 996.0,
+   "likes": 4.0,
+   "comments": 0.0,
+   "shares": null,
+   "saves": null,
+   "reach": null,
+   "completion": null,
+   "source": "YouTube Data API (عام)",
+   "yt_privacy": "public",
+   "yt_upload": "processed",
+   "score": 2.01,
+   "rel": 1.39
   },
   {
    "key": "25|13:00|tiktok|404",
@@ -462,7 +492,7 @@
    "source": "Buffer (TikTok)",
    "completion": 0.164,
    "score": 3.21,
-   "rel": 1.43
+   "rel": 1.27
   },
   {
    "key": "20|13:00|tiktok|403",
@@ -484,7 +514,7 @@
    "source": "Buffer (TikTok)",
    "completion": 0.145,
    "score": 3.13,
-   "rel": 1.39
+   "rel": 1.24
   },
   {
    "key": "19|21:00|tiktok|501",
@@ -506,7 +536,7 @@
    "source": "Buffer (TikTok)",
    "completion": 0.121,
    "score": 3.1,
-   "rel": 1.38
+   "rel": 1.23
   },
   {
    "key": "27|21:00|youtube|701",
@@ -527,7 +557,7 @@
    "yt_privacy": "public",
    "yt_upload": "processed",
    "score": 1.58,
-   "rel": 1.24
+   "rel": 1.1
   },
   {
    "key": "20|21:00|tiktok|28",
@@ -549,7 +579,7 @@
    "source": "Buffer (TikTok)",
    "completion": 0.165,
    "score": 2.44,
-   "rel": 1.09
+   "rel": 0.97
   },
   {
    "key": "21|13:00|tiktok|25",
@@ -571,7 +601,7 @@
    "source": "Buffer (TikTok)",
    "completion": 0.096,
    "score": 2.33,
-   "rel": 1.04
+   "rel": 0.92
   },
   {
    "key": "23|13:00|tiktok|601",
@@ -593,7 +623,7 @@
    "source": "Buffer (TikTok)",
    "completion": 0.094,
    "score": 2.28,
-   "rel": 1.01
+   "rel": 0.9
   },
   {
    "key": "21|21:00|youtube|503",
@@ -614,7 +644,7 @@
    "yt_privacy": "public",
    "yt_upload": "processed",
    "score": 1.23,
-   "rel": 0.96
+   "rel": 0.85
   },
   {
    "key": "25|13:00|youtube|404",
@@ -635,7 +665,7 @@
    "yt_privacy": "public",
    "yt_upload": "processed",
    "score": 1.22,
-   "rel": 0.96
+   "rel": 0.85
   },
   {
    "key": "29|13:00|tiktok|702",
@@ -657,7 +687,7 @@
    "source": "Buffer (TikTok)",
    "completion": 0.288,
    "score": 2.01,
-   "rel": 0.89
+   "rel": 0.8
   },
   {
    "key": "28|13:00|tiktok|506",
@@ -679,7 +709,7 @@
    "source": "Buffer (TikTok)",
    "completion": 0.23,
    "score": 1.45,
-   "rel": 0.65
+   "rel": 0.57
   },
   {
    "key": "27|13:00|tiktok|504",
@@ -701,7 +731,7 @@
    "source": "Buffer (TikTok)",
    "completion": 0.189,
    "score": 1.29,
-   "rel": 0.57
+   "rel": 0.51
   },
   {
    "key": "29|21:00|tiktok|703",
@@ -723,29 +753,7 @@
    "source": "Buffer (TikTok)",
    "completion": 0.267,
    "score": 1.28,
-   "rel": 0.57
-  },
-  {
-   "key": "19|13:00|tiktok|21",
-   "platform": "tiktok",
-   "reel": "21",
-   "id": "6b238b914de1011d2904a9f6",
-   "when": "2026-12-18T13:00:00+02:00",
-   "name": "لعبة: «كمّل الجملة: أنا شخص…»",
-   "pattern": "لعبة",
-   "views": 256.0,
-   "reach": 256.0,
-   "likes": 1.0,
-   "comments": 0.0,
-   "shares": 0.0,
-   "saves": null,
-   "avg_watch_s": 1.01,
-   "status": "sent",
-   "link": "https://www.tiktok.com/@sebhalyeg/video/7720597870130236693?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-   "source": "Buffer (TikTok)",
-   "completion": 0.078,
-   "score": 1.13,
-   "rel": 0.5
+   "rel": 0.51
   },
   {
    "key": "29|13:00|youtube|702",
@@ -1028,6 +1036,24 @@
    "name": "مظلة · فريلانسرز 2: «بعمل كل حاجة» (زياد صاحب عُمَر)",
    "pattern": "مظلة",
    "views": 225.0,
+   "reach": null,
+   "saves": null,
+   "shares": null,
+   "likes": 0.0,
+   "comments": 0.0,
+   "source": "Facebook عام",
+   "score": 0.0,
+   "rel": 0.0
+  },
+  {
+   "key": "30|13:00|facebook|510",
+   "platform": "facebook",
+   "reel": "510",
+   "id": "1527499470453107",
+   "when": "2026-12-29T13:00:00+02:00",
+   "name": "مظلة · مدرسين 2: «السؤال بتاع كل سنة» (الأستاذ سيد خال عُمَر)",
+   "pattern": "مظلة",
+   "views": 221.0,
    "reach": null,
    "saves": null,
    "shares": null,
@@ -1328,48 +1354,6 @@
    "name": "النجاح يتعاد 602 (من ريل 5): محكمة خطاب التقديم: إلى من يهمه الأمر",
    "pattern": "النجاح يتعاد",
    "views": 38.0,
-   "likes": 0.0,
-   "comments": 0.0,
-   "shares": null,
-   "saves": null,
-   "reach": null,
-   "completion": null,
-   "source": "YouTube Data API (عام)",
-   "yt_privacy": "public",
-   "yt_upload": "processed",
-   "score": 0.0,
-   "rel": 0.0
-  },
-  {
-   "key": "19|13:00|youtube|21",
-   "platform": "youtube",
-   "reel": "21",
-   "id": "fQsZsrTN6gI",
-   "when": "2026-12-18T13:00:00+02:00",
-   "name": "لعبة: «كمّل الجملة: أنا شخص…»",
-   "pattern": "لعبة",
-   "views": 33.0,
-   "likes": 0.0,
-   "comments": 0.0,
-   "shares": null,
-   "saves": null,
-   "reach": null,
-   "completion": null,
-   "source": "YouTube Data API (عام)",
-   "yt_privacy": "public",
-   "yt_upload": "processed",
-   "score": 0.0,
-   "rel": 0.0
-  },
-  {
-   "key": "20|13:00|youtube|403",
-   "platform": "youtube",
-   "reel": "403",
-   "id": "LMcgnO4hEak",
-   "when": "2026-12-19T13:00:00+02:00",
-   "name": "v2: عُمَر اترفض 47 مرة وأخيراً عرف السبب",
-   "pattern": "v2",
-   "views": 27.0,
    "likes": 0.0,
    "comments": 0.0,
    "shares": null,
