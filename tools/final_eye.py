@@ -44,6 +44,19 @@ def look_harder(frame):
     big = lambda im: im.crop((0, 290, W, 1430)).resize((W * 3 // 2, 1710), Image.LANCZOS); half = lambda ws: [(w, a * 2 // 3, b * 2 // 3, l) for w, a, b, l in ws]
     return ocr(ink), ocr(lit, "6"), half(ocr(big(lit))), half(ocr(big(ink))), half(ocr(big(Image.fromarray(frame))))
 
+LINES = (1212, 1262, 1305, 1323)      # أماكن سطور الكابشن في v4 (مشاهد: 1212 و1262 و1305، والشات: الكارت الأصفر 1323)
+def look_line(frame):
+    """آخر محاولة: كل سطر كابشن لوحده كسطر واحد (psm 7). tesseract ساعات بيعدّي الكارت الأصفر كله وهو واضح (805)."""
+    out = []
+    for y in LINES:
+        a = frame[y - 52:y + 52]; x = np.where(((a[..., 0] > 210) & (a[..., 1] > 170) & (a[..., 2] < 120)).sum(0) > 60)[0]      # كارت أصفر: نقرا اللي جواه بس
+        if len(x) > 80: a = a[:, x[0] + 8:x[-1] - 8]; m = a.max(2) < 90; off = int(x[0]) + 8
+        else: m = lit_mask(a); off = 0
+        if m.sum() < 400: continue
+        im = Image.fromarray(np.pad(np.where(m, 0, 255).astype("uint8"), 20, constant_values=255)); im = im.resize((im.width * 2, im.height * 2), Image.LANCZOS)
+        out.append([(w, c // 2 - 20 + off, d // 2 - 20 + off, l) for w, c, d, l in ocr(im, "7")])
+    return out
+
 def rtl(hit):
     """أول كلمة هي اللي على اليمين في كل سطر (المكرر بيتساب)."""
     for ln in {w[3] for w in hit}:
@@ -70,6 +83,8 @@ def check(v):
     E = expected(v); hard = [t for t in E if best(t, looks)[0] < MIN]
     if hard:
         with ThreadPoolExecutor(os.cpu_count()) as ex: looks = [a + b for a, b in zip(looks, ex.map(look_harder, F))]
+    if any(best(t, looks)[0] < MIN for t in hard):
+        with ThreadPoolExecutor(os.cpu_count()) as ex: looks = [list(a) + b for a, b in zip(looks, ex.map(look_line, F))]
     out = [round(i * STEP, 1) for i, f in enumerate(F) for m in [lit_mask(f)[290:1430]] if m[:, :EDGE].sum() + m[:, W - EDGE:].sum() > 40]
     out = [t for t in out if round(t + STEP, 1) in out]      # صورتين ورا بعض، علشان نقلة المشهد ماتتحسبش
     if out: issues.append(f"نص واصل لحرف الكادر عند {out[:4]} ث")
